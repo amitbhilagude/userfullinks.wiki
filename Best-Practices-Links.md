@@ -20,3 +20,6 @@ Azure AD Authentication with Web App .net core samples
 
 Visual Studio code configuration with GitHub
 http://www.notyourdadsit.com/blog/2018/4/3/cheatsheet-setup-github-on-visual-studio-code
+
+Create React app using typescript
+https://create-react-app.dev/docs/adding-typescript/
