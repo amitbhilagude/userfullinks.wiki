@@ -1,0 +1,22 @@
+Cosmos DB .Net core 2.x and 3 code samples
+  1. https://github.com/Azure/azure-cosmos-dotnet-v3/tree/master/Microsoft.Azure.Cosmos.Samples
+
+Best Security practices for Cosmos DB Security
+  https://azure.microsoft.com/en-us/blog/how-to-develop-secure-applications-using-azure-cosmos-db/
+
+Secure Webapplicaiton in Azure steps
+  https://docs.microsoft.com/en-us/azure/security/develop/secure-aad-app
+  
+  Chossing load balancing solution
+https://docs.microsoft.com/en-us/azure/architecture/guide/technology-choices/load-balancing-overview
+
+Configure application gateway with Azure app service.
+  1. https://docs.microsoft.com/en-us/azure/application-gateway/configure-web-app-portal
+  2. With High security traffic between application gateway and app service.
+        https://www.patrickob.com/2019/02/20/app-service-w-app-gateway-v2-high-security-in-azure-paas/
+        
+Azure AD Authentication with Web App .net core samples
+  https://github.com/Azure-Samples/active-directory-aspnetcore-webapp-openidconnect-v2
+
+Visual Studio code configuration with GitHub
+http://www.notyourdadsit.com/blog/2018/4/3/cheatsheet-setup-github-on-visual-studio-code
