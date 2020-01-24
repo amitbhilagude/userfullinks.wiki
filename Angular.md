@@ -1,0 +1,23 @@
+	1. Angular Module 
+		a. Details about statup components 
+	2. Index.html
+		a. Start up file
+	3. Components 
+	
+		a. Class
+			i. Properties and Methods 
+		b. Decorator
+			i. @components 
+				1) Selector 
+				2) Viewhtml
+			
+	4. Setup sample application 
+		a. Pluralsight sample application 
+	5. Interoperability 
+		a. One way binding from components class to directive
+		b. Ng if
+		c. Ng for for vs Ng for In
+	6. Event handling 
+	7. Two ways binding using ngmodel
+	8. Pipe
+	
