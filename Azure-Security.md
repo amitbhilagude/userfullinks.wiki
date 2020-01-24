@@ -74,3 +74,5 @@
 			ii. MFA
 			iii. B2B and B2C
 Application proxy
+
+https://docs.microsoft.com/en-us/azure/security/fundamentals/overview
