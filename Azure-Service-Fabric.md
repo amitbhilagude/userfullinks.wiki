@@ -74,3 +74,28 @@
 			i. With Powershell
 			ii. Storing state
 Resource Governance
+
+
+--------------------------------------------------------------------------------------------------------
+1. Dev Setup and Build Application
+     https://docs.microsoft.com/en-us/azure/service-fabric/service-fabric-quickstart-dotnet
+    1. Dev Software prequisites
+    2. Deploy into Azure cluster or Docker container
+    3. Enable Https (only for directly deployed)
+    4. Configure CI\CD
+    5. Monitor and Dignose
+        1. App Insight or Log Analytics
+        2. Azure Monitor 
+2. Plan and Prepare
+     https://docs.microsoft.com/en-us/azure/service-fabric/service-fabric-cluster-capacity
+
+2. Cluster Management
+     1. Cluster management using vNet and NSG
+     2. Cluster Monitor using Azure Monitor
+     3. Cluster scale in,scale out and Load balancing
+     4. Cluster upgrade runtime.
+     5. Disaster Recovery
+
+3. Best Practices in Security, Scaling,  Monitoring and Production readiness checklist
+     https://docs.microsoft.com/en-us/azure/service-fabric/service-fabric-best-practices-overview
+
