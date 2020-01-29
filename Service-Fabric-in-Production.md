@@ -21,12 +21,19 @@
          3. Checks if Key vault is already created, if not new Key vault will be created.
          4. Create self-signed certificate and upload in Key-vaults (Only recommended for Dev and Test).
             Need to purchase from certificate authority for Prod. It will upload certificate in Key vaults.
-         5. Invokes ARM Templates minimal.json to create resources.
+         5. Invokes ARM Templates minimal.json to create resources. (Use only for Single node)
               1. Creates Virtual Machine Set
                2. Creates storage accounts for logging and dignosis.
                3. Creates Virtual network for cluster.
                4. Creates load balancer
               5. Creates Public IP address.
-              6. Create cluster with single node
+              6. Create cluster with single node.
          6. Validate Cluster is created. Manual check and Run script to check. 
-
+     4. Plan Cluster Capacity
+         1. Durability and Reliability types
+             1. Need to decide during cluster creation.  It has types Silver, Bronze, Gold and Platinum. 
+                 It has predefined nodes count.
+             2. Decide based on basic testing and keep 20% more.
+            3. Decide node types and Number of Nodes.. Recommended to have multiple node types in Prod.
+                 Node types: identical machine with similar CPU, hardware and memory.
+     5. Run Powershell and Minimal.json from M3 folder for Silver Durablity and Reliablity plan.  
