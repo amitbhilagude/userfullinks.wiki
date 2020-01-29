@@ -55,6 +55,9 @@
                 4. Update load balancer rule in mimimal.jsonto allow this application.
                 5. Update servicemenifest.xml in test application. It allows to create entry in Traefic application.
                 6. Run application to check if it works.
+
+
+8.  test
        
          
                
