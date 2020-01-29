@@ -36,4 +36,14 @@
              2. Decide based on basic testing and keep 20% more.
             3. Decide node types and Number of Nodes.. Recommended to have multiple node types in Prod.
                  Node types: identical machine with similar CPU, hardware and memory.
-     5. Run Powershell and Minimal.json from M3 folder for Silver Durablity and Reliablity plan.  
+     5. Run Powershell and Minimal.json from M3 folder for Silver Durability and Reliability plan.  (5 nodes)
+     6. Test application
+             1. Download Test application from 
+                         https://github.com/aloneguid/pluralsight-using-azureservicefabric-in- 
+                   production/tree/master/TestApp/Pluralsight.SfProd 
+              2. Run testapp.ps1 to deploy application in cluster.
+      7. Create reverseproxy to enable external access.
+             1. Use Traefik Router to enable. It is another application needs to host in Service Fabric.
+                 Download Traefic router package (officially supported by microsoft.
+             2. Update latest package under 
+                       https://github.com/aloneguid/pluralsight-using-azureservicefabric-in-production/tree/master/Traefik/TraefikPkg
