@@ -27,5 +27,6 @@
                3. Creates Virtual network for cluster.
                4. Creates load balancer
               5. Creates Public IP address.
+              6. Create cluster with single node
          6. Validate Cluster is created. Manual check and Run script to check. 
 
