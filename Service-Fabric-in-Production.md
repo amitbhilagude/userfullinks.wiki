@@ -57,7 +57,12 @@
                 6. Run application to check if it works.
 
 
-8.  test
+       8.  RBAC
+              1. Download latest AAD tool and copy it https://github.com/aloneguid/pluralsight-using-azureservicefabric-in-production/tree/master/M4
+              2. Run prepare app script from M4 to register apps in Azure AD. prepareapps.ps1
+              3. Add users in Admin and users roles for cluster app.
+              4. Update ARM template under M4. refer onenode.json for single node. 
+                     Refer Production.json which has everything configured for PROD.
        
          
                
