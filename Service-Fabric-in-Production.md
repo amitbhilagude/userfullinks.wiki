@@ -68,5 +68,5 @@
           1. Cluster Monitoring using log analytics
                 Update existing ARM template for deploying log analytics. Refer onenode.oms.json from M6 folder.
           2. Update Windows update monitoring in log analytics.
-          3. Check service fabric performance and open log analytics for further query drill down.
+          3. Check service fabric performance and open log analytics for further query drill down
                
