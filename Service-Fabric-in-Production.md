@@ -45,18 +45,16 @@
                    production/tree/master/TestApp/Pluralsight.SfProd 
               2. Run testapp.ps1 to deploy application in cluster.
       7. Create reverseproxy to enable external access.
-             1.  Use Traefik Router to enable. It is another application needs to host in Service Fabric.
-                 Download Traefic router package (officially supported by microsoft.
-             2.  Update latest package under 
-                       https://github.com/aloneguid/pluralsight-using-azureservicefabric-in-production/tree/master/Traefik/TraefikPkg
-              3. Run traefik.ps1 from root path and it will deploy application in service fabric. Application can open using ports mentioned Service fabric.
-              4. Update load balancer rule in mimimal.jsonto allow this application.
-              5. Update servicemenifest.xml in test application. It allows to create entry in Traefic application.
-              6. Run application to check if it works.
-       8. RBAC
-               1. Download latest AAD tool and copy it https://github.com/aloneguid/pluralsight-using-azureservicefabric-in-production/tree/master/M4
-               2. Run prepare app script from M4 to register apps in Azure AD. prepareapps.ps1
-               3. Add users in Admin and users roles for cluster app.
-               4. Update ARM template under M4. refer onenode.json for single node. Can use Production.json which has everything configured for PROD.
+              1.  Use Traefik Router to enable. It is another application needs to host in Service Fabric.
+                      Download Traefic router package (officially supported by microsoft.
+              2.  Update latest package under 
+                        https://github.com/aloneguid/pluralsight-using-azureservicefabric-in- 
+                      production/tree/master/Traefik/TraefikPkg
+               3. Run traefik.ps1 from root path and it will deploy application in service fabric. 
+                     Application can open using ports mentioned Service fabric.
+                4. Update load balancer rule in mimimal.jsonto allow this application.
+                5. Update servicemenifest.xml in test application. It allows to create entry in Traefic application.
+                6. Run application to check if it works.
+       
          
                
