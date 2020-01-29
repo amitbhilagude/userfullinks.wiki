@@ -10,11 +10,21 @@
     2. Create new resource group
     3. Use Azure Key Vault for certificate
     4. Separate vNet
+    5. Use of ARM templates. Use powershell if not possible with ARM templates.
 3. Steps
     1. Scripts download https://github.com/aloneguid/pluralsight-using-azureservicefabric-in-production
-    2. Install Microsoft Service fabric SDK, PowerShell, Visual Studio code with Azure Resource Manager Tool and Powershell extensions.
-    3. Run Scripts from M2 folder. m2.ps1 
+    2. Install Microsoft Service fabric SDK, PowerShell, Visual Studio code with Azure Resource Manager Tool
+        (display ARM template as Tree) and Powershell extensions.
+    3. Run Powershell Scripts from M2 folder. m2.ps1  
          1. Checks if azure account is already logged in. If not, Run Azure-rm-account to login.
          2. Checks if Resource group is already exist, If not, It create new resource group. Update resource group name.
          3. Checks if Key vault is already created, if not new Key vault will be created.
+         4. Create self-signed certificate and upload in Key-vaults (Only recommended for Dev and Test).
+            Need to purchase from certificate authority for Prod. It will upload certificate in Key vaults.
+         5. Invokes ARM Templates minimal.json to create resources.
+              1. Creates Virtual Machine Set
+               2. Creates storage accounts for logging and dignosis.
+               3. Creates Virtual network for cluster.
+               4. Creates load balancer
+              5. Creates Public IP address.
 
