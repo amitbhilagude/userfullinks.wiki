@@ -44,6 +44,7 @@
                
  4. Service Principal consideration
       1. dedicate service principal per cluster
+5. Storage requirements.
       
                
   
