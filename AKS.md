@@ -1,8 +1,12 @@
 1. Concepts
     1. AKS vs AKS Engine
-    2. Cluster, Master Node and Pods
+    2. Cluster, Kubernates Master, Node and Pods
     3. Containers e.g. Docker
     4. ACR
+    5. Cluster IP is private and used for internal communication.
+    6. Node Port: Port for node will be used by application in Pods for external access.
+    7. Load balancer: distribute traffic to nodes and exposes Node port and required service to external traffic
+    8. Ingress rules: Redirect request to appropriate application hosted in Pod.
 2. Deployment Prerequisites 
     1. Azure AD Permission for Service Principal and AKS Deployment
     2. Register provider in subscription: Microsoft.containerservice
@@ -26,6 +30,12 @@
                4. PODs are not isolated as it uses Bridge and CNI for connections.
                5. Need to manage to POD network.
                6. Good for complex requirements.
+               7. Planning consideration
+                     1. Always allow outbound traffic.
+                     2. Only one AKS cluster per subnet.
+                     3. IP addresse isreserved for node.
+                     4. Upto 250 pods. Default is 30
+                       
           3. Choose your network
                1. Do you need PODs IPs from Subnet and exposed outside for intergation with other services? Use CNI
                2. Simple requirement with isolated PODs: use defaults.
