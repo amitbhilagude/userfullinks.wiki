@@ -1,5 +1,9 @@
 1. Concepts
-    1. test	
+    1. AKS vs AKS Engine
+    2. Cluster, Master Node and Pods
+    3. Containers e.g. Docker
+    4. ACR
+	
 
 
 
