@@ -59,8 +59,19 @@
    2. Verify Cluster
 
             1.  Use kubectl command to check nodes 
-            2.  use kubectl command to open dashboard to proxy and verify dashboard.           
-  
+            2.  use kubectl command to open dashboard to proxy and verify dashboard.     
+   3. Scale up and down using kubectl command.
+7. Deployment (CNI)
+    1. It is done using terraform here. https://github.com/jamesbannan/pluralsight/tree/master/azure-devops-kubernetes-infrastructure/module-terraform.
+           Using ARM template: https://github.com/Azure/azure-quickstart-templates/tree/master/101-aks-advanced-networking/
+          1. Create resource group
+          2. Create log analytics
+          3. Provision service principal account
+          4. Create Azure vnet 
+          5. Create cluster
+8. Deployment Application
+      1.        
+   
  
   
 	
