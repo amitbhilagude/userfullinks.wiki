@@ -1,4 +1,10 @@
-	1. Create docker image
+1. Concepts
+    1. test	
+
+
+
+
+1 Create docker image
 	2. Create ACR and upload image using CLI
 	3. Create AKS
 		a. Create AKS cluster 
