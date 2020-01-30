@@ -69,4 +69,9 @@
              Update existing ARM template for deploying log analytics. Refer onenode.oms.json from M6 folder.
            2. Update Windows update monitoring in log analytics.
            3. Check service fabric performance and open log analytics for further query drill down
+5. Application Monitoring using Application Insights
+6. Scaling
+    1. Manual Scaling of Virtual Machine Scale Sets
+    2. Auto scaling of Virtual machine scale sets.
+
                
