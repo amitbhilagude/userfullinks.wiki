@@ -7,9 +7,10 @@
     6. Node Port: Port for node will be used by application in Pods for external access.
     7. Load balancer: distribute traffic to nodes and exposes Node port and required service to external traffic
     8. Ingress rules: Redirect request to appropriate application hosted in Pod.
+    9. Virtual node: Created whenever necessary. 
 2. Deployment Prerequisites 
     1. Azure AD Permission for Service Principal and AKS Deployment
-    2. Register provider in subscription: Microsoft.containerservice
+    2. Register provider in subscription: Microsoft.containerservice and Microsoft.ContainerInstance.
     3. Azure CLI
     4. kubectl tool
     5. SSH Key pair
@@ -30,7 +31,8 @@
                4. PODs are not isolated as it uses Bridge and CNI for connections.
                5. Need to manage to POD network.
                6. Good for complex requirements.
-               7. Planning consideration
+               7. Support of Virtual node
+               8. Planning consideration
                      1. Always allow outbound traffic.
                      2. Only one AKS cluster per subnet.
                      3. IP addresse isreserved for node.
@@ -40,7 +42,9 @@
                1. Do you need PODs IPs from Subnet and exposed outside for intergation with other services? Use CNI
                2. Simple requirement with isolated PODs: use defaults.
                
-     
+ 4. Service Principal consideration
+      1. dedicate service principal per cluster
+      
                
   
  
