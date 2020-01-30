@@ -3,6 +3,38 @@
     2. Cluster, Master Node and Pods
     3. Containers e.g. Docker
     4. ACR
+2. Deployment Prerequisites 
+    1. Azure AD Permission for Service Principal and AKS Deployment
+    2. Register provider in subscription: Microsoft.containerservice
+    3. Azure CLI
+    4. kubectl tool
+    5. SSH Key pair
+3. Networking
+     1. Consideration
+          1. Do we need isolated cluster 
+          2. Azure Services required to interact with cluster
+     2. Options
+          1. Kubenets (default): Below steps are created automatically during provisioning.
+              1. One VNet with Multiple subents.
+              2. Each subnet containes one node.
+              3. Traffic between subnets are managed through NSG and User defined routes.
+              4. Pods in node are isolated and not exposed outside of network.
+          2. Container Networking Interface: (Advanced level)
+               1. one Vnet with Mutliple subnets
+               2. Each subnet contains one node
+               3. Traffic Between each subnet are managed through NSF and User defined routes.
+               4. PODs are not isolated as it uses Bridge and CNI for connections.
+               5. Need to manage to POD network.
+               6. Good for complex requirements.
+          3. Choose your network
+               1. Do you need PODs IPs from Subnet and exposed outside for intergation with other services? Use CNI
+               2. Simple requirement with isolated PODs: use defaults.
+               
+     
+               
+  
+ 
+  
 	
 
 
