@@ -25,3 +25,9 @@
     9.  Performance testing locally
     10. Support A/B Testing
     11. Easy monitoring and troubleshooting
+3. Running Kubernates locally options
+   1.  Minikube
+   2.  Docker Desktop(  easy and Recommended)
+   3.  Kind (Scale out option)
+   4.  kubeadm ( complex setup)
+
