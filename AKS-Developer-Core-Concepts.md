@@ -13,3 +13,15 @@
     13. kubelet: Agent install on node to manage request coming in node.
     14. container runtime: Available in node to manage containers.
     15: kube-proxy: Available in node, Proxy to communicate pods in node.
+2. Benefits
+    1.  Have image of any environment and restore it any new environment. e.g Developer on boarding.
+    2.  Run multiple versions in same node. Solves version conflict issues.
+    3.  Environment consistency. Dev same as Prod.
+    4.  Zero downtime deployment
+    5.  Reliability and availability
+    6.  Emulate dev environment same as prod
+    7.  Create end to end testing environment
+    8.  Auto scaling and option to test it locally
+    9.  Performance testing locally
+    10. Support A/B Testing
+    11. Easy monitoring and troubleshooting
