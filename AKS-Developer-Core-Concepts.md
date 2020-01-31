@@ -1,1 +1,15 @@
-1. 
+1. Concepts
+    1. Node: Virtual Machine can run mutliple PODs.
+    2. POD: Can host containers.
+    3. Master node: Creates automatically who is driver for other nodes.
+    4. Cluster: Set of nodes.
+    5. Replica set: Used to deploy PODs.
+    6. Kubernates service: set of resources used to communicate to Pods.
+    7. etc store: DB in master node is used to store state of nodes, pods etc.
+    8. Controller Manager: Available in master node. Manage all request coming to master node and send back to Node.
+    9. Scheduler: Available in master node to schedule nodes.
+    10: API server: Exposes API to communicate to Master node.
+    11: kubectl: command line tool to call APIs and send instruction to Master nodes using YAML\JSON.
+    13. kubelet: Agent install on node to manage request coming in node.
+    14. container runtime: Available in node to manage containers.
+    15: kube-proxy: Available in node, Proxy to communicate pods in node.
