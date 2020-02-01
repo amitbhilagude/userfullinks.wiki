@@ -30,4 +30,9 @@
    2.  Docker Desktop(  easy and Recommended)
    3.  Kind (Scale out option)
    4.  kubeadm ( complex setup)
+4. Pod
+   1. Building block for hosting container.
+   2. Each pod has unique ip address with port 80 to communicate with other pods.
+   3. Ideally pod can have only container however if there is requirements to have multiple container in a single pod due to have dependancy of application which requires same schedule, we can still host multiples container however need to different ports (not 80)
+  4.
 
