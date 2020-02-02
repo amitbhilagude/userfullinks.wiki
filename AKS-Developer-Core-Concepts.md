@@ -47,6 +47,13 @@
            3. Creates label.
            4. kubectl support create pod directly with pod command, replica set command and Deployment command. Recommended option is use deployment commands as it also supports number of replicas, CPUs, memory specification, create labels and Selectors.
 
+          5. Deployment Options
+                     1. Rolling updates : zero downtime, create new pod for new updates and start deleting old pods and creates new.
+                     2. Blue green deployment: Having mutliple environment and decide which environment need to keep live(a/b testing)
+                     3. Canary deployments : Used for small amount of traffic
+                     4. Roll back deployments : Roll back to previous version.
+
+
      
 
 
