@@ -52,7 +52,15 @@
                      2. Blue green deployment: Having mutliple environment and decide which environment need to keep live(a/b testing)
                      3. Canary deployments : Used for small amount of traffic
                      4. Roll back deployments : Roll back to previous version.
-
+6. Services
+      1. Single point of entry for all pods. New IP will get creates for every new pods so service take cares of redirecting request in PODS.
+      2. Types
+               1.  ClientIPAddress (default)
+               2.  NodePort: Open pod Ip with Port
+               3.  Load balancer: Open Node port for Pod and used for nodes load balancing
+               4.  ExternalName: Custom dns name for service ip.
+7. 
+             
 
      
 
