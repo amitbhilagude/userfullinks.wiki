@@ -35,4 +35,18 @@
    2. Each pod has unique ip address with port 80 to communicate with other pods.
    3. Ideally pod can have only container however if there is requirements to have multiple container in a single pod due to have dependancy of application which requires same schedule, we can still host multiples container however need to different ports (not 80)
     4. Liveness and readyness probes: Used to check health of Pods. Containers gets restarted if probe shows failure.
+5. Deployments and Replica sets
+    1. Replica sets
+           1. Used by deployments to create Pods.
+           2. It creates multiple pods based on request for scaling.
+           3. It also takes care of fault tolerance if any pod goes down.
+           4. Zero downtime
+    2. Deployment
+           1. Wrapper to Replica sets
+           2. Manages rollback functionality
+           3. Creates label.
+           4. kubectl support create pod directly with pod command, replica set command and Deployment command. Recommended option is use deployment commands as it also supports number of replicas, CPUs, memory specification, create labels and Selectors.
+
+     
+
 
