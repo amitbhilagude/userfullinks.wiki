@@ -66,8 +66,9 @@ Samples : https://github.com/DanWahlin/DockerAndKubernetesCourseCode
        2. Hostpath : Used node's storage.
        3. Network file system: Store in network in some other storage
        4.Config map/ secrets:  Storing secrets
-       5. Persistent volume claims
-       6. Cloud Storage : Azure Disk or Azure File
+       6. Cloud Storage : Azure Disk or Azure File as persistent volume with the help of Persistent Volume claims.
+              1. test
+                 
 
              
 
