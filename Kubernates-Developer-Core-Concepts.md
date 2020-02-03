@@ -68,7 +68,13 @@ Samples : https://github.com/DanWahlin/DockerAndKubernetesCourseCode
        4.Config map/ secrets:  Storing secrets
        6. Cloud Storage : Azure Disk or Azure File as persistent volume with the help of Persistent Volume claims.
               1. StorageClass is template can be used to link db dynamically.
-8. 
+8. ConfigMaps and Secrets
+     1. Config map is key value pair and can be accessed as environment variables or read config file directly
+     2. Secrets are used for sensitive data. best practices
+                1. Enable encryption.
+                2. Use SSL\TLS for communication
+                3. Pods can access secrets, only admin needs to access for pod deployment
+                4. best practices to create secrets is yaml as it is not encrypte?
                  
 
              
