@@ -67,7 +67,8 @@ Samples : https://github.com/DanWahlin/DockerAndKubernetesCourseCode
        3. Network file system: Store in network in some other storage
        4.Config map/ secrets:  Storing secrets
        6. Cloud Storage : Azure Disk or Azure File as persistent volume with the help of Persistent Volume claims.
-              1. test
+              1. StorageClass is template can be used to link db dynamically.
+8. 
                  
 
              
