@@ -62,12 +62,12 @@ Samples : https://github.com/DanWahlin/DockerAndKubernetesCourseCode
                4.  ExternalName: Custom dns name for service ip.
 7. Storage
    1. Options
-           1.  Empty directory: used for storing transit data. Lifetime is with Pod's lifetime
-           2.  Host Pod : Used node's storage.
-           3.  Network file system: Store in network in some other storage
-           4.  Config map/ secrets:  Storing secrets
-           5.  Persistent volume claims
-           6.  Cloud Storage
+       1. Empty directory: used for storing transit data. Lifetime is with Pod's lifetime
+       2. Hostpath : Used node's storage.
+       3. Network file system: Store in network in some other storage
+       4.Config map/ secrets:  Storing secrets
+       5. Persistent volume claims
+       6. Cloud Storage : Azure Disk or Azure File
 
              
 
