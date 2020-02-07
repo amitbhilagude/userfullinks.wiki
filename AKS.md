@@ -5,7 +5,7 @@ sample: https://github.com/ManojNair/letskube
     2. Azure CLI or (Terraform and helm)
     3. Docker SDk
 2. Prerequisites for Setting up dev environment in Azure. (Recommended)
-      1. Azure Subscription
+      1. Azure Subscription with DevOps space and recommended setup network https://docs.microsoft.com/en-us/azure/dev-spaces/configure-networking
       2. Azure CLI
       3. Helm 3
       4. Visual Studio 2019 with Azure development workload and container development tool.
