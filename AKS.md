@@ -1,10 +1,18 @@
 sample: https://github.com/ManojNair/letskube
 
-1. Prerequisites
+1. Prerequisites for setting up Local Dev environment
     1. Docker Desktop
     2. Azure CLI or (Terraform and helm)
     3. Docker SDk
-2. Best practices
+2. Prerequisites for Setting up dev environment in Azure. (Recommended)
+      1. Azure Subscription
+      2. Azure CLI
+      3. Helm 3
+      4. Visual Studio 2019 with Azure development workload.
+             https://espressocoder.com/2019/04/03/debugging-an-asp-net-core-docker-container-in-windows-and-linux/
+            1. https://espressocoder.com/2019/06/11/getting-started-with-docker-in-visual-studio-2019/
+         
+3. Available tools.
     1. Azure devOps : Versioning control and build pipeline
     2. AKS Dev cluster: Development debug and run
     3. Helm chart(Installed by terraform):  Image validation and upload into ACR
