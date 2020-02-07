@@ -10,9 +10,8 @@ sample: https://github.com/ManojNair/letskube
       3. Helm 3
       4. Visual Studio 2019 with Azure development workload and container development tool.
              https://espressocoder.com/2019/04/03/debugging-an-asp-net-core-docker-container-in-windows-and-linux/
-             https://espressocoder.com/2019/06/11/getting-started-with-docker-in-visual-studio-2019/
-     
-         
+             https://espressocoder.com/2019/06/11/getting-started-with-docker-in-visual-studio-2019/    
+      5. https://docs.microsoft.com/en-us/azure/dev-spaces/how-dev-spaces-works       
 3. Available tools.
     1. Azure devOps : Versioning control and build pipeline
     2. AKS Dev cluster: Development debug and run
