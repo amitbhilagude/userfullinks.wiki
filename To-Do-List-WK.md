@@ -8,22 +8,22 @@
 		g. Security  -done
 		h. Coding -done
 	2. AKS 27th to 31st
-		a. Plural sight Video
-		b. Documentation and Best practices
-		c. Coding
-		d. Scale out and load balance
+		a. Plural sight Video -DONE
+		b. Documentation and Best practices  - DONE
+		c. Coding 
+		d. Scale out and load balance  - DONE
 		e. Failover at various tiers
-		f. High Availability/ Reliability
-		g. High Resilience / Elasticity
-		h. Best Practices and choose between Service Fabric and AKS  and price(1st to 2 Feb)
-		i. WK Isolated job in Azure
-		j. Best practices and security
+		f. High Availability/ Reliability - DONE
+		g. High Resilience / Elasticity - DONE
+		h. Best Practices and choose between Service Fabric and AKS  and price(1st to 2 Feb) - DONE
+		i. WK Isolated job in Azure- DONE
+		j. Best practices and security - DONE
 	3. Microservices (1st and 2nd Feb)
 		a. Design
 		b. Scenarios
 		c. architecture
 	4. .Net Core (3rd Feb to 7th Feb)
-		a. Microsoft documentation and Security best practices
+		a. Microsoft documentation and Security best practices  - DONE
 		b. Complex application scenarios and POCs
 		c. Scale out and load balance
 		d. Failover at various tiers
@@ -32,8 +32,8 @@
 		g. Security
 		
 	5. Service Bus And Hybrid connect with SQL (8th to 9th Feb)
-		a. Best practices
-		b. Security
+		a. Best practices  - DONE
+		b. Security-- DONE
 		c. Scale out and load balance
 		d. Failover at various tiers
 		e. High Availability/ Reliability
