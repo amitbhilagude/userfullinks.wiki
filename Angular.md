@@ -1,30 +1,28 @@
-	1. Angular Module 
-		a. Details about statup components 
-	2. Index.html
+1. Angular Module	
+        a. Details about statup components 
+2. Index.html
 		a. Start up file
-	3. Components 
-	
-		a. Class
-			i. Properties and Methods 
-		b. Decorator
-			i. @components 
-				1) Selector 
-				2) Viewhtml
-			
-	4. Setup sample application 
-		a. Pluralsight sample application 
-	5. Interoperability 
-		a. One way binding from components class to directive
+3. Components
+        a. Class
+		i. Properties and Methods 
+	b. Decorator
+		i. @components 
+			1) Selector 
+			2) Viewhtml
+4. Setup sample application
+        1. Pluralsight sample application 
+5. Interoperability 
+                a. One way binding from components class to directive
 		b. Ng if
 		c. Ng for for vs Ng for In
-	6. Event handling 
-	7. Two ways binding using ngmodel
-	8. Pipe
-       9. Interface
+6. Event handling 
+7. Two ways binding using ngmodel
+8. Pipe
+9. Interface
             Feature of typescript, used for strong typing
-       10. StyleUrls: 
+10. StyleUrls: 
                An array can have multiple style files path or inline css array. Limited to components
-       11. Lifecycle Hooks
+11. Lifecycle Hooks
               define interface, import angular component and define method
-       12. Custom pipes or data transformation under components
+12. Custom pipes or data transformation under components
 	
