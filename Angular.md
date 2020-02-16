@@ -20,4 +20,7 @@
 	6. Event handling 
 	7. Two ways binding using ngmodel
 	8. Pipe
+       9. Interface
+       10. StyleUrls: 
+               An array can have multiple style files path or inline css array.
 	
