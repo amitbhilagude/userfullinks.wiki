@@ -28,4 +28,8 @@
 11. Lifecycle Hooks
               define interface, import angular component and define method
 12. Custom pipes or data transformation under components
+13. Nested components
+        pass data to nested components @inputs and get data back to container components @output
+14. Service
+       Dependency injection using at root or component level
 	
