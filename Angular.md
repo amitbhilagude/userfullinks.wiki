@@ -21,6 +21,10 @@
 	7. Two ways binding using ngmodel
 	8. Pipe
        9. Interface
+            Feature of typescript, used for strong typing
        10. StyleUrls: 
-               An array can have multiple style files path or inline css array.
+               An array can have multiple style files path or inline css array. Limited to components
+       11. Lifecycle Hooks
+              define interface, import angular component and define method
+       12. Custom pipes or data transformation under components
 	
