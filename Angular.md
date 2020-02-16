@@ -3,12 +3,15 @@
 2. Index.html
 		a. Start up file
 3. Components
-        a. Class
-		i. Properties and Methods 
-	b. Decorator
-		i. @components 
-			1) Selector 
-			2) Viewhtml
+             1. Class
+                          i. Properties and Methods 
+	     2. Decorator
+		          i. @components 
+			       1) Selector 
+			       2) Viewhtml
+                               3) StyleUrls
+
+
 4. Setup sample application
         1. Pluralsight sample application 
 5. Interoperability 
