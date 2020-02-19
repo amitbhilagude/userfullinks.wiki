@@ -39,3 +39,6 @@
 		a. Retry policy 
 		b. Deadlatter and poison message 
 Message Expiration
+
+        10. Performance Testing for premium plan
+             https://github.com/Azure-Samples/service-bus-dotnet-messaging-performance/tree/b33bde54adf83ae38fc64d09cdceb7c5819f6e87
