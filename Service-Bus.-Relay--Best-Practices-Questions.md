@@ -24,4 +24,10 @@
 15. Transfer file using Service Bus > 1 MB
      Use claim check pattern. Option with Service bus and Blob or Event grid with Blob
      https://docs.microsoft.com/en-us/azure/architecture/patterns/claim-check
+
+----------------------------------------------------
+**Azure Relay** also called Service Bus Relay
+1. Which Azure relay feature is used? Hybrid connection or WCF(old approach)? .net core doesn't support WCF. so could be hybrid connection
+2.
+  
  
