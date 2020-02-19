@@ -28,6 +28,7 @@
 ----------------------------------------------------
 **Azure Relay** also called Service Bus Relay
 1. Which Azure relay feature is used? Hybrid connection or WCF(old approach)? .net core doesn't support WCF. so could be hybrid connection
-2.
+2. Is it HTTP or web socket implementation in .net?
+3.
   
  
