@@ -22,5 +22,6 @@
     https://docs.microsoft.com/en-us/azure/service-bus-messaging/service-bus-metrics-azure-monitor
     https://docs.microsoft.com/en-us/azure/service-bus-messaging/service-bus-diagnostic-logs
 15. Transfer file using Service Bus > 1 MB
-    https://taubensee.net/service-bus-and-claim-check-the-easy-way/
+     Use claim check pattern.
+     https://docs.microsoft.com/en-us/azure/architecture/patterns/claim-check
  
