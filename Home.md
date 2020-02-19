@@ -1,27 +1,48 @@
-   Communication
-1. Angular (15th and 16th)
-      1. Plural sight video
-      2. Architecture plural sight video
-      3. Unit testing 
-2. Microservices(18th)
-      1. Concept plural sight video
-3. AKS (19th & 20th)
-     1. Best practices
-     2. High availiblity
-     3. Resiliency
-     4. Create plan if need to design
-	
- 4. .Net Core (21st & 22nd)
-     1. Best practices
-     2. High availiblity
-     3. Resiliency
-     4. Create plan if need to design
-     5. Unit testing
-5. Service Bus And Hybrid connect with SQL (23rd)
-     1. Best practices
-     2. High availiblity
-     3. Resiliency
-     4. Create plan if need to design
-6. Introduction
+ 1. Service Bus  19th Feb
+     1. Concept
+     2. Service Relay
+     3. Best practices
+     4. Performance best practices
+     5. Security Best practices
+     6. Monitoring, availability, disaster recovery etc.
+2. Event Grid  19Th Feb
+     1. Concept
+     2. Best practices
+     3. Performance best practices
+     4. Security Best practices
+     5. Monitoring, availability, disaster recovery etc.
+3. Event Hub 20th Feb
+     1. Concept
+     2. Best practices
+     3. Performance best practices
+     4. Security Best practices
+     5. Monitoring, availability, disaster recovery etc.
+4. Service Bus and Service fabric Architecture scenarios  20th Feb
+     1. Possible Architecturse with On-Prem
+     2. Best practices
+     3. Performance best practices
+     4. Security Best practices
+     5. Monitoring, availability, disaster recovery etc.
+5. Event Hub and Service fabric Architecture scenarios 21st Feb
+     1. Possible Architectures with On-Prem
+     2. Best practices
+     3. Performance best practices
+     4. Security Best practices
+     5. Monitoring, availability, disaster recovery etc.
+5. Final Architecture diagram Service bus, SF and on-prem 21st Feb
+      1. Diagram
+      2. Best practices
+      3. Performance Best practices
+      4. Security Best practices
+      5. Monitoring, availability, disaster recovery etc.
+      
+5. Final Architecture diagram Event hub, SF and on-prem 22nd Feb
+      1. Diagram
+      2. Best practices
+      3. Performance Best practices
+      4. Security Best practices
+      5. Monitoring, availability, disaster recovery etc
+     
 
-	
+
+
