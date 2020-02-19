@@ -8,4 +8,19 @@
 7. Have we enable PreFetch count for receive caching?
 8. Have we created one queue for each application? Dedicated sender and receiver?
 9. EnableFilteringMessagesBeforePublishing is false? Only recommended to true in dev environment.
-10.
+10. Settings based on required throughput. (at last). How many senders and Receivers?
+    https://docs.microsoft.com/en-us/azure/service-bus-messaging/service-bus-performance-improvements
+11. Have we done disaster recovery? Enable another azure service bus and enable replics.
+    https://docs.microsoft.com/en-us/azure/service-bus-messaging/service-bus-outages-disasters
+12. Throttling mitigations : retry logic
+    alternate option enable partitioning to reduce the probability. check limitation after partitioning
+    https://docs.microsoft.com/en-us/azure/service-bus-messaging/service-bus-throttling
+13. Security
+    Recommended option is Azure AD authentication else SAS with rules
+14. Monitoring using Log analytics, application insights and azure monitor
+    https://docs.microsoft.com/en-us/azure/service-bus-messaging/service-bus-end-to-end-tracing
+    https://docs.microsoft.com/en-us/azure/service-bus-messaging/service-bus-metrics-azure-monitor
+    https://docs.microsoft.com/en-us/azure/service-bus-messaging/service-bus-diagnostic-logs
+15. Transfer file using Service Bus > 1 MB
+    https://taubensee.net/service-bus-and-claim-check-the-easy-way/
+ 
