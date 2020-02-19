@@ -22,6 +22,6 @@
     https://docs.microsoft.com/en-us/azure/service-bus-messaging/service-bus-metrics-azure-monitor
     https://docs.microsoft.com/en-us/azure/service-bus-messaging/service-bus-diagnostic-logs
 15. Transfer file using Service Bus > 1 MB
-     Use claim check pattern.
+     Use claim check pattern. Option with Service bus and Blob or Event grid with Blob
      https://docs.microsoft.com/en-us/azure/architecture/patterns/claim-check
  
