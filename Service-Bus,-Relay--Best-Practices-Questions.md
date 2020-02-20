@@ -30,5 +30,9 @@
 1. Which Azure relay feature is used? Hybrid connection or WCF(old approach)? .net core doesn't support WCF. so could be hybrid connection
 2. Is it HTTP or web socket implementation in .net?
 3. Monitoring done using Azure Monitor?
+4. On-prem scenerio and how listeners and senders are running in service relay? Architecture best practices?
+5. how to auto scale this? performance testing?
+6. How to access it in Vnet?
+
   
  
