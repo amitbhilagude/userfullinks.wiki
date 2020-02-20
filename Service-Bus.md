@@ -1,8 +1,8 @@
 	1. Types 
 		a. Queue
 		b. Topics and Subscriptions 
-		c. Event hub?
-		d. Relay?
+		c. Event hub.
+		d. Relay.
 	2. Implementation options 
 		a. Azure portal 
 		b. .net SDK
