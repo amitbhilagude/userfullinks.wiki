@@ -12,5 +12,13 @@
             3. What is best practice to keep listener running mode for sending file to on-prem to cloud?
             4. What is best practices to keep listener running mode in cloud and sender request from on-prem? 
       2. WCF Relay 
-
+5. Event Grid
+      1. Reactive event processing to the service inputs
+      2. Topics subscriptions also supported
+6. Event Hub
+      1. Series of event processing, it uses underline storage account for storing events.
+      2. Needs to create namespace, Throughput, Event hub with Partitions.
+      3. We can use .net sdks to publish events or receive them.
+      4. Second option is use Stream analytics to transfer events in SQL, or power BI.
+7. Comparison https://docs.microsoft.com/en-us/azure/event-grid/compare-messaging-services
          
