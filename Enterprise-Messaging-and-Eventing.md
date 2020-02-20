@@ -6,12 +6,16 @@
 3. Service bus explorer
       Good tool for Service bus, Relay and Event Hub
 4. Service bus relay
-      1. Hybrid connection
+      1. Hybrid connection (Latest offering)
             1. Point to point connection
             2. File which sends is called listener and it needs to always in listening mode. Sender can send request to get that file.
             3. What is best practice to keep listener running mode for sending file to on-prem to cloud?
             4. What is best practices to keep listener running mode in cloud and sender request from on-prem? 
+            5. We can have load balancing by creating multiple listeners .https://www.serverless360.com/blog/understanding-azure-relay
       2. WCF Relay 
+            1. Old offering of Azure Service Bus Relay
+            2. Need to WCF Services on On-prem.
+            
 5. Event Grid
       1. Reactive event processing to the service inputs
       2. Topics subscriptions also supported
