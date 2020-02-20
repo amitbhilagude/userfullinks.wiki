@@ -13,7 +13,7 @@
 6. Data move into SQL Data ware house
    1. Using capture blob, Event Hub, Event grid, Azure function, SQL data warehouse
       https://docs.microsoft.com/en-us/azure/event-hubs/store-captured-data-data-warehouse
-   2. Stream data into data brick
+7. Stream data into data brick
       https://docs.microsoft.com/en-us/azure/azure-databricks/databricks-stream-from-eventhubs?toc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Fevent-hubs%2FTOC.json&bc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Fbread%2Ftoc.json
 
 
