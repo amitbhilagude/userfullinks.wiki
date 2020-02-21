@@ -15,6 +15,16 @@
       https://docs.microsoft.com/en-us/azure/event-hubs/store-captured-data-data-warehouse
 7. Stream data into data brick
       https://docs.microsoft.com/en-us/azure/azure-databricks/databricks-stream-from-eventhubs?toc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Fevent-hubs%2FTOC.json&bc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Fbread%2Ftoc.json
+8. Event Publisher/Producer - Entity sends events to Events Hub
+9. Partition Key - Must match with Publisher so that publisher policy can create different folder structure for each publisher. Partition cannot be changed laters so plan accordingly. We can have max 32 partitions. Can increase using support team.
+10. Partition Key and through put should be 1:1 match.
+11. SAS Token with send permission for Event publisher and SAS Token with read permissin for consumer.
+12. Event Hub is reactive processing so it will be delivered to consumer when they are available.
+13. Consumer Group: Grouping of all events in single container\view so that application can read them.It will be also used as long term storage. There is default consumer group already created however we can have more. Recommended to have one receiver per consumer group.
+14. Offset: used for reading events from partition from specific point .e.g timestamp. Need to manage programtically
+15. Checkpoint: Track the receive status and make sure only non received are delivered next time.
+16: Event processing
+     1. Use latest sdk which has event processor .net object
 
 
    
