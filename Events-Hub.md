@@ -40,13 +40,14 @@
      2.  Enable availability zone
 20. Security 
      1.  RBAC
-     2.  SAS: use key vault for keys
+     2.  SAS: use key vault for keys https://docs.microsoft.com/en-us/azure/event-hubs/event-hubs-ip-filtering
+      
 21. Logging Monitoring
      1.  Application Insight
      2.  Log Analytics
-     3.  Azure monitor
-
-2
+     3.  Azure monitor https://docs.microsoft.com/en-us/azure/event-hubs/event-hubs-metrics-azure-monitor
+23. Quotas and Limits 
+     https://docs.microsoft.com/en-us/azure/event-hubs/event-hubs-quotas
 
 
 
