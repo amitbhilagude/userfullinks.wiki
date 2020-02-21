@@ -27,8 +27,8 @@
 
 ----------------------------------------------------
 **Azure Relay* 
-https://www.integration-playbook.io/docs/azure-service-bus-relay
-1. Which Azure relay feature is used? Hybrid connection or WCF relay(Service bus relay)? .net core doesn't support WCF
+
+1. Which Azure relay feature is used? Hybrid connection or WCF relay(Service bus relay)? .net core doesn't support WCF relay. More understanding and extensions with wcf routing https://www.integration-playbook.io/docs/azure-service-bus-relay
 2. Is it HTTP or web socket implementation in .net?
 3. Monitoring done using Azure Monitor?
 4. On-prem scenerio and how listeners and senders are running in service relay? Architecture best practices? It should be hosting as .net service
