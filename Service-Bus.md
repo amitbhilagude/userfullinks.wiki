@@ -41,3 +41,5 @@
              https://github.com/Azure-Samples/service-bus-dotnet-messaging-performance/tree/b33bde54adf83ae38fc64d09cdceb7c5819f6e87
 11. Best practices guideline
          https://github.com/amitbhilagude/userfullinks/wiki/Service-Bus,-Relay--Best-Practices-Questions
+12. Architecture example. (Queue Only recommended for long running workflows)
+      https://docs.microsoft.com/en-us/azure/architecture/guide/architecture-styles/web-queue-worker
