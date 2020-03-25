@@ -9,7 +9,8 @@
      7. IN, NOT IN
      8. TOP, TOP TIES, TOP PERCENT
      9. OFFSET, FETCH
-     10.
+     10. VARIABLE
+     11. NESTED SELECT
  
 2.  JOINS
     1.  Join or Inner Join( Default)
@@ -17,7 +18,12 @@
     2.  LEFT JOIN
         1.  All records for first table and matched records of second table
     3.  RIGHT JOIN
-    4.  NESTED SELECT
+3.  Merge Operators
+    1. UNION
+    2. UNION ALL
+    3. INTERSECT
+    4. EXCEPT
+   
            
 2. SQL Best Practices
      1.  Never use *
