@@ -23,13 +23,14 @@
     2. UNION ALL
     3. INTERSECT
     4. EXCEPT
-   
+4.  Temporary Table  
            
 2. SQL Best Practices
      1.  Never use *
      2.  Always use comments /*..*/
      3.  Use try catch
      4.  Always add Alias e.g. employee table is e.columnname when there is join
+  
  
 
 3. Dynamic Data Masking (SQL 2016 and above)
@@ -37,5 +38,6 @@
      2. Partial: Show starting and ending of characters. Supported for String type.
      3. Email: Specially for Email. Supported for string. 
      4. Random: Entire column is replaced with Random number. Supported for Number.
+     5. Drop Temporary table
 4. 
 
