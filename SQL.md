@@ -1,7 +1,24 @@
 1. Overview
-    1. 
+     1. Cast, Convert, Formatting date and DATENAMe
+           Converting Data type. Additional parameter length.
+     2. JOIN ON
+     3. CONCAT, CONCAT_WS, TRIM
+     4. CASE WHEN THEN
+     5. BETWEEN  AND
+     6. NOT BETWEEN  AND
+2.  JOINS
+    1.  Join or Inner Join( Default)
+        1.  Return only matched records from where criteria
+    2.  LEFT JOIN
+        1.  All records for first table and matched records of second table
+    3.  RIGHT JOIN
+        1.   
 2. SQL Best Practices
      1.  Never use *
+     2.  Always use comments /*..*/
+     3.  Use try catch
+     4.  Always add Alias e.g. employee table is e.columnname when there is join
+ 
 
 3. Dynamic Data Masking (SQL 2016 and above)
      1. Full : Entire column. Supported Any type.
