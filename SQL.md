@@ -6,13 +6,19 @@
      4. CASE WHEN THEN
      5. BETWEEN  AND
      6. NOT BETWEEN  AND
+     7. IN, NOT IN
+     8. TOP, TOP TIES, TOP PERCENT
+     9. OFFSET, FETCH
+     10.
+ 
 2.  JOINS
     1.  Join or Inner Join( Default)
         1.  Return only matched records from where criteria
     2.  LEFT JOIN
         1.  All records for first table and matched records of second table
     3.  RIGHT JOIN
-        1.   
+    4.  NESTED SELECT
+           
 2. SQL Best Practices
      1.  Never use *
      2.  Always use comments /*..*/
