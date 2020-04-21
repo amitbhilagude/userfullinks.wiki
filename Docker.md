@@ -10,6 +10,9 @@
    9. docker history <imagename> --no-trunc  : provides layers in images. it has all images mentioned in dockerfile
    10. docker build .        : Run this command in path which has dockerfile. 
    11. docker-compose <-f <list of .yml files>> -config  running multiple containers
+2. Visual Studio and Docker
+   1. Click on Docker-compose solution and build, In debug mode, it creates Empty folder under Project folder->obj->docker
+      In release mode, It creates publish folder under Project folder->obj->docker
    
   
  
