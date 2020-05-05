@@ -6,5 +6,6 @@
      2. Only call of Services.UseIdentityServer() takes of injecting all dependencies
      3. Use addsigningcredentials() for signing token. It requires certificate. Use tempsigningcredentials during development.
      4. Two Scopes only. IdentityResource and API resources. Clients Registration to define Granttype, secrets etc. Allowed scope in Client registration has defined API resource or Identity resources.
+     5. Grant type is recommended as hybrid in Browser based application and avoid access token in browser.
    
   
