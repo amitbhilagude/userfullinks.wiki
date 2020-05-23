@@ -41,6 +41,12 @@
               1. Redirect Uri or Formpost
          2. Backchannel communication (server to server communication)
               1. Token endpoint response mode
+      8. Logout Functionality:
+              1. Application logout needs to have delete cookie for that application.
+              2. Needs to logout from Identityserver provider.
+4. Microsoft .net core libraries functionalities
+      1. CookieAuthenticationDefaults.AuthenticationScheme Used to indicate cookie based authentication. E.g. For logout from application we can use httpcontext.signoutAsync(CookieAuthenticationDefaults.AuthenticationScheme)
+      2. OpenIdConnectDefaults.AuthenticationScheme Used to indicate OpenIdconnect authentication. E.g. For logout from Identity server we can use httpcontext.signoutAsync(CookieAuthenticationDefaults.OpenIdConnectDefaults.AuthenticationScheme)
            
             
 
