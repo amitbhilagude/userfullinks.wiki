@@ -48,7 +48,7 @@
       8. Logout Functionality
          1. Application logout needs to have delete cookie for that application.
          2. Needs to logout from Identityserver provider.
-      9. Id Token overview (JWT token with multiple parameters)
+      9. Id Token overview 
           1. Sub: Subject claim as user's identitifier
           2. Iss: Issuer of the identity token (Identity provider uri)
           3. Aud: Intended the audience for the token (Client Application id)
@@ -56,6 +56,10 @@
           5. exp: Token expiry time
           6. amr: Array to indicate authentication method e.g. pwd: is for password, option option is one time password or MFA etc.
           7. nonce: Number only once. Generated at client side and send it during request. Used to avoid cross side attack.
+      10. Access Token overview
+          1. Aud: Intented audience for the token. API Application ID and optional value https://identityserver/resources
+          2. client_id: application which requested token. this is Iss value in Id token.
+          2. Scope:  Same scopes requested
       10. Authorisation options
            1. Role based
            2. Claims based
