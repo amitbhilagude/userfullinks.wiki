@@ -30,6 +30,9 @@
            2.  Get Id token and access token from Authorization endpoints and used for short lived access.
         3. Hybrid flow (Token from Authorisation end points and Token endpoint for confidential clients)
            1.  Used for confidential clients earlier but with new security approach, it can be now used for Public clients. This is recommended for browser based clients.
+      6. Additional OAuth Flows
+          1. ResourcePasswordCredentials : Login screen in app. Should be avoided.
+          2. Client Credentials: CLient id and secrets. Server to server communication. No user environment.
       6. Response Types with Flow mapping(Grant type)
          1. Response Type: code  -> Authorization Code flow
          2. Response Type:  id_token  -> Implicit Code flow
