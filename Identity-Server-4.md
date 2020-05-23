@@ -55,21 +55,21 @@
           7. nonce: Number only once. Generated at client side and send it during request. Used to avoid cross side attack.
 
 **4. Microsoft .net core libraries functionalities**
-      1. CookieAuthenticationDefaults.AuthenticationScheme Used to indicate cookie based authentication. E.g. For logout from application we can use httpcontext.signoutAsync(CookieAuthenticationDefaults.AuthenticationScheme)
-      2. OpenIdConnectDefaults.AuthenticationScheme Used to indicate OpenIdconnect authentication. E.g. For logout from Identity server we can use httpcontext.signoutAsync(CookieAuthenticationDefaults.OpenIdConnectDefaults.AuthenticationScheme)
-      3. AddOpenIDConnect(OpenIdConnectDefaults.AuthenticationScheme) options
-          1. Options.Signscheme:  Cookieauthenticationdefaults
-          2. Authority: Identity server url
-          3. ClientID:  Client ID
-          4. Responsetype:  e.g "code"
-          5. Scope.add()   e.g add scopes
-          6. Options.ClaimsActions.remove or add
-          7. Savetoken:  ?
-          8. Client Secret
+   1. CookieAuthenticationDefaults.AuthenticationScheme Used to indicate cookie based authentication. E.g. For logout from application we can use httpcontext.signoutAsync(CookieAuthenticationDefaults.AuthenticationScheme)
+   2. OpenIdConnectDefaults.AuthenticationScheme Used to indicate OpenIdconnect authentication. E.g. For logout from Identity server we can use httpcontext.signoutAsync(CookieAuthenticationDefaults.OpenIdConnectDefaults.AuthenticationScheme)
+   3. AddOpenIDConnect(OpenIdConnectDefaults.AuthenticationScheme) options
+      1. Options.Signscheme:  Cookieauthenticationdefaults
+      2. Authority: Identity server url
+      3. ClientID:  Client ID
+      4. Responsetype:  e.g "code"
+      5. Scope.add()   e.g add scopes
+      6. Options.ClaimsActions.remove or add
+      7. Savetoken:  ?
+      8. Client Secret
       
 **5. IdentityServer4 functionalities**
-      1. Model/Account/AccountOptions:  Configurable account related functionalities. e.g. AutomaticRedirectAfterSignOut = true will redirect back to application home page and then will redirect to login page again.
-      2. Manage Claims : Option to delete or configure claims using JWTsecurityhandlers class.
+   1.  Model/Account/AccountOptions:  Configurable account related functionalities. e.g. AutomaticRedirectAfterSignOut = true will redirect back to application home page and then will redirect to login page again.
+   2.  Manage Claims : Option to delete or configure claims using JWTsecurityhandlers class.
           
            
             
