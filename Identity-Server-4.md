@@ -69,8 +69,8 @@
         1. CookieAuthenticationDefaults.AuthenticationScheme Used to indicate cookie based authentication. E.g. For logout from application we can use httpcontext.signoutAsync(CookieAuthenticationDefaults.AuthenticationScheme)
         2. OpenIdConnectDefaults.AuthenticationScheme Used to indicate OpenIdconnect authentication. E.g. For logout from Identity server we can use httpcontext.signoutAsync(CookieAuthenticationDefaults.OpenIdConnectDefaults.AuthenticationScheme)
         3. Options.accessdeniedpath: Custom access enied page error
-   2. to be added
-   3. AddOpenIDConnect(OpenIdConnectDefaults.AuthenticationScheme) options
+  
+   2. AddOpenIDConnect(OpenIdConnectDefaults.AuthenticationScheme) options
       1. Options.Signscheme:  Cookieauthenticationdefaults
       2. Authority: Identity server url
       3. ClientID:  Client ID
@@ -80,6 +80,10 @@
       7. Savetoken:  ?
       8. Client Secret
       6. TokenValidationparamters: Validate token and map jwt claims with .net roles
+   3. AddAuthentications(Identityserverauthenticationdefault.Authenticationscheme)
+      1. Used for API authorisation with bearer token.
+      2. .AddIdentityserver().   Authority: Name of identity provider
+      3. .AddIdentityserver().   API name: Resource API name
       
 **5. IdentityServer4 functionalities**
    1.  Model/Account/AccountOptions:  Configurable account related functionalities. e.g. AutomaticRedirectAfterSignOut = true will redirect back to application home page and then will redirect to login page again.
