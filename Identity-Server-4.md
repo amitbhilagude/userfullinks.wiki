@@ -53,6 +53,9 @@
           5. exp: Token expiry time
           6. amr: Array to indicate authentication method e.g. pwd: is for password, option option is one time password or MFA etc.
           7. nonce: Number only once. Generated at client side and send it during request. Used to avoid cross side attack.
+      10. Authorisation options
+           1. Role based
+           2. Claims based
 
 **4. Microsoft .net core libraries functionalities**
    1. CookieAuthenticationDefaults.AuthenticationScheme Used to indicate cookie based authentication. E.g. For logout from application we can use httpcontext.signoutAsync(CookieAuthenticationDefaults.AuthenticationScheme)
