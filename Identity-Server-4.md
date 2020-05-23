@@ -17,7 +17,7 @@
      4. Public Clients and Confidential clients:
         1. Public Client: Client which cannot store secret information e.g. Browser, WPF or MObile applications
         2. Confidential Clients: Client which can store secret information like client secret e.g. Server to server communication
-     5. OpenIDConnect Flows
+     5. OpenIDConnect Flows (Grant types)
         1. Authorisation code flow (Token from token endpoints)
            1.  Used for Confidential clients
            2.  Get access Token and refresh token from Token endpoints and used for long lived access.
