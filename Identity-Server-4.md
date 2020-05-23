@@ -14,6 +14,7 @@
         1. Authorisation endpoints: Used for retrieving authcode or token
         2. Redirecation\Callback endpoints: Used for delivering request infor: authcode or token
         3. Token endpoints:  Deliver token based on authcode or refresh token
+        4. UserInfo endpoints: User providing users claims. This can be included as part of above endpoint by configuring app registration properties however this we become very big token and challange or URI lengeth if redirecting back this info through URI
      4. Public Clients and Confidential clients:
         1. Public Client: Client which cannot store secret information e.g. Browser, WPF or MObile applications
         2. Confidential Clients: Client which can store secret information like client secret e.g. Server to server communication
@@ -41,12 +42,24 @@
               1. Redirect Uri or Formpost
          2. Backchannel communication (server to server communication)
               1. Token endpoint response mode
-      8. Logout Functionality:
-              1. Application logout needs to have delete cookie for that application.
-              2. Needs to logout from Identityserver provider.
+      8. Logout Functionality
+         1. Application logout needs to have delete cookie for that application.
+         2. Needs to logout from Identityserver provider.
+      9. Id Token overview (JWT token with multiple parameters)
+          1. Sub: ID token unique identifier.
+          2. Iss: Issuer of the identity token (Identity provider uri)
+          3. Aud: Intended the audience for the token (Client Application id)
+          4. iat: Token issued at
+          5. exp: Token expiry time
+          6. amr: Array to indicate authentication method e.g. pwd: is for password, option option is one time password or MFA etc.
+          7. nonce: Number only once. Generated at client side and send it during request. Used to avoid cross side attack.
+
 4. Microsoft .net core libraries functionalities
       1. CookieAuthenticationDefaults.AuthenticationScheme Used to indicate cookie based authentication. E.g. For logout from application we can use httpcontext.signoutAsync(CookieAuthenticationDefaults.AuthenticationScheme)
       2. OpenIdConnectDefaults.AuthenticationScheme Used to indicate OpenIdconnect authentication. E.g. For logout from Identity server we can use httpcontext.signoutAsync(CookieAuthenticationDefaults.OpenIdConnectDefaults.AuthenticationScheme)
+5. IdentityServer4 functionalities
+      1. Model/Account/AccountOptions:  Configurable account related functionalities. e.g. AutomaticRedirectAfterSignOut = true will redirect back to application home page and then will redirect to login page again.
+          
            
             
 
