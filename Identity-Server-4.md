@@ -21,7 +21,9 @@
         1. Authorisation code flow (Token from token endpoints)
            1.  Used for Confidential clients
            2.  Get access Token and refresh token from Token endpoints and used for long lived access.
-           3.  Authorisation code grant with PKCE protection is best practice.
+           3.  Authorisation code grant with PKCE protection is best practice. PKCE protection avoid Authorisation Code injection attack.
+           4.  Authorisation code with PKCE
+               1. SHA256 code is created at the client side and ask for code challange. When it is verified then Authorisaion code flow will start.
         2. Implicit flow (Token from Authorisation endpoints)
            1.  Used for public client
            2.  Get Id token and access token from Authorization endpoints and used for short lived access.
