@@ -1,13 +1,13 @@
-1. IdentityServer3 Overview
+1. **IdentityServer3 Overview**
      1. It works using Katana API.
      2. Uses custom framework called IdentityServerServiceFactory for Inmemoryclients, scopes and Users
-2. IdentityServer4 overview
+2. **IdentityServer4 overview**
      1. Use Serilog for logging
      2. Only call of Services.UseIdentityServer() takes of injecting all dependencies
      3. Use addsigningcredentials() for signing token. It requires certificate. Use tempsigningcredentials during development.
      4. Two Scopes only. IdentityResource and API resources. Clients Registration to define Granttype, secrets etc. Allowed scope in Client registration has defined API resource or Identity resources.
      5. Grant type is recommended as hybrid in Browser based application and avoid access token in browser.
-3. OpenIdconnect and Concepts
+3. **OpenIdconnect and Concepts**
      1. OpenIdConnect is extended version of OAuth 2 and recommended for web based application for Authentication and Fetch access token
      2. After retrieved ID token for IDP, Browser creates Claims identity and stores in Cookie and all upcoming request will have cookies sent as Identity so it is called Cookie based authentications.
      3. Endpoints: 
@@ -54,11 +54,22 @@
           6. amr: Array to indicate authentication method e.g. pwd: is for password, option option is one time password or MFA etc.
           7. nonce: Number only once. Generated at client side and send it during request. Used to avoid cross side attack.
 
-4. Microsoft .net core libraries functionalities
+**4. Microsoft .net core libraries functionalities**
       1. CookieAuthenticationDefaults.AuthenticationScheme Used to indicate cookie based authentication. E.g. For logout from application we can use httpcontext.signoutAsync(CookieAuthenticationDefaults.AuthenticationScheme)
       2. OpenIdConnectDefaults.AuthenticationScheme Used to indicate OpenIdconnect authentication. E.g. For logout from Identity server we can use httpcontext.signoutAsync(CookieAuthenticationDefaults.OpenIdConnectDefaults.AuthenticationScheme)
-5. IdentityServer4 functionalities
+      3. AddOpenIDConnect(OpenIdConnectDefaults.AuthenticationScheme) options
+          1. Options.Signscheme:  Cookieauthenticationdefaults
+          2. Authority: Identity server url
+          3. ClientID:  Client ID
+          4. Responsetype:  e.g "code"
+          5. Scope.add()   e.g add scopes
+          6. Options.ClaimsActions.remove or add
+          7. Savetoken:  ?
+          8. Client Secret
+      
+**5. IdentityServer4 functionalities**
       1. Model/Account/AccountOptions:  Configurable account related functionalities. e.g. AutomaticRedirectAfterSignOut = true will redirect back to application home page and then will redirect to login page again.
+      2. Manage Claims : Option to delete or configure claims using JWTsecurityhandlers class.
           
            
             
