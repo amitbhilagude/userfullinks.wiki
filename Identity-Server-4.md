@@ -61,8 +61,8 @@
           2. client_id: application which requested token. this is Iss value in Id token.
           2. Scope:  Same scopes requested
       10. Authorisation options
-           1. Role based
-           2. Claims based
+           1. Role based : Read claims from Authorisation and decide.
+           2. Attibute based: This is important for restrict API call for specific role
 
 **4. Microsoft .net core libraries functionalities**
    1. AddCookie:
