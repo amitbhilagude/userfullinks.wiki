@@ -63,6 +63,7 @@
       10. Authorisation options
            1. Role based : Read claims from Authorisation and decide.
            2. Attibute based: This is important for restrict API call for specific role
+           3. Authorisation Policies: Create custom policies based on roles
 
 **4. Microsoft .net core libraries functionalities**
    1. AddCookie:
