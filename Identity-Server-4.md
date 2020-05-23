@@ -46,7 +46,7 @@
          1. Application logout needs to have delete cookie for that application.
          2. Needs to logout from Identityserver provider.
       9. Id Token overview (JWT token with multiple parameters)
-          1. Sub: ID token unique identifier.
+          1. Sub: Subject claim as user's identitifier
           2. Iss: Issuer of the identity token (Identity provider uri)
           3. Aud: Intended the audience for the token (Client Application id)
           4. iat: Token issued at
