@@ -18,15 +18,22 @@
         1. Public Client: Client which cannot store secret information e.g. Browser, WPF or MObile applications
         2. Confidential Clients: Client which can store secret information like client secret e.g. Server to server communication
      5. OpenIDConnect Flows
-        1. Authorisation code (Token from token endpoints)
+        1. Authorisation code flow (Token from token endpoints)
            1.  Used for Confidential clients
            2.  Get access Token and refresh token from Token endpoints and used for long lived access.
+           3.  Authorisation code grant with PKCE protection is best practice.
         2. Implicit flow (Token from Authorisation endpoints)
            1.  Used for public client
            2.  Get Id token and access token from Authorization endpoints and used for short lived access.
         3. Hybrid flow (Token from Authorisation end points and Token endpoint for confidential clients)
            1.  Used for confidential clients earlier but with new security approach, it can be now used for Public clients. This is recommended for browser based clients.
-             
+      6. Response Types with Flow mapping
+         1. Response Type: code  -> Authorization Code flow
+         2. Response Type:  id_token  -> Implicit Code flow
+         3. Response Type:  id_token token  -> Implicit code Flow
+         4. Response Type: code id_token   -> Hybrid flow
+         5. Response Type:  code token  -> Hybrid flow
+         6. Response Type:  code id_token token  ->Hybrid Flow  
            
             
 
