@@ -34,6 +34,11 @@
          4. Response Type: code id_token   -> Hybrid flow
          5. Response Type:  code token  -> Hybrid flow
          6. Response Type:  code id_token token  ->Hybrid Flow  
+      7. Token delivery options (Response mode)
+         1. Front channel communication (Browser based applications) 
+              1. Redirect Uri or Formpost
+         2. Backchannel communication (server to server communication)
+              1. Token endpoint response mode
            
             
 
