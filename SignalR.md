@@ -14,3 +14,7 @@
 3. Client Implementation
       1. JavaScript Client: With or Without Proxy object
       2. .Net Client e.g. WPF
+4. Scale out Options using Backplane for multi server env.
+      1. Redis cache
+      2. Service bus
+      3. SQL DB broker message
