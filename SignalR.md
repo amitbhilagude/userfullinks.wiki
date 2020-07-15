@@ -1,0 +1,16 @@
+1. SignalR Overview
+     1. Used for realtime communications
+     2. It uses WebSocket, Server Side Events or Long Polling mechanism. We have option to keep fall back mechanism or keep only one.
+     3. Ports used by Websocket are 80(ws) or 443 (wss)
+     4. It uses Remote Procedure Call(RPC) to call function on client.
+     5. It calls negotiate function to create connection and find out socket supported.
+     6. It call start to establish connection.
+     7. Install nuget package asp.net signalR and create class inherited from Hub. Any method in hub is called by Client.
+2. Hub Implementation(Server)
+     1. Persistent connection: Class inherited from PersistentConnection class
+     2. Hub: Class inherted from Hub Class.
+     3. .Net core only supports Hub.
+     4. There is option to secure This connection and allow only specific user by Authorise attribute in Hub or Overriding Authorisemethod in persistent.
+3. Client Implementation
+      1. JavaScript Client: With or Without Proxy object
+      2. .Net Client e.g. WPF
