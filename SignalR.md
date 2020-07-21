@@ -18,3 +18,7 @@
       1. Redis cache
       2. Service bus
       3. SQL DB broker message
+5. Server hosting options with Azure SignalR
+      1. WebApp
+      2. Azure functions
+      3. Azure SignalR Rest APi which requires Port 5001 and 5002
