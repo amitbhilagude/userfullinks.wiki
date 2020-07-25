@@ -25,3 +25,4 @@
 6. AzureSignalR Services
       1. AzureSignalr Service support for highly scale managing connections. It can also have integration of Azure Function which is serverless and without managing additional App infrastructure for Hub.
       2. Connect\Disconnect mechanism doesn't support directly however it can be implemented using combination of Event grid subscription and azure function.
+      3. It supports over HTTP
