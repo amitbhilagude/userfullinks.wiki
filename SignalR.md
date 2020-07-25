@@ -22,3 +22,6 @@
       1. WebApp
       2. Azure functions
       3. Azure SignalR Rest APi which requires Port 5001 and 5002
+6. AzureSignalR Services
+      1. AzureSignalr Service support for highly scale managing connections. It can also have integration of Azure Function which is serverless and without managing additional App infrastructure for Hub.
+      2. Connect\Disconnect mechanism doesn't support directly however it can be implemented using combination of Event grid subscription and azure function.
