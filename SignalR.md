@@ -28,3 +28,7 @@
       3. It supports over HTTP
       4. Azure Signalr R built on top .net Core and internally it creates hub in cloud .net core based server.
       5. It open default 5 connection to this server which is good for most of the time however it you have large clients e.g. if you have 100,000 clients in total, the connection count can be increased to 10 or 15 for better throughput.
+7. Azure SignalR Billing model
+      1. No of connections and No of messages
+      2. Message size is not limited and message is splitted into multiple messages however it is recommended to use less than 2KB
+      3. Message count is greater than 2 KB will be splitted into multiple messages and one message to client to server + no of message from server to client. If it is one to one mapping then it will be 2 messages count per 2 messsage.
