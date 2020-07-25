@@ -26,3 +26,5 @@
       1. AzureSignalr Service support for highly scale managing connections. It can also have integration of Azure Function which is serverless and without managing additional App infrastructure for Hub.
       2. Connect\Disconnect mechanism doesn't support directly however it can be implemented using combination of Event grid subscription and azure function.
       3. It supports over HTTP
+      4. Azure Signalr R built on top .net Core and internally it creates hub in cloud .net core based server.
+      5. It open default 5 connection to this server which is good for most of the time however it you have large clients e.g. if you have 100,000 clients in total, the connection count can be increased to 10 or 15 for better throughput.
