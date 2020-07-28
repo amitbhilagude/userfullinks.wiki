@@ -1,7 +1,13 @@
-1. Administrator Creates APIs, Each API can be added to one or multiple Products, Developer Subscribe to Product to call these APIs.
+1. Azure API Management overview
+   1. Works as Gateway for Backend APIs
+   2. Developers can user developer portal for testing API using pages
+   3. Integration with Azure AD for B2B and B2C
+   4. Defining quotas for caller and throttling
+   5. Usage reports and Monitoring
+   6. IP filtering. mocking and response caching
 2. Components
    1.  API Gateway
-       1. Route Request to backend
+       1. Accepts Calls From Client and Redirect request to Backend API.
        2. Authentication check
        3. Caching
    2.  Azure Portal
