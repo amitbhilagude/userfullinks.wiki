@@ -8,10 +8,16 @@
 2. Components
    1.  API Gateway
        1. Accepts Calls From Client and Redirect request to Backend API.
-       2. Authentication check
-       3. Caching
+       2. Authentication Mechanism
+       3. Usage quota and call rate limit
+       4. Logs API call
+       5. Usage reports and monitoring
    2.  Azure Portal
-       1. Deployment
+       1. Admin Portal for API Management
+       2. Define or Import backend API schema
+       3. Logical APIs packaging in Products
+       4. Setup policies and quota(how different this with API gate quota)
+Deployment
        2. Manage Users
        3. Monitoring
    3.  Developer Portal
