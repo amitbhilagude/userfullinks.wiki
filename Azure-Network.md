@@ -20,6 +20,11 @@
                          1. 10.0.0.0 to 10.255.255.255.255 (10/8 Prefix)
                          2. 172.16.0.0 to 172.31.255.255 (172/16 Prefix) 
                          3. 192.168.0.0 to 192.168.255.255 (192.168/16 Prefix)
+                     3. No of available IPS(Azure reserves some IPs)
+                         1. /24-  255 
+                         2. /25-  128
+                         3. /26-   58
+                          4./29-     8 
 		b. Subnet is segment of vnet
 	3. Connectivity
 		a. Full connecivity in subnet of same vnet
