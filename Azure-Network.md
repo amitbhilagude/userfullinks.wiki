@@ -28,9 +28,9 @@
 		b. Subnet is segment of vnet
 	3. Connectivity
 		a. Full connecivity in subnet of same vnet
-		b. Vnet within region require vnet peering 
-		c. vnet cross region require backbone setup
-		d. all vnet communicate each other through global vnet setup
+		b. Vnet within region require vnet peering (Allowed upto 500)
+		c. vnet cross region require backbone setup called Global Vnet Peering
+		d. Spoke to spoke communication. each vnet should connect to all other Vnet. it is not best practice however it is possible using Global vNet peering, Site to Site VPn, express route or Network Virtual Applicance(NVA)
 	4. Network Security Group
 		a. Allow traffice between Vnets
 		b. Options to allow traffice
