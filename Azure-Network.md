@@ -14,7 +14,12 @@
 			i. Group of machine exposed over internet 
 		d. Routing
 	2. Vnet
-		a. Range IP address 
+		a. Range IP address
+                     1. Virtual network IP Range uses CIDR notation. e.g. 10.2.1.0/24 will allow all ip rages 10.2.1.0 to 10.2.1.255
+                     2. Commonly used ranges 
+                         1. 10.0.0.0 to 10.255.255.255.255 (10/8 Prefix)
+                         2. 172.16.0.0 to 172.31.255.255 (172/16 Prefix) 
+                         3. 192.168.0.0 to 192.168.255.255 (192.168/16 Prefix)
 		b. Subnet is segment of vnet
 	3. Connectivity
 		a. Full connecivity in subnet of same vnet
