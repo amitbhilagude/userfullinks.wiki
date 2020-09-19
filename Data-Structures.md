@@ -40,6 +40,7 @@
 			iv. Is it tail node
 		d. C#.net Linked List Class
 			i. https://www.geeksforgeeks.org/c-sharp-linkedlist-class/
+ 
 	4. Stack
 		a. Implementations Options
 			i. using Linked list
@@ -52,6 +53,7 @@
 		c.  Undo functionality using Stack 
 		d. C#.net Stack class
 			i. https://www.geeksforgeeks.org/c-sharp-stack-class/
+                        ii. https://www.geeksforgeeks.org/linked-list-set-2-inserting-a-node/
 	5. Queue
 		a. C#.net class
 			i. https://www.geeksforgeeks.org/c-sharp-queue-with-examples/
