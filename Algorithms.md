@@ -1,6 +1,7 @@
 1. Binary Search
 	○ For sorted order
-		§ https://www.geeksforgeeks.org/binary-search/l=0;r=length-1int mid = l + (r - l) / 2; 
+		§ https://www.geeksforgeeks.org/binary-search/
+                    l=0;r=length-1int mid = l + (r - l) / 2; 
 	○ Find square root (better solution at last)https://www.geeksforgeeks.org/square-root-of-an-integer/
 	
 	○ Guess number higher lowerImplemented in visual studio
