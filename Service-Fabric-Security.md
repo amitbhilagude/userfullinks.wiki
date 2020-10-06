@@ -1,4 +1,4 @@
-1. Node to Node Security Certificates
+1. Cluster and server certificate (required)
    1. This is required to communicate nodes securely.
    2. It uses Primary and Secondary(Optional) certificate.
    3. Authentication with management endpoint or Service fabric explorer same certificate will be used.
