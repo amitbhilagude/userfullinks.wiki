@@ -86,9 +86,22 @@ Resource Governance
              1. More access to Service Fabric APIs
              2. Advantages: It is reliable means services stays up in unreliable environment.  Availability, Scalability and Consistency
              3. Only two methods: One for Listening WebAPI port and RunAsync to write business logic.
+             4. When to use Reliable services
+                1. You want your service's code (and optionally state) to be highly available and reliable.
+                2. You need transactional guarantees across multiple units of state (for example, orders and order line items).
+                3. Your application’s state can be naturally modeled as Reliable Dictionaries and Queues.
+                4.  Your applications code or state needs to be highly available with low latency reads and writes.
+                5. Your application needs to control the concurrency or granularity of transacted operations across one or more Reliable Collections.
+                6. You want to manage the communications or control the partitioning scheme for your service.
+                7. Your code needs a free-threaded runtime environment.
+                8. Your application needs to dynamically create or destroy Reliable Dictionaries or Queues or whole Services at runtime.
+                9. You need to programmatically control Service Fabric-provided backup and restore features for your service’s state.
+                10. Your application needs to maintain change history for its units of state.
+                11. You want to develop or consume third-party-developed, custom state providers.
          2. Stateful
              1. Service manages the state of the Service.
              2. Let's say we want to write a service that processes images. To do this, the service takes in an image and the series of conversions to perform on that image. This service returns a communication listener (let's suppose it's a WebAPI) that exposes an API like ConvertImage(Image i, IList<Conversion> conversions). When it receives a request, the service stores it in a IReliableQueue, and returns some ID to the client so it can track the request.In this service, RunAsync() could be more complex. The service has a loop inside its RunAsync() that pulls requests out of IReliableQueue and performs the conversions requested. The results get stored in an IReliableDictionary so that when the client comes back they can get their converted images.
+            
          3. Stateless
              1. Similar like any other Application where state managed by external application like DB.
              2. Available Reliable collections. Reliable collections are set of APIs mentioned in Microsoft.ServiceFabric.Data.Collections managing states.
