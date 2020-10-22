@@ -8,6 +8,7 @@
 		c. Azure Functions
 			i. Good for event driven
 			ii. Options for schedulling
+       
 	2. Installations
 		a. Cloud
 		b. On-Prem
@@ -74,6 +75,7 @@
 			i. With Powershell
 			ii. Storing state
 Resource Governance
+16. Orchestrations: Takes card deploying, upgrading applications\containers in nodes without human interaction. Takes cares of failover mechanims.
 
 
 --------------------------------------------------------------------------------------------------------
