@@ -88,6 +88,7 @@ Resource Governance
              3. Only two methods: One for Listening WebAPI port and RunAsync to write business logic.
          2. Stateful
              1. Service manages the state of the Service.
+             2. Let's say we want to write a service that processes images. To do this, the service takes in an image and the series of conversions to perform on that image. This service returns a communication listener (let's suppose it's a WebAPI) that exposes an API like ConvertImage(Image i, IList<Conversion> conversions). When it receives a request, the service stores it in a IReliableQueue, and returns some ID to the client so it can track the request.In this service, RunAsync() could be more complex. The service has a loop inside its RunAsync() that pulls requests out of IReliableQueue and performs the conversions requested. The results get stored in an IReliableDictionary so that when the client comes back they can get their converted images.
          3. Stateless
              1. Similar like any other Application where state managed by external application like DB.
              2. Available Reliable collections. Reliable collections are set of APIs mentioned in Microsoft.ServiceFabric.Data.Collections managing states.
