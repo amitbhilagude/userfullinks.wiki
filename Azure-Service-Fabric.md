@@ -75,7 +75,24 @@
 			i. With Powershell
 			ii. Storing state
 Resource Governance
-16. Orchestrations: Takes card deploying, upgrading applications\containers in nodes without human interaction. Takes cares of failover mechanims.
+1. Orchestrations: Takes card deploying, upgrading applications\containers in nodes without human interaction. Takes cares of failover mechanims.
+2. Service Fabric Programming Models
+     1. Guest Executable Application:
+        1. Runs as exe in Service Fabric
+     2. Containers
+        1. Create docker image, upload into Library and run as container
+     3. Reliable Services
+         1. Overview
+             1. More access to Service Fabric APIs
+             2. Advantages: It is reliable means services stays up in unreliable environment.  Availability, Scalability and Consistency
+             3. Only two methods: One for Listening WebAPI port and RunAsync to write business logic.
+         2. Stateful
+             1. Service manages the state of the Service.
+         3. Stateless
+             1. Similar like any other Application where state managed by external application like DB.
+             2. Available Reliable collections. Reliable collections are set of APIs mentioned in Microsoft.ServiceFabric.Data.Collections managing states.
+             3. Common example of stateless service, WebAPI called by Front end application and later forward request to the Stateful Service. which response back later.
+ 
 
 
 --------------------------------------------------------------------------------------------------------
