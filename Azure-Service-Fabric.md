@@ -14,7 +14,7 @@
 		c. Dev workstations
 			i. VS 2019 /17 service fabric feature
 			ii. Service fabric SDK ( Through Web platform Installer)
-			iii. Service fabric setup is done using OneBox(need to be explored)
+			iii. Service fabric setup is done using OneBox. OneBox is docker image in ACR
 	3. Stateful and Stateless service
 		a. Stateful need to have state so that It will not authenticate for same user again  
 		b. Recommended to use state less 
