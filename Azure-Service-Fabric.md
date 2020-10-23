@@ -119,7 +119,7 @@ Resource Governance
              1. Service Fabric integrates with ASP.NET Core so you can write both stateless and stateful ASP.NET Core applications that take advantage of Reliable Collections and Service Fabric's advanced orchestration capabilities.
 
          5. Reliable Actors
-             1. Build on top of Reliable services. 
+             1. Build on top of Reliable services. It is independent unit works in single threaded environment. If you have scenarios that some programs needs to run independently of each other. Actor concurrently run as many as tasks. It takes care of becoming active and garbage collection dispose whenever use. It requires to call proxy method to create a actor and call object.
              2. It built using Open sources framework [Orleans](https://www.microsoft.com/en-us/research/project/orleans-virtual-actors/?from=https%3A%2F%2Fresearch.microsoft.com%2Fen-us%2Fprojects%2Forleans%2F) which uses which uses Virtual Actor Pattern. It is Reliable actor Framework. 
              3. It uses [Actor Model](https://en.wikipedia.org/wiki/Actor_model). In response to a message it receives, an actor can: make local decisions, create more actors, send more messages, and determine how to respond to the next message received. Actors may modify their own private state, but can only affect each other indirectly through messaging
              4. The Reliable Actor framework provides built-in communication for actors and pre-set state persistence and scale-out configurations.
