@@ -134,7 +134,36 @@ Resource Governance
     2.  Different roles are defined to manage application e.g. Service Developer(service.menifest), Application Developer(application.menifest), Application Adminstrator(Packaging, override changes from applcation tempates), Operator(Deployment)
 4. Service Fabric Managed Cluster
     1. Currently in preview, Help to provision cluster easily. Existing deployment requires to add public IP, ILB, VMSS, Storage etc.
+4. Service Fabric best practices
+    1. There is already production readyness checklist which is recommended option.
+    2. Application Design
+        1. Use of API gateway like Azure APIM, Traefik, Application Gateway etc.
+        2. Recommended to use Stateless service and use of external DB.
+        3. Application diagnostics will be done using App Insights
+     3. Security
+         1. Key Vaults is recommended option for secret management like Certificate
+         2. ACL
+         3. TLS 1.2
+      3. Networking pattern e.g. Load balancer
+      4. Capacity Planning
+          1. Reliablity level and Durablity level
+          2. Bronze, Silver, Gold, Platinum which help to define Replicaset and seed node count 
+          3. Autoscaling, Verticale scaling and Horizontal scaling
+      5. Deployment should be Infrastructure as code i.e. ARM template
+      6. Fabric Transport communication for Reliable actors
+      7. Primary node should D2V2 or highly SKU with atlest 50 GB HDD capacity
+      8. Production cluster must be secure
+      9. Add resource constraints at node level so that they don't consume more than 75% nodes
+      10. Load and Scale test to Identity the capacity requirements
+      11. Logging and Monitoring for Service Fabric cluster, VMSS, Application using Azure Monitor
+      12. Cluster must have primary and secondary certificate
+      13. Seperate cluster for Dev, staging and Prod
+      14. Turn off automatic updates on Prod and turn on Dev and Stage and test
+      15. CI-CD pipeline for deployment
 
+5. Instance and Replicas
+      1. An instance of a stateless service is a copy of the service logic that runs on one of the nodes of the cluster. An instance within a partition is uniquely identified by its InstanceId
+      2. A replica of a stateful service is a copy of the service logic running on one of the nodes of the cluster. In addition, the replica maintains a copy of the state of that service.       
 --------------------------------------------------------------------------------------------------------
 1. Dev Setup and Build Application
      https://docs.microsoft.com/en-us/azure/service-fabric/service-fabric-quickstart-dotnet
