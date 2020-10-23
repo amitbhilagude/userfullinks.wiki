@@ -98,13 +98,21 @@ Resource Governance
                 9. You need to programmatically control Service Fabric-provided backup and restore features for your service’s state.
                 10. Your application needs to maintain change history for its units of state.
                 11. You want to develop or consume third-party-developed, custom state providers.
-         2. Stateful
+        2. Reliable collections. Reliable collections are set of APIs mentioned in Microsoft.ServiceFabric.Data.Collections managing states. Reliable collection as Dictionary and Queue.
+             1. Add Key into Dictionary requires to Create ITrasaction object from StateManager
+             2. AddAsync will add into temp dictionary by using ITransaction object created. Keep lock for 4 s.
+             3. CommitAsync() will commit record into log. Any change after AddAsync before commit for key will be not be committed as there is already lock. 
+             5.  Read from reliable dictionary is immutable. If we wish to update kay again, it need be created as new object. TO avoid such mistakes use of System.Collections.Immutable class and seal class which is stored in a key.
+             4. HasPersistedState is true for Volatile Reliable persistent. That means state will be not stored in disc and improve latency.
+             5. Reliable queue can be used if there are multiple producers and consumers.Simmilar to dictionary it also have Enqueueasync and Dequeueasync then commitAsync.
+             6. Serialisation and Deseriliastion will be done using IStatemanager serialise object(IStateSerialise). Custom serialisation will be done using by inheriting it.
+         3. Stateful
              1. Service manages the state of the Service.
              2. Let's say we want to write a service that processes images. To do this, the service takes in an image and the series of conversions to perform on that image. This service returns a communication listener (let's suppose it's a WebAPI) that exposes an API like ConvertImage(Image i, IList<Conversion> conversions). When it receives a request, the service stores it in a IReliableQueue, and returns some ID to the client so it can track the request.In this service, RunAsync() could be more complex. The service has a loop inside its RunAsync() that pulls requests out of IReliableQueue and performs the conversions requested. The results get stored in an IReliableDictionary so that when the client comes back they can get their converted images.
             
-         3. Stateless
+         4. Stateless
              1. Similar like any other Application where state managed by external application like DB.
-             2. Available Reliable collections. Reliable collections are set of APIs mentioned in Microsoft.ServiceFabric.Data.Collections managing states.
+            
              3. Common example of stateless service, WebAPI called by Front end application and later forward request to the Stateful Service. which response back later.
  
          4. ASP.Net Core
