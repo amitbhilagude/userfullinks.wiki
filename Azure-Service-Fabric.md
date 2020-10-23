@@ -129,6 +129,11 @@ Resource Governance
         3. It uses [Actor Model](https://en.wikipedia.org/wiki/Actor_model). In response to a message it receives, an actor can: make local decisions, create more actors, send more messages, and determine how to respond to the next message received. Actors may modify their own private state, but can only affect each other indirectly through messaging
        4. The Reliable Actor framework provides built-in communication for actors and pre-set state persistence and scale-out configurations.
        5. Create class by inheriting Actor Class and expose that class by IActorInterface
+3. Service Fabric Application Life Cycle
+    1.  Follows same deployment life cycle like earlier application. Design, develop, Testing, Maintainance etc.
+    2.  Different roles are defined to manage application e.g. Service Developer(service.menifest), Application Developer(application.menifest), Application Adminstrator(Packaging, override changes from applcation tempates), Operator(Deployment)
+4. Service Fabric Managed Cluster
+    1. Currently in preview, Help to provision cluster easily. Existing deployment requires to add public IP, ILB, VMSS, Storage etc.
 
 --------------------------------------------------------------------------------------------------------
 1. Dev Setup and Build Application
