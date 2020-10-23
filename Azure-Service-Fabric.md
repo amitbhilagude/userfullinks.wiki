@@ -121,7 +121,7 @@ Resource Governance
               1. Create Sealed class by Inheriting from Web in stateless service which has CreateServiceInstanceListeners methods which return Kerstel communication listeners. Uses Microsoft.ServiceFabric.AspNetCore nugetpackage package includes the UseServiceFabricIntegration extension method on IWebHostBuilder that adds Service Fabric–aware middleware. It also have dependency injection statelessservicecontext.
               2. Create Sealed class by Inheriting from Date in statefulservice which has CreateServiceInstanceListeners methods which return Kerstel communication listeners. Uses Microsoft.ServiceFabric.AspNetCore nugetpackage package includes the UseServiceFabricIntegration extension method on IWebHostBuilder that adds Service Fabric–aware middleware. It also have dependency injection of statefulsrvice context and statemanager.
              3. Communcation between two services will be done using Reverseproxy which needs to be enabled during SF deployment and port.
-             4. Web Projects needs to have this port and url configured as it will be in same node. It uses HTTPCLient object for communication.
+             4. Web Projects will use proxyaddress and port to communicate with backend services. Using httpclient.
 
    5. Reliable Actors
         1. Build on top of Reliable services. It is independent unit works in single threaded environment. If you have scenarios that some programs needs to run independently of each other. Actor concurrently run as many as tasks. It takes care of becoming active and garbage collection dispose whenever use. It requires to call proxy method to create a actor and call object.
