@@ -12,4 +12,6 @@
    1. InOrder, Go to node->left;validation  of current node;node->right
    2. PreOrder, validation of current node->Go to node->left;Go to node->right
    3. PostOrder, node->left;node->right and then node validations
+4. Dynamics Programming
+   1. Devide problems into subproblems and use already computed  value for overlapping subproblem
            
