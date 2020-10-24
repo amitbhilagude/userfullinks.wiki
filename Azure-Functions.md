@@ -26,7 +26,7 @@
    1. Extension of Azure functions which is stateful functions. It is good for some of the pattern. It has OrchestrationTrigger attributes which comes under Azure.WebJob.Extensions.Durable nuget package which gives IDurableOrchestrationContext object.It uses Durable Tasks Open source framework.
       1. Function chaining Pattern: We can call one function get the result and call another function in sequential way. Await here will make main function on sleep and we don't have charge for sleep time.
       2. Fan-in and Fan-Out pattern: This pattern basically we do by call function, put data into queue and use of http trigger. This will be managed by durable function in few lines of code.Where we add these into Task object and complete using Task.WhenAll.
-      3. Async http call where we have orchestarator start and it return endpoint for status. which we can run to check the status.
+      3. Async http call where we have orchestrator start and it return endpoint for status. which we can run to check the status. Function orchestrator is An orchestration is a collection of functions or steps, called actions in Logic Apps, that are executed to accomplish a complex task
       4. Monitoring
       5. Human Interaction: auto approval etc.
       6. Aggregrator
