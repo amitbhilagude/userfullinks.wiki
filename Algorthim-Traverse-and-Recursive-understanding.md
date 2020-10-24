@@ -8,7 +8,7 @@
    2. It will not return back so not uses backtracking
    3. Every visited nodes will be stored in queue so it will require o(n) space
    4. Queue will be dequeue when we reach to the level with the FIFO mechanism 
-3. Tree recursive algorithm uses many techniques. InOrder, PreOrder and PostOrder. 
+3. Tree recursive algorithm uses many techniques. InOrder, PreOrder and PostOrder.  For recusion we use DFS
    1. InOrder, Go to node->left;validation  of current node;node->right
    2. PreOrder, validation of current node->Go to node->left;Go to node->right
    3. PostOrder, node->left;node->right and then node validations
