@@ -36,7 +36,7 @@ https://github.com/ntedgi/Huffman-Compression-Algorithm
 		1) Divide problem into sub problems and avoid computing. E.g. fabanoci series.
 		2) Memorisation 
 		3) Tabulation
-8. Depth First Search or DFS for a Graph
+8. Depth First Search or DFS for a Graph. These are special technique for Graph and as Tree is also Graph we use this mechanism
 	i. Traverse to adjacent vertices and set flat for visited as Graph has circular traversal
 9. DFS vs BFS
       1. Depth First search. 
