@@ -32,3 +32,13 @@
       6. Aggregrator
 5. Good comparison on automation process. Should we use Azure function, Power Automate, Logic Apps or WebJobs
       [comparision](https://docs.microsoft.com/en-us/azure/azure-functions/functions-compare-logic-apps-ms-flow-webjobs?toc=/azure/azure-functions/durable/toc.json)
+      7. Durable Entity: It is durable function used to manage and update the state using IDurableEntityClient attribute.
+      8. Durable Http: Call HTTP API directly from Orchestration function.
+6. Durable Function Types
+      1. Orchestrator Functions : It takes cared of executing activity functions which actions needs to executed.
+      2. Activity Functions : Activity functions are the basic unit of work in a durable function orchestration. For example, you might create an orchestrator function to process an order. The tasks involve checking the inventory, charging the customer, and creating a shipment. Each task would be a separate activity function
+      3. Entity Functions: Entity functions define operations for reading and updating small pieces of state. We often refer to these stateful entities as durable entities. Like orchestrator functions, entity functions are functions with a special trigger type, entity trigger. They can also be invoked from client functions or from orchestrator functions. Unlike orchestrator functions, entity functions do not have any specific code constraints. Entity functions also manage state explicitly rather than implicitly representing state via control flow.
+      4. Client Functions: 
+7. Function developer reference:
+      [Developer reference](https://docs.microsoft.com/en-us/azure/azure-functions/functions-dotnet-class-library?tabs=v2%2Ccmd#functions-class-library-project)
+
