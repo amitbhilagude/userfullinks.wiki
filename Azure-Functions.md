@@ -30,3 +30,5 @@
       4. Monitoring
       5. Human Interaction: auto approval etc.
       6. Aggregrator
+5. Good comparison on automation process. Should we use Azure function, Power Automate, Logic Apps or WebJobs
+      [comparision](https://docs.microsoft.com/en-us/azure/azure-functions/functions-compare-logic-apps-ms-flow-webjobs?toc=/azure/azure-functions/durable/toc.json)
