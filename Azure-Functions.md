@@ -21,4 +21,5 @@
    2. Premium Plan: Keep prewarmed instanced and pay for them. Any additional resource require will pay based on their code run. Calcuated based on CPU duration and Memory.
    3. App Service Plan:  Run your functions just like your web apps. If you use App Service for your other applications, your functions can run on the same plan at no additional cost.
    4. Additional charges will be required for http trigger as it internally uses another function which is called Proxy function. This function will be used to keep httpconnection live and it will be charged from the time it requested and until we got complete response.
+   5. Execution time varies based on Plan. e.g. Consumption has default 5 mins and can be increased to 10 mins. Premium and app services has default 30 and can be increased to unlimited.
   
