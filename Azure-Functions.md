@@ -17,6 +17,8 @@
    8. Service Bus Queue: Connect to other Azure or on-premises services by responding Service Bus queue messages
    9. Service Bus Topic: Connect other Azure services or on-premises services by responding to Service Bus topic messages
 3. Function Plans
-   1. Consumption Plan: Pay for code run time
-   2. Premium Plan: Keep prewarmed instanced and pay for them. Any additional resource require will pay based on their code run
+   1. Consumption Plan: Pay for code run time. Billed on per second code execution. Execution is no of time function is executed and Executed time is function run time and memory in GB used. Consider a case where the amount of memory used by the function stays constant. In this case, calculating the cost is simple multiplication. For example, say that your function call consumed 0.5 GB for 3 seconds. Then the execution is 1 and execution cost is 0.5GB * 3s = 1.5 GB-seconds. Memory usage is rounded up to the nearest 128-MB bucket. When your process is using 160 MB, you're charged for 256 MB. It has free plan for every month upto 1 million executions time and 400K GB-Seconds. Then it will charge per GB and per million executions. 
+   2. Premium Plan: Keep prewarmed instanced and pay for them. Any additional resource require will pay based on their code run. Calcuated based on CPU duration and Memory.
    3. App Service Plan:  Run your functions just like your web apps. If you use App Service for your other applications, your functions can run on the same plan at no additional cost.
+   4. Additional charges will be required for http trigger as it internally uses another function which is called Proxy function. This function will be used to keep httpconnection live and it will be charged from the time it requested and until we got complete response.
+  
