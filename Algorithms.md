@@ -38,5 +38,16 @@ https://github.com/ntedgi/Huffman-Compression-Algorithm
 		3) Tabulation
 8. Depth First Search or DFS for a Graph
 	i. Traverse to adjacent vertices and set flat for visited as Graph has circular traversal
+9. DFS vs BFS
+      1. Depth First search. 
+           1. In this search, every node is visited with inorder, preorder or post order traversal
+           2. It will return back to the root and then look for rest node so it uses backtracking.
+           3. It will only keep track of adjacent nodes only so space is O(1)
+           4. We can also use stack for this. so it uses LIFO mechanism
+      2. Breadth First search
+            1. It will find height nodes and start traversing for every level starting from root.
+            2. It will not return back so not uses backtracking
+            3. Every visited nodes will be stored in queue so it will require o(n) space
+            4. Queue will be dequeue when we reach to the level with the FIFO mechanism
  
 
