@@ -13,6 +13,7 @@
 	https://www.geeksforgeeks.org/find-first-and-last-positions-of-an-element-in-a-sorted-array/
 	○ Find K closest element in given value
 	https://www.geeksforgeeks.org/find-k-closest-elements-given-value/
+ check the difference of left and right element with current elements, smaller difference will have continue traversing
 2. Array and strings
 	○ Fixed array
 	○ Dynamic array implementation
