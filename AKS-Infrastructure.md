@@ -1,5 +1,6 @@
 1. Concepts
     1. AKS vs AKS Engine
+        1. AKS engine is core part of AKS who takes care of creation, operation and scaling of cluster
     2. Cluster, Kubernates Master, Node and Pods
     3. Containers e.g. Docker
     4. ACR
