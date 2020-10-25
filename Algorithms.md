@@ -2,25 +2,25 @@
 	○ For sorted order
 		§ https://www.geeksforgeeks.org/binary-search/
                     l=0;r=length-1int mid = l + (r - l) / 2; 
-	○ Find square root (better solution at last)https://www.geeksforgeeks.org/square-root-of-an-integer/
+	○ Find square root (better solution at last) https://www.geeksforgeeks.org/square-root-of-an-integer/
 	
 	○ Guess number higher lowerImplemented in visual studio
 	○ Search in rotated sorted array
-	 https://www.geeksforgeeks.org/search-an-element-in-a-sorted-and-pivoted-array/
+	 https://www.geeksforgeeks.org/search-an-element-in-a-sorted-and-pivoted-array/
 	○ Find Bad version
-	○ Find peak elementhttps://www.geeksforgeeks.org/find-minimum-element-in-a-sorted-and-rotated-array/
+	○ Find peak element https://www.geeksforgeeks.org/find-minimum-element-in-a-sorted-and-rotated-array/
 	○ Last position in sorted array
 	https://www.geeksforgeeks.org/find-first-and-last-positions-of-an-element-in-a-sorted-array/
 	○ Find K closest element in given value
-	https://www.geeksforgeeks.org/find-k-closest-elements-given-value/
+	https://www.geeksforgeeks.org/find-k-closest-elements-given-value/
 2. Array and strings
 	○ Fixed array
 	○ Dynamic array implementation
-	https://www.geeksforgeeks.org/how-do-dynamic-arrays-work/
+	https://www.geeksforgeeks.org/how-do-dynamic-arrays-work/
 3. Greedy Algorithm Technique
-https://www.geeksforgeeks.org/greedy-algorithms/e.g. Knapsack problem
+https://www.geeksforgeeks.org/greedy-algorithms/ e.g. Knapsack problem
 4. Backtracking techniques
-https://www.geeksforgeeks.org/backtracking-introduction/
+https://www.geeksforgeeks.org/backtracking-introduction/ 
 5. Dynamic Programming
 https://www.geeksforgeeks.org/dynamic-programming/
 
