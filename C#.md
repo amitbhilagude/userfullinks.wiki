@@ -29,6 +29,16 @@
    2. Init only setters: Replacement of set in property if we wish make property as immutable type
    3. Top level setters: Reduce of line of code to one line
    4. Pattern matching enhancement
+4. Asynchronous Programming
+   1. C# Supports Task based Asynchronous pattern(TAP)
+   2. Two Cases: Await method will allow UI to be responsive.
+      1. I/O Bound Code : you await an operation that returns a Task or Task<T> inside of an async method.
+      2. CPU Bound code : you await an operation that is start another background thread using Task.run so main thread will not be blocked and you can still continue.
+    3. Advantages 
+       1. UI is responsiveness and it will not blocked
+       2. Free up threads at server side until we get response. 
+       3. You can use await operation for the variable which return response that means you can still do some computation which is not dependent of this implementation.
+
    
 
 
