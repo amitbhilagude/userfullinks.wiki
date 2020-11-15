@@ -17,5 +17,7 @@
    14. Properties and Fields: Extension of fields with get or set accessors as well option to set them read only etc.
    15. Indexers: Accessed with [] with index assigned same as array
    16. Events: Event is member that enables class or object to provide notification. E.g. Item in list collection is changed can have eventhandler defined and get notified. More details are here. https://docs.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/program-building-blocks
+   17. Async-await: Tell programmer to wait until task is complete. Flow doesn't go to next statement like JavaScript but it will free up resource.
+   18. Attributes: Help to attach attributes runtime .e.g Create helpattribute inherited from attribute class and use it in everywhere to display url or topic
 
  
