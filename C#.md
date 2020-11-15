@@ -46,6 +46,8 @@
 7. How make variables Thread safe
     1. Use of thread safe collections . https://docs.microsoft.com/en-us/dotnet/standard/collections/thread-safe/
     2. Any variable is shared then put lock so that no other thread will udpate it
+8. Net Framework 4 and above recommended approach to use above feature. To get more details about basic thread and how to create base thread use this option. https://docs.microsoft.com/en-us/dotnet/standard/threading/using-threads-and-threading
+
  
 
    
