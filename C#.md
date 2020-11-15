@@ -1,0 +1,20 @@
+1. Features
+   1. NullableType:  Sytem.Nullable<dataType> e.g. System.Nullable<int> a; shortform. int?
+   2. Delegates: Similar to function pointer in c++. Declare delegates and pass a method which has same declarations. Call delegate object with input paramters.
+   3. Pattern matching: Used for matching type. If condition is used for matching value however "Is" used for data type matching. Var is also type of pattern matching where value is stored based on the type.
+   4. SafeDirect Memory access: In c or C++, we allocate memory and get the address and read value. Challange with this approach is we have to make sure we dellocate whenever is required and do the memory management. c# CLR overcome this issue and we will not get to know where these address gets allocated. It still possible to allocate address in c# using pointer but it is called unsafe call as we will have manage memory again.
+   5. Garbage collection
+   6. Exception Handeling
+   7. Lambda Expression
+   8. Query Syntax: Working with data source for any query
+   9. Value Type and Reference Type
+   10. Tuples
+   11. Virtual Method: Run time it decides which methods gets called.
+       1. Virtual and override keyword: Base class method will be overridden with inherited method 
+       2. Abstract method: Only allowed in Abstract class. This method doesn't have any body in abstract class and it needs to be overridden by inherited class with method.
+   12: Method overloading or polymorphism: Same method signature with different possible paramters
+   13. Generic collections
+   14. Properties and Fields: Extension of fields with get or set accessors as well option to set them read only etc.
+   15. Indexers: Accessed with [] with index assigned same as array
+   16.
+ 
