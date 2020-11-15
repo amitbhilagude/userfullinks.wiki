@@ -16,5 +16,6 @@
    13. Generic collections
    14. Properties and Fields: Extension of fields with get or set accessors as well option to set them read only etc.
    15. Indexers: Accessed with [] with index assigned same as array
-   16.
+   16. Events: Event is member that enables class or object to provide notification. E.g. Item in list collection is changed can have eventhandler defined and get notified. More details are here. https://docs.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/program-building-blocks
+
  
