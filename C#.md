@@ -27,6 +27,8 @@
 3. C# 9.0 Features
    1. Record Type: Immutable type
    2. Init only setters: Replacement of set in property if we wish make property as immutable type
+   3. Top level setters: Reduce of line of code to one line
+   4. Pattern matching enhancement
    
 
 
