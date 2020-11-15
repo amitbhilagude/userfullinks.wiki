@@ -38,7 +38,10 @@
        1. UI is responsiveness and it will not blocked
        2. Free up threads at server side until we get response. 
        3. You can use await operation for the variable which return response that means you can still do some computation which is not dependent of this implementation.
-5. Parallel Programming
+5. Tasks Parallel Library
+    1. Task.Run
+6. ParallelExtensions
+    1. Parallel.Foreach
  
 
    
