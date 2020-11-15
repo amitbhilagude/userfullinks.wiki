@@ -38,10 +38,14 @@
        1. UI is responsiveness and it will not blocked
        2. Free up threads at server side until we get response. 
        3. You can use await operation for the variable which return response that means you can still do some computation which is not dependent of this implementation.
+     4. Async await can be only used if there is continuation after this and you need to wait. Else you can also return task here
 5. Tasks Parallel Library
     1. Task.Run
 6. ParallelExtensions
     1. Parallel.Foreach
+7. How make variables Thread safe
+    1. Use of thread safe collections . https://docs.microsoft.com/en-us/dotnet/standard/collections/thread-safe/
+    2. Any variable is shared then put lock so that no other thread will udpate it
  
 
    
