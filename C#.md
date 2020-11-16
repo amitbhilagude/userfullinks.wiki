@@ -52,6 +52,9 @@
    2. Thread gets created using passing method into Thread class. It has own local copy of variables as well as they can share the variable. So processes are completely isolated however Threads are can have shared resource. If any Thread has shared resources and if you wish to implement specific task by only once, it doesn't guarantee that it may work as they are quicker in milliseconds and any flag which is used to validate may not be set. The recommmnded option here is to use lock. Create lock object and use lock(object){} that means any other thread will wait until first thread releases the lock.
   3. Thread pool: It used to enqueue Thread and manage them. There is property MaxThread and MinThread. We can set them to make sure how much max thread can spin. This should be aligned with processor count. Environment.ProcessorCount will get the Count and Max Thread could set based on ProcessorCount e.g. ProcessorCount *2. Alternate option 
   4. Foreground and Background Thread: Only difference between them is Background thread will be aborted if Foreground which was initiated existed. You can set any Thread is background Thread using IsThread Property. Thread.sleep can be used to block thread for some time. If you wish wait for primary Thread until Thread completely executed then use Thread.Join
+  5. Exception handling should be done at per Thread. Exception thrown by worker thread will not be caught by Main Thread
+  6. Tasks: Task is similar like Thread however it has additional feature to get return from Task, do the sequential activities and so on. It require similar implementation like Thread to start, wait and so on. If you need return from Task then it needs to be defined Task<datatype> e.g. Task<string> and return variable will Result property to get the result. More important when we do async call we will have to careful to use Result here but use await.
+ 7.
 
 
  
