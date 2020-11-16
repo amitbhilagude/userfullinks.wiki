@@ -46,7 +46,13 @@
 7. How make variables Thread safe
     1. Use of thread safe collections . https://docs.microsoft.com/en-us/dotnet/standard/collections/thread-safe/
     2. Any variable is shared then put lock so that no other thread will udpate it
-8. Net Framework 4 and above recommended approach to use above feature. To get more details about basic thread and how to create base thread use this option. https://docs.microsoft.com/en-us/dotnet/standard/threading/using-threads-and-threading
+8. Net Framework 4 and above recommended approach to use above feature. 
+9. MultiThreading concepts
+   1. Context Switching: Every application has atleast one thread called Main thread and you can spin additional thread using Sytem.Threading.Thread class. When we run these application these threads run and context switching between them is managed by Operating system so neither developer nor .Net CLR has control it. Process is program unit with set instructions which is called executables and it can multiple threads to run this instructions.
+   2. Thread gets created using passing method into Thread class. It has own local copy of variables as well as they can share the variable. So processes are completely isolated however Threads are can have shared resource. If any Thread has shared resources and if you wish to implement specific task by only once, it doesn't guarantee that it may work as they are quicker in milliseconds and any flag which is used to validate may not be set. The recommmnded option here is to use lock. Create lock object and use lock(object){} that means any other thread will wait until first thread releases the lock.
+  3. Thread pool: It used to enqueue Thread and manage them. There is property MaxThread and MinThread. We can set them to make sure how much max thread can spin. This should be aligned with processor count. Environment.ProcessorCount will get the Count and Max Thread could set based on ProcessorCount e.g. ProcessorCount *2. Alternate option 
+  4. Foreground and Background Thread: Only difference between them is Background thread will be aborted if Foreground which was initiated existed. You can set any Thread is background Thread using IsThread Property. Thread.sleep can be used to block thread for some time. If you wish wait for primary Thread until Thread completely executed then use Thread.Join
+
 
  
 
