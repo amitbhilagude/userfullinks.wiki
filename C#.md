@@ -54,7 +54,7 @@
   4. Foreground and Background Thread: Only difference between them is Background thread will be aborted if Foreground which was initiated existed. You can set any Thread is background Thread using IsThread Property. Thread.sleep can be used to block thread for some time. If you wish wait for primary Thread until Thread completely executed then use Thread.Join
   5. Exception handling should be done at per Thread. Exception thrown by worker thread will not be caught by Main Thread
   6. Tasks: Task is similar like Thread however it has additional feature to get return from Task, do the sequential activities and so on. It require similar implementation like Thread to start, wait and so on. If you need return from Task then it needs to be defined Task<datatype> e.g. Task<string> and return variable will Result property to get the result. More important when we do async call we will have to careful to use Result here but use await.
- 7.
+ 7. Continueation: We can have task chaining and pass result of task to another task. Task1 which is run first will have continuetionWith method which can another task and get the result of Task1
 
 
  
