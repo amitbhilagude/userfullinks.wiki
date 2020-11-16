@@ -55,6 +55,26 @@
   5. Exception handling should be done at per Thread. Exception thrown by worker thread will not be caught by Main Thread
   6. Tasks: Task is similar like Thread however it has additional feature to get return from Task, do the sequential activities and so on. It require similar implementation like Thread to start, wait and so on. If you need return from Task then it needs to be defined Task<datatype> e.g. Task<string> and return variable will Result property to get the result. More important when we do async call we will have to careful to use Result here but use await.
  7. Continueation: We can have task chaining and pass result of task to another task. Task1 which is run first will have continuetionWith method which can another task and get the result of Task1
+ 8. Inclusive and Exclusive locks: Type of lock used for allowing only one thread to access or multiple thread to access.
+ 9. Thread lock and monitor class used for Inclusive locks. lock will have currly braces to define scope till which statement it needs be locked and release. Monitor has start and end method and block between them will work as thread. 
+10. Nested Lock: Lock can be nested however outer lock will be decision maker when to release it. This could be scenerio that each method has own locks and they get called from another method which also have a lock.
+11. Deadlock: Situation where thread is blocked with lock and there is no way to exist. This situation happened for scenario like Nestedlock is used multiple Threads.
+12. ReaderAndWriteLock: Set read lock or write lock. you can set this and release it.
+13. Mutex: This is signalling mechansim and it will acquire by specific thread and work on task
+14. Semaphore: semaphone is extension where same task can be splitted into mulitple threads.
+15. Mutex vs Semaphore examples
+
+Consider the standard producer-consumer problem. Assume, we have a buffer of 4096 byte length. A producer thread collects the data and writes it to the buffer. A consumer thread processes the collected data from the buffer. Objective is, both the threads should not run at the same time.
+
+Using Mutex:
+
+A mutex provides mutual exclusion, either producer or consumer can have the key (mutex) and proceed with their work. As long as the buffer is filled by producer, the consumer needs to wait, and vice versa.
+
+At any point of time, only one thread can work with the entire buffer. The concept can be generalized using semaphore.
+
+Using Semaphore:
+
+A semaphore is a generalized mutex. In lieu of single buffer, we can split the 4 KB buffer into four 1 KB buffers (identical resources). A semaphore can be associated with these four buffers. The consumer and producer can work on different buffers at the same time.
 
 
  
