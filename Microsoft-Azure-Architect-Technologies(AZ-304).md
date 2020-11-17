@@ -40,6 +40,7 @@
          3. Service endpoints and private endpoints
             1. Service Endpoints: Enable access of Azure Resources within Virtual network e.g. Access of Microsoft.stroage in vent
             2. Private endpoint: Enable access of Azure PaaS through private endpoint e.g. Enable access of log analytics in On-Prem
+      8. Design migration
 
 
 
