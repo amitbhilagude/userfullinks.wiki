@@ -23,6 +23,7 @@
        1. Access Keys
        2. Shared Access Signature
        3. Role Based Access Control(RBAC)
+       4. Deploy them into vnet so that only accessible in private space.
 
       
   
