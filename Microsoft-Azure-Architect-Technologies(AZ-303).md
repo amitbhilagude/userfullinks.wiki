@@ -39,6 +39,14 @@
     7. VMSS: Good for autoscaling and load balancing
     8. ARM templates: Deployment Automations
     9. Azure Automations: It used for automating some of tasks in Azure. Create the set of instructions of powershell in runbook and schedule it.
+4. Active Directory
+    1. Authorisation and Authentication
+    2. Set custom domain to change onmicrosoft.com to corporate name
+    3. Identity Protection on any suspicious activity detection
+    4. Free and Premium plan
+    5. Multiple Azure Tenants in one subscription
+5. Hybrid Identities
+    1. AD Connect: Tool to sync On-prem Identities to the Azure AD. Also provide features like password writeback and so on.
 
 
 
