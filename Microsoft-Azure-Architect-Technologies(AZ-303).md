@@ -47,6 +47,12 @@
     5. Multiple Azure Tenants in one subscription
 5. Hybrid Identities
     1. AD Connect: Tool to sync On-prem Identities to the Azure AD. Also provide features like password writeback and so on.
+6. Azure Migration
+    1. VM migration assistance: Assistance of VM Migrations.
+    2. DB Migration Assistance: Assistance of DB migration
+    3. Storage Migration Assistance with Azure Data box:  External device provided by Microsoft where you can copy all data and send over to Microsoft and they will take care of restoring into Cloud
+
+     
 
 
 
