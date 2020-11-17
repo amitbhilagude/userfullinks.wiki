@@ -1,0 +1,36 @@
+1. Design Monitoring
+   1. Cost Optimization
+       1. Azure Advisor Recommendation
+       2. Pay as Go VM reservation for 1 to 3 years 
+       3. Use of existing on-prem licenses e.g. Windows or SQL Server license
+       4. VM scheduling and stop them when they are not required
+       5. Use of serverless model to reduce the cost. e.g. azure functions or SQL server also have serverless model
+       6. Autoscaling
+    2. Logging and Monitoring
+       1. Azure Sentinel 
+          1. Alert Detection
+          2. Threat detections
+          3. Proactive Hunting
+          4. Threat Response
+          5. Manage data into workbooks and can be used for reporting
+       2. Azure AD
+           1. AD Connect
+           2. SSO
+           3. MFA
+           4. Self service password reset
+    4. Storage
+        1. Choose best storage option
+            1. Relational or Non Relational
+            2. Relational DB depends on how much read or write. Should we use SQL DB or Sql Data Ware house(Synpse analysis) good for big data and reporting
+            3. Non Relational DB: Cheap option or better through put. SQL or Cosmos
+            4. Storage types: 
+               1. Access Tiers: Hot, cool and Archive. 
+               2. Plans: Standard and Premium storage
+
+    5. Data Integration
+        1. Azure Data Factory
+        2. Azure Databricks: This is another option to instead of factory with additional option of running notebook. There is also recommendation to use both based on data source you have.
+
+
+            
+
