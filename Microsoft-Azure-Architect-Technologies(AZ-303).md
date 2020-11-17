@@ -27,6 +27,19 @@
    3. Replication and Failover
        1. Replicate data into multiple region for better throughput
        2. Replicate data into primary secondary region for disaster recovery
+3. Virtual Machines
+    1. Supports Windows and Linux
+    2. Different plans available like General(CPU and Memory balanced), Memory optimized, Computing optimized, GUI optimized, Storage optimized and High Performance computing
+    3. High availability and Second point failure: Load balancing, Availability Set and Availability Zone.
+       1. Availiblity Set: In Same data center/building with different physical infrastructure/harware
+       2. Availiblity Zone: In different data center of same region.
+    4. SLA: Only available for premium or standards plans. Need to consider always for production workload.
+    5. Dedicated host: If there is requirement to dedicated infrastructure for VMs only for you and this is the options. If we don't use these options then infrastructure is always shared with VMs/Customers etc.
+    6. Disks are encrypted by default so it can only decrypted using Keys
+    7. VMSS: Good for autoscaling and load balancing
+    8. ARM templates: Deployment Automations
+    9. Azure Automations: It used for automating some of tasks in Azure. Create the set of instructions of powershell in runbook and schedule it.
+
 
 
       
