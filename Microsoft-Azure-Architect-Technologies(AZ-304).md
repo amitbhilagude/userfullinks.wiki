@@ -32,6 +32,16 @@
         1. Azure Data Factory
         2. Azure Databricks: This is another option to instead of factory with additional option of running notebook. There is also recommendation to use both based on data source you have.
     6. Design Business Continuity: 
+        1. Azure Data Backup
+           1. Azure Backup has different process for each service. E.g. Backup Sql Managed Instance and SQL into VM have different processes
+    7. Design Network
+         1. DNS: Private and Public
+         2. network peering
+         3. Service endpoints and private endpoints
+            1. Service Endpoints: Enable access of Azure Resources within Virtual network e.g. Access of Microsoft.stroage in vent
+            2. Private endpoint: Enable access of Azure PaaS through private endpoint e.g. Enable access of log analytics in On-Prem
+
+
 
 
             
