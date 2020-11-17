@@ -60,6 +60,21 @@
 10. Azure Policies
     1. Out of the box policies available and can be created at the multiple level like at subscription, resource group etc level
     2. You can create custom policies as well
+11. App Services and Azure Functions
+12. Logic Apps
+13. Containers
+14. noSQL database
+     1. No SQL database specifically designed for high scale and through put and they are not relational databases
+     2. noSQL DBs
+        1. Azure Table Storage: Cheapest option but not a good performance
+        2. Cosmos DB: First choice for noSQL. Good option with better performance
+15. SQL 
+     1. SQL Server on VMs
+     2. SQL Server Instances
+     3. SQL Server DBs
+         1. Platform as Service: Fixed price billing
+         2. Serverless: Pay as go per usage
+     
 
      
 
