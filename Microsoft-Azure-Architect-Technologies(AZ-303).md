@@ -15,5 +15,14 @@
        1. Provides usage
        2. Provides forecast for the month
        3. Set Budget
+2. Azure Storage
+   1. Managed Storage and UnManaged Storage
+       1. Managed storage which is managed by us and not Microsoft .e.g. Buy additional space into Hard disk and which will have fixed cost
+       2. Unmanaged storage which is managed by Microsoft and it is charged based on GB per month and Read/Write transactions
+   2. Authentication with Storage
+       1. Access Keys
+       2. Shared Access Signature
+       3. Role Based Access Control(RBAC)
+
       
   
