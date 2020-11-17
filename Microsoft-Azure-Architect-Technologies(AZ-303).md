@@ -24,6 +24,10 @@
        2. Shared Access Signature
        3. Role Based Access Control(RBAC)
        4. Deploy them into vnet so that only accessible in private space.
+   3. Replication and Failover
+       1. Replicate data into multiple region for better throughput
+       2. Replicate data into primary secondary region for disaster recovery
+
 
       
   
