@@ -26,10 +26,12 @@
             4. Storage types: 
                1. Access Tiers: Hot, cool and Archive. 
                2. Plans: Standard and Premium storage
+               3. Kind: General Purpose V1, Blob and General Purpose V2
 
     5. Data Integration
         1. Azure Data Factory
         2. Azure Databricks: This is another option to instead of factory with additional option of running notebook. There is also recommendation to use both based on data source you have.
+    6. Design Business Continuity: 
 
 
             
