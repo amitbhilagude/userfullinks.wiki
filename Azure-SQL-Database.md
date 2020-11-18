@@ -31,3 +31,14 @@
     1. PaaS offering which gives 100% compatiblity with On-Prem Azure SQL DB version
     2. It is mid offering between Azure SQL DB and Sql server on VMs. which offers more Azure features than Sql Server on VM.
     3. Only drawback it has is it takes hours to provision or delete this instance.
+5. Azure SQL Backup
+    1. Automated backup mechanism of Azure with three types:
+       1. Full Backup: Taken every week
+       2. Differential Backup: Taken every 12 hours
+       3. Transaction Log backup: Taken every 5-10 mins
+    2. Backup get stored in RA-GRS blob storage
+    3. Backup transit in Secured as well as blob storage
+6. Retention Period
+    1. Point in time(Short Term)- 7-35 days. Default is 7 days
+    2. Long Term retention- Up to 10 years - This option is not available in SQL Managed Instance. Alternative option to run SQL Agent to copy backup into Blob.
+ 
