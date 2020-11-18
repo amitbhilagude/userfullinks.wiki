@@ -1,22 +1,30 @@
 1. IaaS vs PaaS
    1. IaaS as SQL Server on VM. Where we managed that instance, apply patches and so on. This option usually choose if you are migrating on-Prem DB into Cloud and you wish to do lift and shift operations without any changes in Database. 
    2. PaaS is Azure SQL Database where we don't have to worry about underline infrastructure and it's maintainance. It is DB as a Service model with pay-as-a-go options. It has additional features like Auto scaling, Business Intelligence and so on.It also have another option called Azure SQL Managed Instance and it is closer to the on-prem database.
-2. Deployment Options
-   1. Single DB: Single DB Instance
-   2. Elastic Pool: Collection of single DB Instance with shared memory and CPU
-   3. Managed Instance: Set of Databases used together. Closer to the IaaS services offering and good for on-prem migration.
-3. Purchasing Model
-   1. Database Transaction Unit(DTU) Based: Fixed resources(CPU, Memory and Hardwares) get assigned. Need clear understanding of how much DTU is needed for your requirement. There is also DTU calculator.
-   2. vCore Based: Option to choose Hardware, Memory and CPU. This will be straight forward model for on-prem shifting as we can choose same CPU and Memory as on-prem. This is recommended option from Microsoft. Azure SQL Managed instance will only support this model.
-4. Service Tier
-   1. General Purpose \ Standard
-   2. Business critical \ Premium
-   3. Hyperscale
-5. Logical Server
-    1. This server needs to be created when we create Single DB or Elastic pool.
-    2. This is bit different thatn SQL Server as we don't have any control except servername, username and password. Which is used for connecting DB.
-    3. It is important have all Single DB under one logical server for elastic pool offering.
-6. Azure SQL Managed Instance
+2. SQL Server on VM
+   1. Select SQL Server on VM option which provides options to select SQL Server Version and VM size.
+3. Azure SQL Database
+   1. Purchasing Model
+       1. Database Transaction Unit(DTU) Based: Fixed resources(CPU, Memory and Hardwares) get assigned. Need clear understanding of how much DTU is needed for your requirement. There is also DTU calculator.
+       2. vCore Based: Option to choose Hardware, Memory and CPU. This will be straight forward model for on-prem shifting as we can choose same CPU and Memory as on-prem. This is recommended option from Microsoft. Azure SQL Managed instance will only support this model.
+   2. Service Tier
+      1. General Purpose \ Standard
+      2. Business critical \ Premium
+      3. Hyperscale
+   3. Logical Server
+      1. This server needs to be created when we create Single DB or Elastic pool.
+      2. This is bit different thatn SQL Server as we don't have any control except servername, username and password. Which is used for connecting DB.
+      3. It is important have all Single DB under one logical server for elastic pool offering.
+   4. Deployment Options
+       1. Single DB: Single DB Instance
+       2. Elastic Pool: Collection of single DB Instance with shared memory and CPU
+   5. Security
+       1. Encrypted in transit
+       2. TLS
+       3. Encrypted disk
+       4. Firewall rules to allow IP or Vnet
+       5. Private Endpoint
+4. Azure SQL Managed Instance
     1. PaaS offering which gives 100% compatiblity with On-Prem Azure SQL DB version
     2. It is mid offering between Azure SQL DB and Sql server on VMs. which offers more Azure features than Sql Server on VM.
     3. Only drawback it has is it takes hours to provision or delete this instance.
