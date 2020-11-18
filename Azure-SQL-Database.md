@@ -41,4 +41,16 @@
 6. Retention Period
     1. Point in time(Short Term)- 7-35 days. Default is 7 days
     2. Long Term retention- Up to 10 years - This option is not available in SQL Managed Instance. Alternative option to run SQL Agent to copy backup into Blob.
+7. Database restoring is basically restoring new database and not replacing the existing one.
+8. Scheduled Job
+    1. Elastic Pool Schedule
+       1. Supports SQL databases as well as Elastic pool
+       2. Schedule T-SQL scripts to query data from single DB, Elastic Pool, Subscriptions, Regions etc.
+       3. Implementation Flow
+           1. Create Job DB: Blank DB to store Job definitions and logging
+           2. Create Target: Target could be any Single DB, Elastic Pool or SQL Data Warehouse
+           3. Create Job agent: to set Target
+           4. Schedule it
+     
+    2. SQL Agent Schedule
  
