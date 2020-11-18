@@ -1,6 +1,6 @@
 1. IaaS vs PaaS
-   1. IaaS as SQL Server on VM. Where we managed that instance, apply patches and so on. This option usually choose if you are migrating on-Prem DB into Cloud and you wish to do lift and shift operations without any changes in Database. It also have another option called Azure SQL Managed Instance and it is closer to the on-prem database.
-   2. PaaS is Azure SQL Database where we don't have to worry about underline infrastructure and it's maintainance. It is DB as a Service model with pay-as-a-go options. It has additional features like Auto scaling, Business Intelligence and so on.
+   1. IaaS as SQL Server on VM. Where we managed that instance, apply patches and so on. This option usually choose if you are migrating on-Prem DB into Cloud and you wish to do lift and shift operations without any changes in Database. 
+   2. PaaS is Azure SQL Database where we don't have to worry about underline infrastructure and it's maintainance. It is DB as a Service model with pay-as-a-go options. It has additional features like Auto scaling, Business Intelligence and so on.It also have another option called Azure SQL Managed Instance and it is closer to the on-prem database.
 2. Deployment Options
    1. Single DB: Single DB Instance
    2. Elastic Pool: Collection of single DB Instance with shared memory and CPU
@@ -16,3 +16,7 @@
     1. This server needs to be created when we create Single DB or Elastic pool.
     2. This is bit different thatn SQL Server as we don't have any control except servername, username and password. Which is used for connecting DB.
     3. It is important have all Single DB under one logical server for elastic pool offering.
+6. Azure SQL Managed Instance
+    1. PaaS offering which gives 100% compatiblity with On-Prem Azure SQL DB version
+    2. It is mid offering between Azure SQL DB and Sql server on VMs. which offers more Azure features than Sql Server on VM.
+    3. Only drawback it has is it takes hours to provision or delete this instance.
