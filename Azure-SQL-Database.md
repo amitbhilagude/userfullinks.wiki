@@ -53,4 +53,14 @@
            4. Schedule it
      
     2. SQL Agent Schedule
+       1. Supported SQL Managed Instances
+9. SQL Data Sync
+     1. Use cases
+         1. Create identical database to manage workload
+         2. Sync On-prem DB with Azure DB
+         3. Sync data into multiple Regions
+     2. This is not recommended option for below requirements
+         1. DR: We should use Geo redundancy feature
+         2. Read only: we should use replica feature
+         3. Migration of on-prem to Azure DBs:  Azure Migration Service
  
