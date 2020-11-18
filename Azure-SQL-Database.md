@@ -24,6 +24,9 @@
        3. Encrypted disk
        4. Firewall rules to allow IP or Vnet
        5. Private Endpoint
+       6. Threat detection
+       7. Row level Security
+       8. Integration with Azure AD
 4. Azure SQL Managed Instance
     1. PaaS offering which gives 100% compatiblity with On-Prem Azure SQL DB version
     2. It is mid offering between Azure SQL DB and Sql server on VMs. which offers more Azure features than Sql Server on VM.
