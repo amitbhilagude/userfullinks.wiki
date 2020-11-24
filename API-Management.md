@@ -4,7 +4,8 @@
    3. Integration with Azure AD for B2B and B2C
    4. Defining quotas for caller and throttling
    5. Usage reports and Monitoring
-   6. IP filtering. mocking and response caching
+   6. IP filtering. mocking
+   7. Set response cache for specific time either in built in APIM cache or External cache called Redis
 2. Components
    1.  API Gateway
        1. Accepts Calls From Client and Redirect request to Backend API.
