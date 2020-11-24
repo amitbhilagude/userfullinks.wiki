@@ -32,7 +32,7 @@
 13. Nested components
       1. pass data to nested components @inputs and get data back to container components @output
 14. Service
-       Dependency injection using at root or component level
+       Dependency injection using at root or component level using import
 15. Observable and Subscribe method for async API call
 16. Routing 
       1. url based
