@@ -14,7 +14,7 @@
     2. Register provider in subscription: Microsoft.containerservice and Microsoft.ContainerInstance.
     3. Azure CLI
     4. kubectl tool
-    5. SSH Key pair
+    5. SSH Key pair. SSH: Basically created for admin to execute task in server from remote command. More details about difference between SSH and HTTPS are here: https://www.rapidsslonline.com/ssl/difference-between-ssh-and-ssl/#:~:text=SSH%2C%20or%20Secure%20Shell%2C%20is,part%20of%20a%20network%20remotely.
 3. Networking
      1. Consideration
           1. Do we need isolated cluster 
