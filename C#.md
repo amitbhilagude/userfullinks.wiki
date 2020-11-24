@@ -1,6 +1,6 @@
 1. Features
    1. NullableType:  Sytem.Nullable<dataType> e.g. System.Nullable<int> a; shortform. int?
-   2. Delegates: Similar to function pointer in c++. Declare delegates and pass a method which has same declarations. Call delegate object with input paramters.
+   2. Delegates: Similar to function pointer in c++. Declare delegates and pass a method which has same declarations. Call delegate object with input paramters. e.g. https://www.tutorialsteacher.com/csharp/csharp-delegates
    3. Pattern matching: Used for matching type. If condition is used for matching value however "Is" used for data type matching. Var is also type of pattern matching where value is stored based on the type.
    4. SafeDirect Memory access: In c or C++, we allocate memory and get the address and read value. Challange with this approach is we have to make sure we dellocate whenever is required and do the memory management. c# CLR overcome this issue and we will not get to know where these address gets allocated. It still possible to allocate address in c# using pointer but it is called unsafe call as we will have manage memory again.
    5. Garbage collection
