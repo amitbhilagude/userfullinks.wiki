@@ -30,11 +30,11 @@
               define interface, import angular component and define method
 12. Custom pipes or data transformation under components
 13. Nested components
-        pass data to nested components @inputs and get data back to container components @output
+      1. pass data to nested components @inputs and get data back to container components @output
 14. Service
        Dependency injection using at root or component level
-15.Observable and Subscribe method for async API call
-16.Routing 
+15. Observable and Subscribe method for async API call
+16. Routing 
       1. url based
       2. (#)type routing
 
