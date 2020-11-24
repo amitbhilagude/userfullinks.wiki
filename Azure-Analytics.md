@@ -20,7 +20,7 @@
 			i. Copy data action
 		g. Pipeline 
 			i. Schedule and monitoring 
-                f. Supports two features          
+              f. Supports two features          
                         1. Pipeline
                         2. SQL Server integration Services
 
