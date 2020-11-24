@@ -45,3 +45,4 @@
       1. use [assembly: FunctionsStartup(typeof(class))] from Microsoft.Azure.Functions.Extensions.DependencyInjection for namespace.
       2. Inherit startup class public class Startup : FunctionsStartup. which will have multiple method. Configure is one of them for dependency injection
       3.Create method which has FunctionName has attribute e.g. [FunctionName("GetAssignment")]
+      4. FunctionsStartup is main attribute which is part of Microsoft.Azure.Functions.Extensions.DependencyInjection 
