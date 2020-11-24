@@ -186,4 +186,13 @@ Resource Governance
 
 3. Best Practices in Security, Scaling,  Monitoring and Production readiness checklist
      https://docs.microsoft.com/en-us/azure/service-fabric/service-fabric-best-practices-overview
-
+4. Service Fabric deployment using Powershell
+     1. Login to Azure
+     2. Create Resource Group
+     3. Create key Vault
+     4. Create self signed certificate and upload certificate in key vault
+     5. Virtual Machine Scale Set
+     6. Load balancer
+     7. Storage account
+     8. Create Service Fabric cluster: Update Certificate thumbprint, Management Endpoint, Cluster Reliability and Durability level
+     
