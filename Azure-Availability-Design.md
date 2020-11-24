@@ -12,6 +12,9 @@
 		a. Check azure site
 		b. Good for disasters recovery and high availablity 
 		c. Primary and secondary region for N- tier applications 
+                d. Microsoft takes care make any one of the regions always up during maintenance.
+                e. Good for data redundancy. See more details for storage here. Data get synced to the secondary region and it makes it available.
+               https://docs.microsoft.com/en-us/azure/storage/common/storage-redundancy#geo-redundant-storage
 	5. Azure Architecture site for best practices and pattern
 	6. Autoscale 
 		a. VM autoscale set 
