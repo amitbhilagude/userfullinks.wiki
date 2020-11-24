@@ -24,4 +24,5 @@
                         1. Pipeline
                         2. SQL Server integration Services
 
-         4. Sql data warehousing\Synopsis services 
+         4. Azure Synapse Analysis (Formally known As Azure SQL Data Warehouse)
+               1. It also have new features called Synapse Analysis Feature(Currently in preview)
