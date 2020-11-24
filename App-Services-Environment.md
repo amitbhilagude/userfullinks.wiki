@@ -66,6 +66,7 @@
 		c. Version in Azure
 			i. ASEv1
 			ii. ASev2
+                        iii. ASEV3(Public preview)
 	9. Deployment Options (deployment center options in ASE)
 		a. Directly from Visual studio with contribute access
 		b. Publish profile 
