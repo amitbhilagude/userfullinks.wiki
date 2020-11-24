@@ -41,4 +41,7 @@
       4. Client Functions: 
 7. Function developer reference:
       [Developer reference](https://docs.microsoft.com/en-us/azure/azure-functions/functions-dotnet-class-library?tabs=v2%2Ccmd#functions-class-library-project)
-
+8. How to create function
+      1. use [assembly: FunctionsStartup(typeof(class))] from Microsoft.Azure.Functions.Extensions.DependencyInjection for namespace.
+      2. Inherit startup class public class Startup : FunctionsStartup. which will have multiple method. Configure is one of them for dependency injection
+      3.Create method which has FunctionName has attribute e.g. [FunctionName("GetAssignment")]
