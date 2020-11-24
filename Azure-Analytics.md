@@ -20,4 +20,8 @@
 			i. Copy data action
 		g. Pipeline 
 			i. Schedule and monitoring 
-Sql data warehousing 
+                f. Supports two features          
+                        1. Pipeline
+                        2. SQL Server integration Services
+
+         4. Sql data warehousing\Synopsis services 
