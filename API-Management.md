@@ -6,7 +6,7 @@
    5. Usage reports and Monitoring
    6. IP filtering. mocking
    7. Set response cache for specific time either in built in APIM cache or External cache called Redis
-
+   8. Azure API versioning
 2. Components
    1.  API Gateway
        1. Accepts Calls From Client and Redirect request to Backend API.
