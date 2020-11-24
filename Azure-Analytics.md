@@ -6,6 +6,7 @@
                           Analytics platform similar like Databricks. It uses U-SQL Query
                        2. Data Lake Store: Feature as part of Storage account to store Raw data with hierarchal namespace and access to the files directly. Ideally blob stores data into binary, this helps to store data in actual HDD and access it directly.  it will have input to the Any analytics platform like Data lake analytics, Databriks so one.
 	2. Comparision 
+             More details are here:
 		https://www.clearpeaks.com/cloud-analytics-on-azure-databricks-vs-hdinsight-vs-data-lake-analytics/
 	3. Azure data factory 
 		a. Server less no code architecture 
