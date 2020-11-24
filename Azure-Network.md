@@ -77,6 +77,7 @@
 			iii. Egress
 			iv. Service provider
 		e. Route filter
+               https://azure.microsoft.com/en-in/blog/expressroute-or-virtual-network-vpn-whats-right-for-me/
 	15. Network monitoring
 		a. Azure Monitor
 		b. Azure Network watcher
