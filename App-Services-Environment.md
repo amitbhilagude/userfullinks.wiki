@@ -88,4 +88,11 @@
 			i. Microsoft 
 			ii. Verizone etc.
 			iii. Akmai
+         12. Deployment SLots
+         13. Networking
+             1. vNet Integration: Securely access resources from vNet
+             2. Hybrid Connection: Site to Point connection. Access resources from On-Prem which is Hybrid manager installed
+             3. Azure Front Door with WAF
+             4. Azure CDN
+             5. IP restrictions
 		
