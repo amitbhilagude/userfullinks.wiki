@@ -3,14 +3,14 @@
 2. Index.html
 		a. Start up file
 3. Components
-     Each component has @componennt and Class
-       1. Class
-                 i. Properties and Methods 
-	     2. Decorator
-		          i. @components 
-			       1) Selector 
-			       2) Viewhtml
-                               3) StyleUrls
+     Each component has @componet and Class
+   1. Class
+         1. Properties and Methods 
+   2. Decorator
+         1. @components 
+              1) Selector: Name used for registering component in html
+              2) Viewhtml
+              3) StyleUrls
 
 
 4. Setup sample application
