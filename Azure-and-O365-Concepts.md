@@ -11,7 +11,7 @@
 		c. Saas
 			i. Softwares available over ineterent e.g O365
 	3. Microsoft 365
-		a. Solution including o365, Windows 10 Enterprise and Enterprise mobility + Security (EMS)
+		a. Solution including o365, Windows 10 Enterprise and Enterprise, mobility and Security (EMS)
 		b. EMS
 			i. Azure AD
 			ii. Intune
