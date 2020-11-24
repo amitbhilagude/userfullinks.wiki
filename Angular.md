@@ -3,8 +3,9 @@
 2. Index.html
 		a. Start up file
 3. Components
-             1. Class
-                          i. Properties and Methods 
+     Each component has @componennt and Class
+       1. Class
+                 i. Properties and Methods 
 	     2. Decorator
 		          i. @components 
 			       1) Selector 
