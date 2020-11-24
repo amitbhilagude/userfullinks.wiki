@@ -6,6 +6,7 @@
    5. Usage reports and Monitoring
    6. IP filtering. mocking
    7. Set response cache for specific time either in built in APIM cache or External cache called Redis
+
 2. Components
    1.  API Gateway
        1. Accepts Calls From Client and Redirect request to Backend API.
@@ -30,5 +31,11 @@ Deployment
    1.  Administrator
    2.  Developers
    3.  Guests
+6. Pricing(Very expensive: Dev plan starts from 3K rs Per month)
+   1. Consumption plan: Pay as go for number of request but very limited in feature e.g. No developer portal, no external cache or no AD intergation
+   2. Developer portal: 
+   3. Basic Plan
+   4. Standard Plan
+   5. Premium plan
 
   
