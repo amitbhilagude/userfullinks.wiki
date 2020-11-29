@@ -31,7 +31,7 @@
 					a) App services autoscale however it will have fixed monthly charges of app service.
 	7. Storage account availability 
 		a. 3 option
-			i. LHS
+			i. LRS
 			ii. ZRS
 			iii. Read only GRS
 				1) New connection string   for secondary region.
