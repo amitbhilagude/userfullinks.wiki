@@ -1,4 +1,4 @@
-1. Tenancy Patterns
+1. Tenancy Patterns: https://docs.microsoft.com/en-us/azure/azure-sql/database/saas-tenancy-app-design-patterns
    1. Standalone single-tenant app with single-tenant database
       1. Each app instance is installed in a separate Azure resource group.
       2. Each tenant database is deployed as a single database
