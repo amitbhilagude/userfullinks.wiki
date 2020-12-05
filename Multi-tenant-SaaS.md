@@ -27,7 +27,7 @@
 2. Best Practices Multi-tenant app with a single multi-tenant database
    1. Use of Elastic pool with Autoscale feature enabled.
    2. Automatate all Database management tasks e.g. Tenant or DB provisioning
-   3. Provisioning Database and schema will be done using ARM template, backpac, and db-copy
+   3. Provisioning Database and schema will be done using the Elastic Database Client Library
    4. One dedicated database for Catalog DB. It can have details about the Tenant, the Plan associated with it, Performance we would be having. Schema change versions.
    5. Monitoring and Alerting of Database and App will be done using Azure Monitor
    6. Geo distributed tenant DBs
@@ -38,6 +38,9 @@
    9. Tenant Self service where restore data from the specific date for a specific date using the self-service option
    10. Disaster recovery and restoring a large number of DBs from the Geo-replication region
    11. Cross Tenant Analytics: Query across cross tenants and ETA
+   12. Tenant Database connection via the catalog. To avoid database bottleneck use Elastic Database client library which will cache connection string per location and avoid a round of DB per location. Scenario explained here https://www.youtube.com/watch?v=jjNmcKBVjrc&t=1 at 59 minutes.
+   13. Use of custom ARM template to provision Tenant and DB in a few mins.
+   
  
 
  
