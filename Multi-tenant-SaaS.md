@@ -22,7 +22,24 @@
       3. Each tenant will have one shard.
       4. Additional application catalog Database is required to map tenant and Shard
    6. Hybrid sharded multi-tenant database model
-      1. It combination of pattern 4 and 5.
-      2. Gives flexiblity to move any tenant from pattern 4 or 5 or vice cersa
+      1. It combination of patterns 4 and 5.
+      2. Gives the flexibility to move any tenant from pattern 4 or 5 or vice versa
+2. Best Practices Multi-tenant app with a single multi-tenant database
+   1. Use of Elastic pool with Autoscale feature enabled.
+   2. Automatate all Database management tasks e.g. Tenant or DB provisioning
+   3. Provisioning Database and schema will be done using ARM template, backpac, and db-copy
+   4. One dedicated database for Catalog DB. It can have details about the Tenant, the Plan associated with it, Performance we would be having. Schema change versions.
+   5. Monitoring and Alerting of Database and App will be done using Azure Monitor
+   6. Geo distributed tenant DBs
+   5. Auto-provisioning Elastic pool if we reach the 500 DB
+   6. Pre provisioning DB. Reserve some DB so that tenant onboarding will have less latency
+   7. Managing Schema change using Elastic job
+   8. Point In Time Restore(PITR): Recover specific tenant data for any failure
+   9. Tenant Self service where restore data from the specific date for a specific date using the self-service option
+   10. Disaster recovery and restoring a large number of DBs from the Geo-replication region
+   11. Cross Tenant Analytics: Query across cross tenants and ETA
+ 
+
+ 
 
  
