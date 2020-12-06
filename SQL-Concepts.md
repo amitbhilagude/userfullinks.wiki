@@ -61,8 +61,12 @@
      3. Heap
         1. Heap is a collection of pages but not in any particular order and there is no linking of pages
      4. Clustered Index
-        1. B-Tree data structure where leaf nodes are pages with doubly linked list data structure
-        2. B-Tree has a root node and intermediate nodes keep tracks of range of page indexes\key
+        1. B-Tree data structure where leaf nodes are pages with the doubly linked list data structure
+        2. B-Tree has a root node and intermediate nodes keep track of the range of pages.
+        3. Leaf Nodes have actual data rows.
+     5. Non-Clustered Index
+        1. Same as clustered index however leaf nodes have keys and not data
+       
 
       
 
