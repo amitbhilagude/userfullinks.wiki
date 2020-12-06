@@ -52,5 +52,17 @@
         3, 3NF(Third Normal form)
              1. THis is an application for Primary kay and there are duplicated value into non-primary columns
              2. E.g. Address table which contains City, area and postal code. We can still get the Postal code from City and area so we can have a separate table for the same.
+4. Terminology
+     1. Pages:
+        1. Fundamental unit of data storage
+        2. 1 MB size will have 128 pages
+     2. Extends
+        1. Collection of 8 continuous pages is called Extends
+     3. Heap
+        1. Heap is a collection of pages but not in any particular order and there is no linking of pages
+     4. Clustered Index
+        1. B-Tree data structure where leaf nodes are pages with doubly linked list data structure
+        2. B-Tree has a root node and intermediate nodes keep tracks of range of page indexes\key
+
       
 
