@@ -66,6 +66,10 @@
         3. Leaf Nodes have actual data rows.
      5. Non-Clustered Index
         1. Same as clustered index however leaf nodes have keys and not data
+5. Indexing
+     1. When a table gets created in SQL, It creates a clustered index for the Primary key automatically and you have the option to override this and create a non clustered index.
+     2. Creating a lot of indexes or duplicating indexes may degrade the performance of queries and here it needs to be careful when to choose and which columns need indexing. One example Pluralsight mentioned how insert queries took time more after indexing.
+
        
 
       
