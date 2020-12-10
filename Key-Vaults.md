@@ -14,4 +14,6 @@
     2. Grant Access Principal Permission to Storage account types permission to the newly created instance of Key Vault. That means the new Key vault instance should be able to perform an operation on the storage account with the permission mentioned.
     3. Create a role assignment with Key vault application Id, Role definition name, and scope as Storage account id.
     4. Add Key Vault as a Managed storage account. Here we will be adding more details like which is active key(Primary key), regenerate key after x days
+3. Role-Based Access Control (RBAC)
+    1. Create contributors, Owners and Readers roles. The difference between contributors and Owners is Contributor can't assign a role to any user
       
