@@ -16,15 +16,18 @@
     4. Create a role assignment with Key vault application Id, Role definition name, and scope as Storage account id.
     5. Add Key Vault as a Managed storage account. Here we will be adding more details like which is active key(Primary key), regenerate key after x days
 3. Role-Based Access Control (RBAC)
-    1. Create contributors, Owners and Readers roles. The difference between contributors and Owners is Contributor can't assign a role to any user
+    1. Create contributors, Owners, and Readers roles. The difference between contributors and Owners is Contributor can't assign a role to any user
 4. Key Vaults Objects
     1. Keys
        1. Keys are used to store Key like Encryption key for harddisk
        2. Creating key will require input as Key name, Key Vault Id, Expiry, Operations so on.
        3. Newly added key will have version and URI. URI format includes KeyVaultID, KeyName, and Version.
     2. Secrets
-       1. Secrets are unstructured string or text which require to store secretly e.g. Application config, Certificate thumbprint etc.
+       1. Secrets are unstructured strings or text which require to store secretly e.g. Application config, Certificate thumbprint, etc.
        2. Creating Secrets will require input as Secret Name, Secret value, Key Vault Id, Expiry, Operations and so on
        3. Newly added secret will have a version and URI. Clicking on secret should be able to see the secret.
-       4. Setting up access policy should access the secrets in other azure services like webapp.
+       4. Setting up access policy should access the secrets in other azure services like a web app.
+    3. Certificates
+       1. Used for storing certificates. It also has the option to get it signed from CA and then change the status to completed
+       2. Uploading certificate required details like Issuer, Subject name, Thumbprint, serial number, etc.
       
