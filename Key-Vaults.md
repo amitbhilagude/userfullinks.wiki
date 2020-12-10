@@ -11,7 +11,7 @@
          2. Certificate storage in one place and easy to renew
 2. Storage Account Management
     1. Create a new Key Vault of type Standard or Premium plan. The premium plan will give access to Hardware Security Model(HSM)
-    2. Grant Access Principal Permission to Storage account types permission to the newly created instance of Key Vault. That means the new Key vault instance should be able to perform an operation on the storage account with permission mentioned.
+    2. Grant Access Principal Permission to Storage account types permission to the newly created instance of Key Vault. That means the new Key vault instance should be able to perform an operation on the storage account with the permission mentioned.
     3. Create a role assignment with Key vault application Id, Role definition name, and scope as Storage account id.
-    4. Add Key Vault as Managed storage account
+    4. Add Key Vault as a Managed storage account. Here we will be adding more details like which is active key(Primary key), regenerate key after x days
       
