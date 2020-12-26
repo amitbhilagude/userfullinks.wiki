@@ -3,6 +3,7 @@
       1. Split the entire page with different Unit that can render and operate independently. E.g. Web Page will have Header, Footer, Left Pane, and Body and all can have different components. In a Typical Vanilla script model like Javascript and Jquery, you typically have Script and HTML tags separately however components will have Html and script. 
       2. To render that component into Html it needs to have a tag defined which is called a Selector.
          Angular Module	
+      3. Angular Application will have nested components and it builds as a component Tree. It has a default main component called Root components and all components will be considered as child components. Similarly, each component can have nested components like the body that will have some units.
         a. Details about statup components 
 2. Index.html
 		a. Start up file
