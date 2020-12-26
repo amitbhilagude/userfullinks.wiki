@@ -1,4 +1,8 @@
-1. Angular Module	
+1. Overview
+   1. Component
+      1. Split the entire page with different sections that can render and operate independently. E.g. Web Page will have Header, Footer, Left Pane, and Body and all can have different components. In a Typical Vanilla script model like Javascript and Jquery, you typically have Script and HTML tags separately however components will have Html and script. 
+      2. To render that component into Html it needs to have a tag defined which is called a Selector.
+         Angular Module	
         a. Details about statup components 
 2. Index.html
 		a. Start up file
