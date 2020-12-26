@@ -20,11 +20,8 @@
         3. ng_modules: Where all dependencies are installed
         4. e2e: Used for an end to end testing
         5. Package.json: It has all dependencies. Angular dependencies are started with @angular and angular version will be available there.Run a project: command for running a project is ng serve. This will create an http server and host your angular application into that. It will create a URL for you to test that application.
-        
-
-       
-2. Index.html
-		a. Start up file
+        6. Index.html: Start up file
+		
 3. Components
      Each component has @componet and Class
    1. Class
