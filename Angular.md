@@ -4,7 +4,9 @@
       2. To render that component into Html it needs to have a tag defined which is called a Selector.
          Angular Module	
       3. Angular Application will have nested components and it builds as a component Tree. It has a default main component called Root components and all components will be considered as child components. Similarly, each component can have nested components like the body that will have some units.
-        a. Details about startup components 
+      4. Angular Evaluate {{ }} value within HTML. This expression can have members of components, arithmetic or call method. More important is Function will get called if any member gets changed in a {{}}.
+      5. *ngFor will be used for repeating the DOM element. *ngIf is used to render DOM if the condition becomes true. The difference between *ngIf and style display none is first will never create DOM element and second will have HTML but it is hidden.
+      6. Input will be passed to the component similar like attribute e.g. <my-components Name="Test"></my-components>. This will be set into component class using @input member name: type. This value will be set only after components are initialized so it will be empty if you try to use it in the constructor. You can set this in the onInit method.
    2. Setup Dev Environment
        1. Node JS: Running Javascript locally, Setup dev environment. It will also have npm installed to fetch npm package
        2. VS Code: IDE
