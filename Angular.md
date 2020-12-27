@@ -7,6 +7,7 @@
       4. Angular Evaluate {{ }} value within HTML. This expression can have members of components, arithmetic or call method. More important is Function will get called if any member gets changed in a {{}}.
       5. *ngFor will be used for repeating the DOM element. *ngIf is used to render DOM if the condition becomes true. The difference between *ngIf and style display none is first will never create DOM element and second will have HTML but it is hidden.
       6. Input will be passed to the component similar like attribute e.g. <my-components Name="Test"></my-components>. This will be set into component class using @input member name: type. This value will be set only after components are initialized so it will be empty if you try to use it in the constructor. You can set this in the onInit method.
+      6. Angular has different page hooks life cycle. E.g. OnInit or OnInit changes. Details are in angular documents. These get called at different flow. 
    2. Setup Dev Environment
        1. Node JS: Running Javascript locally, Setup dev environment. It will also have npm installed to fetch npm package
        2. VS Code: IDE
@@ -19,37 +20,24 @@
                  2. Typescript: Business logic
                  3. CSS: Stylesheet
                  4. spec.ts: Unit testing
+              2. Each component has @componet and Class
+                 1. Class
+                     1. Properties and Methods components 
+                 2. Decorator
+                     1. @components 
+                         1) Selector: Name used for registering component in html
+                         2) Viewhtml
+                         3) StyleUrls :  An array can have multiple style files paths or an inline css array. Limited to components
         3. ng_modules: Where all dependencies are installed
         4. e2e: Used for an end to end testing
         5. Package.json: It has all dependencies. Angular dependencies are started with @angular and angular version will be available there.Run a project: command for running a project is ng serve. This will create an http server and host your angular application into that. It will create a URL for you to test that application.
-        6. Index.html: Start up file
-		
-3. Components
-     Each component has @componet and Class
-   1. Class
-         1. Properties and Methods 
-   2. Decorator
-         1. @components 
-              1) Selector: Name used for registering component in html
-              2) Viewhtml
-              3) StyleUrls
+        6. Index.html: Start up file		
 
-
-4. Setup sample application
-        1. Pluralsight sample application 
-5. Interoperability 
-                a. One way binding from components class to directive
-		b. Ng if
-		c. Ng for for vs Ng for In
 6. Event handling 
 7. Two ways binding using ngmodel
 8. Pipe
 9. Interface
-            Feature of typescript, used for strong typing
-10. StyleUrls: 
-               An array can have multiple style files path or inline css array. Limited to components
-11. Lifecycle Hooks
-              define interface, import angular component and define method
+            Feature of typescript, used for strong typing 
 12. Custom pipes or data transformation under components
 13. Nested components
       1. pass data to nested components @inputs and get data back to container components @output
