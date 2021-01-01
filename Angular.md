@@ -33,6 +33,14 @@
         5. Package.json: It has all dependencies. Angular dependencies are started with @angular and angular version will be available there.Run a project: command for running a project is ng serve. This will create an http server and host your angular application into that. It will create a URL for you to test that application.
         6. Index.html: Start up file		
 
+    3. Handling Events
+        1. In Javascript Event handling is done using attributes e.g. Button has OnClick event which will have javascript function to execute. In Angular, It uses a special syntax call (Click). Method will be defined within a component class. e.g <button  (click)="MethodName"> <button> . () Syntax indicates that data flow from View to Component and [] indicates that data flow component to view. 
+    4. Two-way Data binding
+        1. Two-way data binding is very rarely used in Angule so this functionality is not part of the Angular core module. It will require the import of Form modules in directives. It will expose ng-model which will be used in format [(ng-model)] indicates data flow in both directions. [()] Syntax is called Banana in the Box.
+
+
+       
+
 6. Event handling 
 7. Two ways binding using ngmodel
 8. Pipe
