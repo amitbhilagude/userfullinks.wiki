@@ -38,7 +38,7 @@
     4. Two-way Data binding
         1. Two-way data binding is very rarely used in Angule so this functionality is not part of the Angular core module. It will require the import of Form modules in directives. It will expose ng-model which will be used in format [(ng-model)] indicates data flow in both directions. [()] Syntax is called Banana in the Box.
     5. Modules
-         1. Modules are similar to namespaces in c#. Each module will have multiple components. Modules are exported which will be used by any other modules.  The module will be created as syntax modulename.module.ts. The module can be generated using ng cli command similar to the component command. It is best practice to define multiple modules in complex scenerio
+         1. Modules are similar to namespaces in c#. Each module will have multiple components. Modules are exported which will be used by any other modules.  The module will be created as syntax modulename.module.ts. The module can be generated using ng cli command similar to the component command. It is best practice to define multiple modules in a complex scenarios. Import will do on top is typescript import to find that component. The import we do within @ngmodule is Angular import.
          2. modulename.modules.ts has a module declaration. It has three main declarations @ngmodule annotations.
              1. Import: Import existing modules if modulename.modules.ts going to use this component
              2. Declarations: List of components created by modulename.modules.ts
