@@ -49,7 +49,7 @@
           1. Annotations are defined by Angular to identify the type of declairation. Most common Annodations are
              1. @component: For defining component
              2. @ng-module: For defining module
-             3  @injectable: For defining services
+             3.  @injectable: For defining services
      7. Service: 
          1. Service can be defined if there no view involved. E.g. Calling backend API requires implementation which will be created in Service. If there is a View required then creating component is choice.
          2. Service is defined as part of Module using Providers. Service will have methods that can be called by components. To Import service in a component, it uses the dependency injection concept.
