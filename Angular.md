@@ -43,7 +43,7 @@
              1. Import: Import existing modules if modulename.modules.ts going to use this component
              2. Declarations: List of components created by modulename.modules.ts
              3. Export modulename.modules.ts so that it can be used by any other module with Import.
-             4. Providers: List of Services created by modulename.modules.ts
+             4. Providers: List of Services. Service never part of any module but it needs to be defined to the closest module.
              5. Bootstrap
      6. Annotations:
           1. Annotations are defined by Angular to identify the type of declairation. Most common Annodations are
@@ -54,6 +54,7 @@
          1. Service can be defined if there no view involved. E.g. Calling backend API requires implementation which will be created in Service. If there is a View required then creating component is choice.
          2. Service is defined as part of Module using Providers. Service will have methods that can be called by components. To Import service in a component, it uses the dependency injection concept.
          3. Dependency injection is similar to.net core where let Angular creates an object for service provides it in the constructor. It is passed as a constructor argument and Angular handover that object. e.g. Constructor(svc: serviceName). where svc is an object created for service. 
+         4. Providers in @ng-module is used for defining services however it doesn't matter which component is going to use it as Service always defined in a shared container and can be used by any modules however best practice here to choose the closest modules and use providers to define service
        
        
 
