@@ -62,6 +62,10 @@
      1. ng-serve command creates a development server of nodejs and provides HTTP URL to test the application. This gives benefits to the developer to see the change runtime and all files published in the development server are in non minified mode.
      2. ng-build command creates a package for your application and makes it available to deploy web server, CDN. It excludes all dependencies of node and script is available to run in the browser. this package will still have an un-minified version
      3. ng-build --prod command creates the package with the minified version.     
+3. Routing
+     1. Angular provides a routing module. You can let angular know with --route during project creation to import this module.
+     2. Routing modules that have a route object array. Route objects have multiple properties e.g. Path, Components. This will allow you to mention the routing path and which component needs to be rendered
+     3. <Router-Outlet><\Router-Outlet> is a component part of the Routing module. Angular renders component inside this.
        
 
        
