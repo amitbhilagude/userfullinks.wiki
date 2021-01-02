@@ -68,6 +68,7 @@
      3. <Router-Outlet><\Router-Outlet> is a component part of the Routing module. Angular renders component inside this.
      4. If there is no path defined in url, redirect to the default route is done using RedirectTo Property in Route object where the path will be set an empty
     5. If any wrong path added, then you can create a new page not found component and map it to path **. Two * here means multiple words. could be separated by a slash.
+    6. Child or Nested routing is done when you have one component and it will have multiple child components. Child path-based routing can redirect to a specific child component of the main component. This will be done using the Childrens property of routing method which again a route object array.
        
 
        
