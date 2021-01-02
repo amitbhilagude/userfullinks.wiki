@@ -1,13 +1,13 @@
 1. Overview
    1. Component
-      1. Split the entire page with different Unit that can render and operate independently. E.g. Web Page will have Header, Footer, Left Pane, and Body and all can have different components. In a Typical Vanilla script model like Javascript and Jquery, you typically have Script and HTML tags separately however components will have Html and script. 
+      1. Split the entire page with different Units that can render and operate independently. E.g. Web Page will have Header, Footer, Left Pane, and Body and all can have different components. In a Typical Vanilla script model like Javascript and Jquery, you typically have Script and HTML tags separately however components will have Html and script. 
       2. To render that component into Html it needs to have a tag defined which is called a Selector.
          Angular Module	
       3. Angular Application will have nested components and it builds as a component Tree. It has a default main component called Root components and all components will be considered as child components. Similarly, each component can have nested components like the body that will have some units.
-      4. Angular Evaluate {{ }} value within HTML. This expression can have members of components, arithmetic or call method. More important is Function will get called if any member gets changed in a {{}}.
+      4. Angular Evaluate {{ }} value within HTML. This expression can have members of components, arithmetic, or call method. More important is Function will get called if any member gets changed in a {{}}.
       5. *ngFor will be used for repeating the DOM element. *ngIf is used to render DOM if the condition becomes true. The difference between *ngIf and style display none is first will never create DOM element and second will have HTML but it is hidden.
       6. Input will be passed to the component similar like attribute e.g. <my-components Name="Test"></my-components>. This will be set into component class using @input member name: type. This value will be set only after components are initialized so it will be empty if you try to use it in the constructor. You can set this in the onInit method.
-      6. Angular has different page hooks life cycle. E.g. OnInit or OnInit changes. Details are in angular documents. These get called at different flow. 
+      6. Angular has different page hooks life cycle. E.g. OnInit or OnInit changes. Details are in angular documents. These get called at different flows. 
    2. Setup Dev Environment
        1. Node JS: Running Javascript locally, Setup dev environment. It will also have npm installed to fetch npm package
        2. VS Code: IDE
@@ -34,11 +34,11 @@
         6. Index.html: Start up file		
 
     3. Handling Events
-        1. In Javascript Event handling is done using attributes e.g. Button has OnClick event which will have javascript function to execute. In Angular, It uses a special syntax call (Click). Method will be defined within a component class. e.g <button  (click)="MethodName"> <button> . () Syntax indicates that data flow from View to Component and [] indicates that data flow component to view. 
+        1. In Javascript Event handling is done using attributes e.g. Button has OnClick event which will have javascript function to execute. In Angular, It uses a special syntax call (Click). The method will be defined within a component class. e.g <button  (click)="MethodName"> <button> . () Syntax indicates that data flow from View to Component and [] indicates that data flow component to view. 
     4. Two-way Data binding
         1. Two-way data binding is very rarely used in Angule so this functionality is not part of the Angular core module. It will require the import of Form modules in directives. It will expose ng-model which will be used in format [(ng-model)] indicates data flow in both directions. [()] Syntax is called Banana in the Box.
     5. Modules
-         1. Modules are similar to namespaces in c#. Each module will have multiple components. Modules are exported which will be used by any other modules.  The module will be created as syntax modulename.module.ts. The module can be generated using ng cli command similar to the component command. It is best practice to define multiple modules in a complex scenarios. Import will do on top is typescript import to find that component. The import we do within @ngmodule is Angular import.
+         1. Modules are similar to namespaces in c#. Each module will have multiple components. Modules are exported which will be used by any other modules.  The module will be created as syntax modulename.module.ts. The module can be generated using ng cli command similar to the component command. It is best practice to define multiple modules in complex scenarios. Import will do on top is typescript import to find that component. The import we do within @ngmodule is Angular import.
          2. modulename.modules.ts has a module declaration. It has three main declarations @ngmodule annotations.
              1. Import: Import existing modules if modulename.modules.ts going to use this component
              2. Declarations: List of components created by modulename.modules.ts
@@ -46,33 +46,26 @@
              4. Providers: List of Services. Service never part of any module but it needs to be defined to the closest module.
              5. Bootstrap
      6. Annotations:
-          1. Annotations are defined by Angular to identify the type of declairation. Most common Annodations are
+          1. Annotations are defined by Angular to identify the type of declaration. Most common Annotations are
              1. @component: For defining component
              2. @ng-module: For defining module
              3.  @injectable: For defining services
      7. Service: 
-         1. Service can be defined if there no view involved. E.g. Calling backend API requires implementation which will be created in Service. If there is a View required then creating component is choice.
+         1. Service can be defined if there no view involved. E.g. Calling backend API requires implementation which will be created in Service. If there is a View required then creating a component is a choice.
          2. Service is defined as part of Module using Providers. Service will have methods that can be called by components. To Import service in a component, it uses the dependency injection concept.
          3. Dependency injection is similar to.net core where let Angular creates an object for service provides it in the constructor. It is passed as a constructor argument and Angular handover that object. e.g. Constructor(svc: serviceName). where svc is an object created for service. 
          4. Providers in @ng-module is used for defining services however it doesn't matter which component is going to use it as Service always defined in a shared container and can be used by any modules however best practice here to choose the closest modules and use providers to define service
-       
+      8. HTTP Client
+         1. Angular has an HTTPClient module to call async Rest API. It uses Observable and subscribes to receive an async response. This is similar to deferred and promise in Angular JS. 
+         2. You can inject this module into Service and call HTTPClient methods e.g. Get. It will return an object which can be called observable and it exposes the subscribe method which will be executed when we receive an async response. Subscribe method will have an input argument to capture response and function to be executed.
+2. Build and Packaging
+     1. ng-serve command creates a development server of nodejs and provides HTTP URL to test the application. This gives benefits to the developer to see the change runtime and all files published in the development server are in non minified mode.
+     2. ng-build command creates a package for your application and makes it available to deploy web server, CDN. It excludes all dependencies of node and script is available to run in the browser. this package will still have an un-minified version
+     3. ng-build --prod command creates the package with the minified version.     
        
 
        
 
-6. Event handling 
-7. Two ways binding using ngmodel
-8. Pipe
-9. Interface
-            Feature of typescript, used for strong typing 
-12. Custom pipes or data transformation under components
-13. Nested components
-      1. pass data to nested components @inputs and get data back to container components @output
-14. Service
-       Dependency injection using at root or component level using import
-15. Observable and Subscribe method for async API call
-16. Routing 
-      1. url based
-      2. (#)type routing
+
 
 	
