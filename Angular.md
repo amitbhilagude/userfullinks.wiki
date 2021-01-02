@@ -66,6 +66,8 @@
      1. Angular provides a routing module. You can let angular know with --route during project creation to import this module.
      2. Routing modules that have a route object array. Route objects have multiple properties e.g. Path, Components. This will allow you to mention the routing path and which component needs to be rendered
      3. <Router-Outlet><\Router-Outlet> is a component part of the Routing module. Angular renders component inside this.
+     4. If there is no path defined in url, redirect to the default route is done using RedirectTo Property in Route object where the path will be set an empty
+    5. If any wrong path added, then you can create a new page not found component and map it to path **. Two * here means multiple words. could be separated by a slash.
        
 
        
