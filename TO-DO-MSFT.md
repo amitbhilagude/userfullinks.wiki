@@ -47,43 +47,5 @@
 			• 13 years in Microsoft technology stack and dream
 			• Design Thinking 
 				§ Design thinking explanation
-	• Hackerrank preparation
-	https://www.hackerrank.com/domains/algorithms?filters%5Bstatus%5D%5B%5D=unsolved&badge_type=problem-solving
-	
-	• Jobs ids applied
-		JD1
-			§ 754098
-			§ 687606
-		JD2
-			§ 685401
-			§ 685404
-			§ 663127
-			§ 663159
-		JD3
-			§ 685402
-			§ Same JD
-			§ 718176
-			§ 718151
-		
-		
-		To be appliced
-			i. 756808
-			749835
-			730117
-			772477
-			• 766660
-			• 764021
-			
-			From <https://careers.microsoft.com/us/en/job/764021/Software-Engineer-2> 
-			
-			
-			
-			From <https://careers.microsoft.com/us/en/job/766660/Software-Engineer-2> 
-			
-			
-			
-			From <https://careers.microsoft.com/us/en/job/772477/Sr-Software-Engineer> 
-			
-			
-			
+	
 			
