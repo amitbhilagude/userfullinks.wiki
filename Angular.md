@@ -73,7 +73,7 @@
 4. Pipe
     1. Evaluate the value for a specific property.
     2. It is create ng generate pipe which will create a class which has input as transform. E.g. Truncate value for that variable then it will be used that class name after pipe |
-5. Angular style encapsulation is to make sure style applied to the specific component. This can be changed by adding encapsulation property in @component
+5. Angular style encapsulation is to make sure the style applied to the specific component. This can be changed by adding encapsulation property in @component. Angular has: Host used to apply styling to the parent component from a child but this is possible only after setting encapsulation property none.
 
 
        
