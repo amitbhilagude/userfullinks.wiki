@@ -5,7 +5,7 @@
          Angular Module	
       3. Angular Application will have nested components and it builds as a component Tree. It has a default main component called Root components and all components will be considered as child components. Similarly, each component can have nested components like the body that will have some units.
       4. Angular Evaluate {{ }} value within HTML. This expression can have members of components, arithmetic, or call method. More important is Function will get called if any member gets changed in a {{}}.
-      5. *ngFor will be used for repeating the DOM element. *ngIf is used to render DOM if the condition becomes true. The difference between *ngIf and style display none is first will never create DOM element and second will have HTML but it is hidden.
+      5. *ngFor will be used for repeating the DOM element. *ngIf is used to render DOM if the condition becomes true. The difference between *ngIf and style display none is first will never create DOM element and second will have HTML but it is hidden. IF you need to have index in *ngFor then you can apend index as i.
       6. Input will be passed to the component similar like attribute e.g. <my-components Name="Test"></my-components>. This will be set into component class using @input member name: type. This value will be set only after components are initialized so it will be empty if you try to use it in the constructor. You can set this in the ngonInit method. It is recommended to pass an object here instead of passing each property. You can set this in the constructor however it is best practice to keep the constructor lightweight and do such initialization in ngoninit method only.
       6. Angular has different page hooks life cycle. E.g. OnInit or OnInit changes. Details are in angular documents. These get called at different flows. 
    2. Setup Dev Environment
@@ -70,6 +70,11 @@
     5. If any wrong path added, then you can create a new page not found component and map it to path **. Two * here means multiple words. could be separated by a slash.
     6. Child or Nested routing is done when you have one component and it will have multiple child components. Child path-based routing can redirect to a specific child component of the main component. This will be done using the Childrens property of routing method which again a route object array.
     7. Routing based on Menus will be done using Angular routing directly under the anchor tag. if we use Href then it will be full page refresh for SPA.
+4. Pipe
+    1. Evaluate the value for a specific property.
+    2. It is create ng generate pipe which will create a class which has input as transform. E.g. Truncate value for that variable then it will be used that class name after pipe |
+
+
        
 
        
