@@ -28,7 +28,11 @@
                  4. Configure SSIS integration
                  5. Integration with GIT Repository for CI-CD
         2. Author
-            1. Create new pipeline
+            1. Pipeline: Create new pipeline
+            2. DataSet: Create new Data Set
+            3. Dataflow 
+            4. Connections: Create linked Service
+            5. Triggers: Create trigger
         3. Monitor
             1. Dashboard: Overview of Pipeline Status
             2. Pipeline Runs: Overview of last run
