@@ -18,7 +18,24 @@
                 3. SSIS
    3. Scenerio
        1. Here is a sample scenario. To copy data from Blob storage to a SQL Database, you create two linked services: Azure Storage and Azure SQL Database. Then, create two datasets: Azure Blob dataset (which refers to the Azure Storage linked service) and Azure SQL Table dataset (which refers to the Azure SQL Database linked service). The Azure Storage and Azure SQL Database linked services contain connection strings that Data Factory uses at runtime to connect to your Azure Storage and Azure SQL Database, respectively. The Azure Blob dataset specifies the blob container and blob folder that contains the input blobs in your Blob storage. The Azure SQL Table dataset specifies the SQL table in your SQL Database to which the data is to be copied.
-2. Scenario 1: Migrate On-Prem to Data Server
+3. Data Factory UI
+    1. Datafactory UI gets opened using Author and Monitor Options. Left navigation has below options.
+        1. DataFactory:
+            1. Shortcuts to create pipeline
+                 1. Create Pipline Shortcut to create it from scratch
+                 2. Create pipeline from template: Use of predefined templates
+                 3. Copy Data: Wizard based UI to configure copy data
+                 4. Configure SSIS integration
+                 5. Integration with GIT Repository for CI-CD
+        2. Author
+            1. Create new pipeline
+        3. Monitor
+            1. Dashboard: Overview of Pipeline Status
+            2. Pipeline Runs: Overview of last run
+            3. Trigger run: Pipeline executation run automatically
+            4. Integration runtime: List of integration runtime is available. By default it has one Azure type integration runtime.
+            5. Alert and Metrics: Monitor pipeline proactively.
+3. Scenario 1: Migrate On-Prem to Data Server
     1. Use of Data Studio tool: This tool is similar to Sql Server Management Studio(SSMS) to connect and database and run query however Data Studio is cross platform.
     2. Sql Server Migration Assistance: This tool is used to run to the Source database and find out any compatibility and Feature support issue with Azure SQL database. Also, It will support the migration.
     3. Second Option is use of Azure Data Factory.
