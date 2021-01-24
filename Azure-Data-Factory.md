@@ -39,8 +39,16 @@
             3. Trigger run: Pipeline executation run automatically
             4. Integration runtime: List of integration runtime is available. By default it has one Azure type integration runtime.
             5. Alert and Metrics: Monitor pipeline proactively.
+3. Pipeline
+    1. Pipeline will be created by selecting different activities. E.g. Lookup activity is used to get datasources.
+    2. Lookup Activity 
+        1. Configure DataSet
+        2. Dataset will have linkedService and Integration Runtime configuration
+        3. Linkedservice will have connectionstring and query which require to run.
 3. Scenario 1: Migrate On-Prem to Data Server
-    1. Use of Data Studio tool: This tool is similar to Sql Server Management Studio(SSMS) to connect and database and run query however Data Studio is cross platform.
+    1. Use of Data Studio tool: This tool is similar to SQL Server Management Studio(SSMS) to connect and database and run query however Data Studio is cross-platform.
     2. Sql Server Migration Assistance: This tool is used to run to the Source database and find out any compatibility and Feature support issue with Azure SQL database. Also, It will support the migration.
     3. Second Option is use of Azure Data Factory.
+       1. Create lookup activity, Create dataset and Linked service with query to fetch data.
+
     
