@@ -8,8 +8,18 @@
             1. the dataset represents the structure of the data within the linked data stores, and the linked service defines the connection to the data source
        3. Pipeline
             1. A data factory can have one or more pipelines. A pipeline is a logical grouping of activities that together perform a task. For example, a pipeline could contain a set of activities that ingest and clean log data, and then kick off a mapping data flow to analyze the log data. The pipeline allows you to manage the activities as a set instead of each one individually. You deploy and schedule the pipeline instead of the activities independently.
-
+         
             2. The activities in a pipeline define actions to perform on your data. For example, you may use a copy activity to copy data from SQL Server to an Azure Blob Storage. Then, use a data flow activity or a Databricks Notebook activity to process and transform data from the blob storage to an Azure Synapse Analytics pool on top of which business intelligence reporting solutions are built.
+      4. Integration Runtime
+            1. Computing infrastructure to ingest data from the source. It is the bridge between source data and linked service.
+            2. Type
+                1. Azure
+                2. Self-Hosted
+                3. SSIS
    3. Scenerio
        1. Here is a sample scenario. To copy data from Blob storage to a SQL Database, you create two linked services: Azure Storage and Azure SQL Database. Then, create two datasets: Azure Blob dataset (which refers to the Azure Storage linked service) and Azure SQL Table dataset (which refers to the Azure SQL Database linked service). The Azure Storage and Azure SQL Database linked services contain connection strings that Data Factory uses at runtime to connect to your Azure Storage and Azure SQL Database, respectively. The Azure Blob dataset specifies the blob container and blob folder that contains the input blobs in your Blob storage. The Azure SQL Table dataset specifies the SQL table in your SQL Database to which the data is to be copied.
-2. Scenerio 1: Migrate On-Prem to Data Server
+2. Scenario 1: Migrate On-Prem to Data Server
+    1. Use of Data Studio tool: This tool is similar to Sql Server Management Studio(SSMS) to connect and database and run query however Data Studio is cross platform.
+    2. Sql Server Migration Assistance: This tool is used to run to the Source database and find out any compatibility and Feature support issue with Azure SQL database. Also, It will support the migration.
+    3. Second Option is use of Azure Data Factory.
+    
