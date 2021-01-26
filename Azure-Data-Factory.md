@@ -77,6 +77,8 @@
       2. Stream analytics can be used to processed data from Eventhub and create an output job of Power BI. Advantage of stream analytics is it has a connector with Power Bi and it will create a dataset in PowerBI and auto-refresh it.
       3. Power BI uses this dataset and will have auto refresh when data set changes,
       4. Note: Azure Data Factory is not used for real-time processing.
+8. Security
+      1. ADF encrypts data at rest using Microsoft managed key. There is also an option to use the customer-managed key which is maintained by the Customer. It requires key vaults, Active directory principal, Key vault policy implementation to allow the Data factory to decrypt and encrypt data using that key.
 
 
     
