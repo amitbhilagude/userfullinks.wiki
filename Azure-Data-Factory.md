@@ -56,6 +56,10 @@
         1. Used to pass dynamic parameters in the pipeline or Dataset to create reusable components .e.g. Create parameter for Source and target storage.
     6. ForEach Activity
         1. Used for creating multiple sub-pipeline to run activities in parallel. Clicking on ForEach should be able to see sub pipeline and validate it.
+    7. Web Activity
+        1. Used for calling Rest API endpoints
+    8. Delete Activity
+        1. Delete files from source
 3. Scenario : Migrate On-Prem to Data Server
     1. Use of Data Studio tool: This tool is similar to SQL Server Management Studio(SSMS) to connect and database and run query however Data Studio is cross-platform.
     2. Sql Server Migration Assistance: This tool is used to run to the Source database and find out any compatibility and Feature support issue with Azure SQL database. Also, It will support the migration.
@@ -64,6 +68,15 @@
 4. Integration with Databaricks
      1. All the transformation will be done into Databricks by hosting notebook and taking input parameter dynamically from Pipeline
      2. Databricks activity into ADF pipeline is used to connect to data bricks using access token and pass all required parameters.
+5. Dataflow
+     1. Need more understanding
+6. Creating Azure Data factory Programmatically
+     1. Supported Languages: C#, Python, Rest API, Powershell and ARM Templates
+7. Real-Time data ingestion
+      1. Receive data from client and process them will be done using Event Hubs.
+      2. Stream analytics can be used to processed data from Eventhub and store into Storage in Blob.
+      3.
+      4. Note: Azure Data Factory is not used here for real-time processing.
 
 
     
