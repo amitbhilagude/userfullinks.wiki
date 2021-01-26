@@ -47,6 +47,12 @@
         1. Configure DataSet
         2. Dataset will have linkedService and Integration Runtime configuration
         3. Linkedservice will have connectionstring and query which require to run.
+    3. Copy Data vs Copy Activity
+        1. Copy data is a tool that gives wizard-based approach. Copy activity is an activity. Both have similar functionality. The tool will have steps and configuration. Activity will have properties.
+    4. Filter Activity
+        1. Used to filter data.
+    5. Pipeline Parameters
+        1. Used to pass dynamic parameters in pipeline.
 3. Scenario 1: Migrate On-Prem to Data Server
     1. Use of Data Studio tool: This tool is similar to SQL Server Management Studio(SSMS) to connect and database and run query however Data Studio is cross-platform.
     2. Sql Server Migration Assistance: This tool is used to run to the Source database and find out any compatibility and Feature support issue with Azure SQL database. Also, It will support the migration.
