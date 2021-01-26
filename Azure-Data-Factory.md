@@ -48,15 +48,22 @@
         2. Dataset will have linkedService and Integration Runtime configuration
         3. Linkedservice will have connectionstring and query which require to run.
     3. Copy Data vs Copy Activity
-        1. Copy data is a tool that gives wizard-based approach. Copy activity is an activity. Both have similar functionality. The tool will have steps and configuration. Activity will have properties.
+        1. Copy data is a tool that gives wizard-based approach. Copy activity is an activity. Both have similar functionality. The tool will have steps
+ and configuration. Activity will have properties.
     4. Filter Activity
         1. Used to filter data.
-    5. Pipeline Parameters
-        1. Used to pass dynamic parameters in pipeline.
-3. Scenario 1: Migrate On-Prem to Data Server
+    5. Pipeline and Data Set Parameters
+        1. Used to pass dynamic parameters in the pipeline or Dataset to create reusable components .e.g. Create parameter for Source and target storage.
+    6. ForEach Activity
+        1. Used for creating multiple sub-pipeline to run activities in parallel. Clicking on ForEach should be able to see sub pipeline and validate it.
+3. Scenario : Migrate On-Prem to Data Server
     1. Use of Data Studio tool: This tool is similar to SQL Server Management Studio(SSMS) to connect and database and run query however Data Studio is cross-platform.
     2. Sql Server Migration Assistance: This tool is used to run to the Source database and find out any compatibility and Feature support issue with Azure SQL database. Also, It will support the migration.
     3. Second Option is use of Azure Data Factory.
        1. Create lookup activity, Create dataset and Linked service with query to fetch data.
+4. Integration with Databaricks
+     1. All the transformation will be done into Databricks by hosting notebook and taking input parameter dynamically from Pipeline
+     2. Databricks activity into ADF pipeline is used to connect to data bricks using access token and pass all required parameters.
+
 
     
