@@ -71,11 +71,11 @@
 5. Dataflow
      1. Need more understanding
 6. Creating Azure Data factory Programmatically
-     1. Supported Languages: C#, Python, Rest API, Powershell and ARM Templates
+     1. Supported Languages: C#, Python, Rest API, Powershell, and ARM Templates
 7. Real-Time data ingestion
-      1. Receive data from client and process them will be done using Event Hubs.
-      2. Stream analytics can be used to processed data from Eventhub and store into Storage in Blob. Advantage of stream analytics is it has connector with Power Bi and it will create dataset in PowerBI and auto refresh it.
-      3. Power BI uses this dataset and will have autorefesh when data set changes,
+      1. Receive data from clients and process them will be done using Event Hubs.
+      2. Stream analytics can be used to processed data from Eventhub and create an output job of Power BI. Advantage of stream analytics is it has a connector with Power Bi and it will create a dataset in PowerBI and auto-refresh it.
+      3. Power BI uses this dataset and will have auto refresh when data set changes,
       4. Note: Azure Data Factory is not used for real-time processing.
 
 
