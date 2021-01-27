@@ -69,7 +69,7 @@
      1. All the transformation will be done into Databricks by hosting notebook and taking input parameter dynamically from Pipeline
      2. Databricks activity into ADF pipeline is used to connect to data bricks using access token and pass all required parameters.
 5. Dataflow
-     1. Need more understanding
+     1. Dataflow is used for Data transformation. You can select the source and sink and do the transformation in data flow at the UI layer. It also has an expression builder and data flow script to manage the transformation.
 6. Creating Azure Data factory Programmatically
      1. Supported Languages: C#, Python, Rest API, Powershell, and ARM Templates
 7. Real-Time data ingestion
@@ -79,6 +79,9 @@
       4. Note: Azure Data Factory is not used for real-time processing.
 8. Security
       1. ADF encrypts data at rest using Microsoft managed key. There is also an option to use the customer-managed key which is maintained by the Customer. It requires key vaults, Active directory principal, Key vault policy implementation to allow the Data factory to decrypt and encrypt data using that key.
+      2. To copy data from Source to the Sink securely Private Endpoints are used.
+           1. Go to Integration runtime in ADF and enable Virtual Private Network so that this available within Vnet only.
+           2. To allow Source and Target to create Private Endpoints. Go to ADF settings and select manage private endpoint. Create a new endpoint for the source e.g. enters the storage account name. The new private endpoint will be created and will send it for approval. Need to go to the storage account and approve the endpoint to create a connection.
 
 
     
