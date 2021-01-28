@@ -83,6 +83,11 @@
       2. To copy data from Source to the Sink securely Private Endpoints are used.
            1. Go to Integration runtime in ADF and enable Virtual Private Network so that this available within Vnet only.
            2. To allow Source and Target to create Private Endpoints. Go to ADF settings and select manage private endpoint. Create a new endpoint for the source e.g. enters the storage account name. The new private endpoint will be created and will send it for approval. Need to go to the storage account and approve the endpoint to create a connection.
+      3. Security Baseline document https://docs.microsoft.com/en-us/azure/data-factory/security-baseline
+9. Roles and Contribution
+      1. Admin
+      2. Data Factory Contributor.
+      3. You have the option to create custom roles as well e.g. Reader.
 
 
     
