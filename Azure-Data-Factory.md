@@ -18,6 +18,7 @@
                 2. Self-Hosted
                     1. This is created and used for private network. e.g. Connect to the on-Prem SQL DB. When we create Self-hosted run time. It will provide you installer which needs to be installed on Sql server. Any linked service uses this Integration runtime can be connected to on-prem SQL server.
                 3. SSIS
+                    1. Run Sql Server Integration Services(SSRS) package into Data factory. It has configuration to create new IR and point to the SSIS sever in Azure.
    3. Scenerio
        1. Here is a sample scenario. To copy data from Blob storage to a SQL Database, you create two linked services: Azure Storage and Azure SQL Database. Then, create two datasets: Azure Blob dataset (which refers to the Azure Storage linked service) and Azure SQL Table dataset (which refers to the Azure SQL Database linked service). The Azure Storage and Azure SQL Database linked services contain connection strings that Data Factory uses at runtime to connect to your Azure Storage and Azure SQL Database, respectively. The Azure Blob dataset specifies the blob container and blob folder that contains the input blobs in your Blob storage. The Azure SQL Table dataset specifies the SQL table in your SQL Database to which the data is to be copied.
 3. Data Factory UI
