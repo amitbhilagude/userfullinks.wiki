@@ -88,6 +88,8 @@
       1. Admin
       2. Data Factory Contributor.
       3. You have the option to create custom roles as well e.g. Reader.
+10. ADF Github integration
+       1. https://docs.microsoft.com/en-us/azure/data-factory/source-control
 
 
     
