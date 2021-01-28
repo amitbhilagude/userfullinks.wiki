@@ -90,6 +90,20 @@
       3. You have the option to create custom roles as well e.g. Reader.
 10. ADF Github integration
        1. https://docs.microsoft.com/en-us/azure/data-factory/source-control
+11. Monitoring
+       1. ADF Monitor option to see pipeline run as well each activity run and detailed log.
+       2. Azure Monitor with help of log analytics and ADF Log analytics solution from Market place.
+12. Pricing
+      1. Cost is divided into multiple parts.
+      2. Cost for Integration runtime
+          1. Azure IR: Pricing is calculated based on Activity run, Data integration unit hours and pipeline runs 
+          2. Azure IR with Vnet: Activity run, Data Movement unit hours, and pipeline runs 
+          3. Self-hosted: Activity run, Data Movement unit hours, and pipeline runs
+      3. Cost for Dataflow in Cores
+      4. Entity Units
+           1. Cost for all operations in data factory.
+           2. The most important thing to be aware of is Entity Unit Activity costs. This is the main charge applied to each individual activity in a pipeline and is rounded up to the nearest minute. It is then multiplied by the number of Data Unit Instances that are executing the task - the default value is four. This means that each individual activity in a pipeline will be charged for at least four minutes. 
+For most pipelines, this won't matter. Running five activities will still cost a minimum of $0.08. However, if you run hundreds of activities within a loop - e.g. running a query against every OneClick database - then it can really add up. Our early POCs ended up being much more expensive than we originally planned as a couple of tasks were costing us more than $10 for each execution.
 
 
     
