@@ -32,7 +32,7 @@
                  5. Integration with GIT Repository for CI-CD
         2. Author
             1. Pipeline: Create new pipeline
-            2. DataSet: Create new Data Set
+            2. DataSet: Create new Data Set. It is data structure. It will point to the Data source or reference it.
             3. Dataflow 
             4. Connections: Create linked Service
             5. Triggers: Create trigger
