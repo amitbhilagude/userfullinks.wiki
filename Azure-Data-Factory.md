@@ -105,6 +105,7 @@
            2. The most important thing to be aware of is Entity Unit Activity costs. This is the main charge applied to each individual activity in a pipeline and is rounded up to the nearest minute. It is then multiplied by the number of Data Unit Instances that are executing the task - the default value is four. This means that each individual activity in a pipeline will be charged for at least four minutes. 
 For most pipelines, this won't matter. Running five activities will still cost a minimum of $0.08. However, if you run hundreds of activities within a loop - e.g. running a query against every database - then it can really add up. Our early POCs ended up being much more expensive than we originally planned as a couple of tasks were costing us more than $10 for each execution.
 13. Custom Activity is created using json file and will be hosted in Azure Batch.
+14. ADF name should be globally unique.
 
 
     
