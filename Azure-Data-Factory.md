@@ -79,7 +79,7 @@
       3. Power BI uses this dataset and will have auto refresh when data set changes,
       4. Note: Azure Data Factory is not used for real-time processing.
 8. Security
-      1. ADF encrypts data at rest using Microsoft managed key. There is also an option to use the customer-managed key which is maintained by the Customer. It requires key vaults, Active directory principal, Key vault policy implementation to allow the Data factory to decrypt and encrypt data using that key.
+      1. ADF encrypts data at rest using Microsoft managed key. There is also an option to use the customer-managed key which is maintained by the Customer. It requires key vaults, Active directory principal, Key vault policy implementation to allow the Data factory to decrypt and encrypt data using that key. This option will get when you create Azure Data Factory in Advanced Tab.
       2. To copy data from Source to the Sink securely Private Endpoints are used.
            1. Go to Integration runtime in ADF and enable Virtual Private Network so that this available within Vnet only.
            2. To allow Source and Target to create Private Endpoints. Go to ADF settings and select manage private endpoint. Create a new endpoint for the source e.g. enters the storage account name. The new private endpoint will be created and will send it for approval. Need to go to the storage account and approve the endpoint to create a connection.
