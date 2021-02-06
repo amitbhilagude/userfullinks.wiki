@@ -106,6 +106,13 @@
 For most pipelines, this won't matter. Running five activities will still cost a minimum of $0.08. However, if you run hundreds of activities within a loop - e.g. running a query against every database - then it can really add up. Our early POCs ended up being much more expensive than we originally planned as a couple of tasks were costing us more than $10 for each execution.
 13. Custom Activity is created using json file and will be hosted in Azure Batch.
 14. ADF name should be globally unique.
+15: Scenarios
+    1. Copy Blob to Blob
+        1. Simple scenarios where you will have to create linked service for source blob and sink blob.
+        2. Two Datasets will have these linked services associated.
+        3. Copy Activity used tool to copy data
+         
+
 
 
     
