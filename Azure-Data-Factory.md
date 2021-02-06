@@ -111,7 +111,13 @@ For most pipelines, this won't matter. Running five activities will still cost a
         1. Simple scenarios where you will have to create linked service for source blob and sink blob.
         2. Two Datasets will have these linked services associated.
         3. Copy Activity used tool to copy data
-         
+     2. Copy on-prem SQL to Blob
+         1. In this scenario you will have to create self-hosted integration runtime.
+         2. It will provide you installer which needs to be installed on SQL Server.
+         3. Both linked services need to have this Integration runtime associated. Not sure why do we need this for blob-linked services. I think we can have Azure-hosted runtime here
+         4. Copy Activity used tool to copy data.
+      3. Copy Bulk Data. Multiple Table scenarios
+          1. https://docs.microsoft.com/en-us/azure/data-factory/tutorial-bulk-copy-portal
 
 
 
