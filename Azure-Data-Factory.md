@@ -157,7 +157,11 @@ For most pipelines, this won't matter. Running five activities will still cost a
 20. Lineage
        1. Lineage using Azure Purview which will give the end-to-end map and data flow.
        2. Create an external connection to the Azure purview account.
-       3. No additional changes are require. Azure purview will take care of capture pipeline information and date flow
+       3. No additional changes are required. Azure purview will take care of capture pipeline information and date flow
+21. Data Redundancy
+      1. Microsoft takes care of the failover mechanism and creates ADF in the paired region.
+      2. Use Git integration to store all activities, dataset, and pipeline metadata in JSON format. Useful providing them into another environment.
+ 
 
    
 
