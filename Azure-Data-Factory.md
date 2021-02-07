@@ -33,7 +33,7 @@
         2. Author
             1. Pipeline: Create new pipeline
             2. DataSet: Create new Data Set. It is data structure. It will point to the Data source or reference it.
-            3. Dataflow 
+            3. Dataflow: Dataflow is used for transformation logic. 
             4. Connections: Create linked Service
             5. Triggers: Create trigger
         3. Monitor
@@ -134,6 +134,11 @@ For most pipelines, this won't matter. Running five activities will still cost a
        4. Option 4: Time partitioned folder and filename
            1. Good option for blob storage and file can be stored in  /yyyy/mm/dd/file.csv.
            2. Most performant approach.
+17. DataFlow
+       1. Create new Dataflow.
+       2. Add source
+       3. Use the filter and different transformation steps.
+       4. Use sink to copy transformed result.
    
 
 
