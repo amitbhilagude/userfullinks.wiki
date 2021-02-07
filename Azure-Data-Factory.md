@@ -153,6 +153,11 @@ For most pipelines, this won't matter. Running five activities will still cost a
 18. Control Flow
        1. Decide a flow based on the result.
        2. Each activity has 3 flows. Success, Failure, and Completion.
+19. Run SSIS package in azure. (To be added)
+20. Lineage
+       1. Lineage using Azure Purview which will give the end-to-end map and data flow.
+       2. Create an external connection to the Azure purview account.
+       3. No additional changes are require. Azure purview will take care of capture pipeline information and date flow
 
    
 
