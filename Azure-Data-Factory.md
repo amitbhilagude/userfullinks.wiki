@@ -117,7 +117,10 @@ For most pipelines, this won't matter. Running five activities will still cost a
          3. Both linked services need to have this Integration runtime associated. Not sure why do we need this for blob-linked services. I think we can have Azure-hosted runtime here
          4. Copy Activity used tool to copy data.
       3. Copy Bulk Data. Multiple Table scenarios
-          1. https://docs.microsoft.com/en-us/azure/data-factory/tutorial-bulk-copy-portal
+          1. Get multiple tables and run into the pipeline will be done using lookup Activity.
+          2. Lookup activity will have SQL query to get sys table information and metadata.
+          3. Foreach activity will take input as a parameter from look up and run a pipeline.
+   
 
 
 
