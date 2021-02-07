@@ -150,6 +150,9 @@ For most pipelines, this won't matter. Running five activities will still cost a
             2. Option to add external sources connection
             3. Use Data bricks activity and use this connection and give the input
          3. Hive Transformation (To be added)
+18. Control Flow
+       1. Decide a flow based on the result.
+       2. Each activity has 3 flows. Success, Failure, and Completion.
 
    
 
