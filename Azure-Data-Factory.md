@@ -117,9 +117,23 @@ For most pipelines, this won't matter. Running five activities will still cost a
          3. Both linked services need to have this Integration runtime associated. Not sure why do we need this for blob-linked services. I think we can have Azure-hosted runtime here
          4. Copy Activity used tool to copy data.
       3. Copy Bulk Data. Multiple Table scenarios
-          1. Get multiple tables and run into the pipeline will be done using lookup Activity.
+          1. Get multiple tables and run them into the pipeline will be done using lookup Activity.
           2. Lookup activity will have SQL query to get sys table information and metadata.
-          3. Foreach activity will take input as a parameter from look up and run a pipeline.
+          3. Foreach activity will take input as a parameter from lookup and run a pipeline.
+          4. Staging activity is used to store temp data. You can use the polybase feature for the same. the second option is the use of an SQL server.
+16. Incremental copy data
+      1. Option 1: Use of watermark.
+          1. Maintain another table with the latest id and modified date.
+          2. Every pipeline run will check the watermark table and decide new or modified row
+      2. Option 2: Change tracking Technology
+          1. Lightweight solution for SQL server.
+          2. Get new and last sys change version
+      3. Option 3: Last Modified date
+          1. ADF scan all tables using the last modified date.
+          2. This is expensive as the pipeline still need to scan all tables,
+       4. Option 4: Time partitioned folder and filename
+           1. Good option for blob storage and file can be stored in  /yyyy/mm/dd/file.csv.
+           2. Most performant approach.
    
 
 
