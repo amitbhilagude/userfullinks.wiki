@@ -106,7 +106,7 @@
 For most pipelines, this won't matter. Running five activities will still cost a minimum of $0.08. However, if you run hundreds of activities within a loop - e.g. running a query against every database - then it can really add up. Our early POCs ended up being much more expensive than we originally planned as a couple of tasks were costing us more than $10 for each execution.
 13. Custom Activity is created using json file and will be hosted in Azure Batch.
 14. ADF name should be globally unique.
-15: Scenarios
+15. Scenarios
     1. Copy Blob to Blob
         1. Simple scenarios where you will have to create linked service for source blob and sink blob.
         2. Two Datasets will have these linked services associated.
@@ -134,21 +134,22 @@ For most pipelines, this won't matter. Running five activities will still cost a
        4. Option 4: Time partitioned folder and filename
            1. Good option for blob storage and file can be stored in  /yyyy/mm/dd/file.csv.
            2. Most performant approach.
-17. DataFlow
-       1. Create new Dataflow.
-       2. Add source
-       3. Use the filter and different transformation steps.
-       4. Use sink to copy the transformed result.
-18. Data wrangling
-       1. This is similar to the Data flow functionality in Power BI.
-       2. It uses power query and similar UI experience as Power BI UI for transformation steps.
-19. Using External Services
-      1. HD Insight Spark (To be added)
-      2. Databrick Automation
-          1. This allows to connect to data brick and run a transformation in the cluster.
-          2. Option to add external sources connection
-          3. Use Data bricks activity and use this connection and give the input
-      3. Hive Transformation (To be added)
+17. Data Transformation
+      1. DataFlow
+         1. Create new Dataflow.
+         2. Add source
+         3. Use the filter and different transformation steps.
+         4. Use sink to copy the transformed result.
+      2. Data wrangling
+         1. This is similar to the Data flow functionality in Power BI.
+         2. It uses power query and similar UI experience as Power BI UI for transformation steps.
+      3. Using External Services
+         1. HD Insight Spark (To be added)
+         2. Databrick Automation
+            1. This allows to connect to data brick and run a transformation in the cluster.
+            2. Option to add external sources connection
+            3. Use Data bricks activity and use this connection and give the input
+         3. Hive Transformation (To be added)
 
    
 
