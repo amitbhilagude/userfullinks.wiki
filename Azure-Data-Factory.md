@@ -142,6 +142,14 @@ For most pipelines, this won't matter. Running five activities will still cost a
 18. Data wrangling
        1. This is similar to the Data flow functionality in Power BI.
        2. It uses power query and similar UI experience as Power BI UI for transformation steps.
+19. Using External Services
+      1. HD Insight Spark (To be added)
+      2. Databrick Automation
+          1. This allows to connect to data brick and run a transformation in the cluster.
+          2. Option to add external sources connection
+          3. Use Data bricks activity and use this connection and give the input
+      3. Hive Transformation (To be added)
+
    
 
 
