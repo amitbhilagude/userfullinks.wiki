@@ -138,7 +138,10 @@ For most pipelines, this won't matter. Running five activities will still cost a
        1. Create new Dataflow.
        2. Add source
        3. Use the filter and different transformation steps.
-       4. Use sink to copy transformed result.
+       4. Use sink to copy the transformed result.
+18. Data wrangling
+       1. This is similar to the Data flow functionality in Power BI.
+       2. It uses power query and similar UI experience as Power BI UI for transformation steps.
    
 
 
