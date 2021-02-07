@@ -161,6 +161,8 @@ For most pipelines, this won't matter. Running five activities will still cost a
 21. Data Redundancy
       1. Microsoft takes care of the failover mechanism and creates ADF in the paired region.
       2. Use Git integration to store all activities, dataset, and pipeline metadata in JSON format. Useful providing them into another environment.
+22. Security (Important: To be added)
+      1. https://docs.microsoft.com/en-us/azure/data-factory/data-movement-security-considerations
  
 
    
