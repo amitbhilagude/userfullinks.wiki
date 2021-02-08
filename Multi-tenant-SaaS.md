@@ -40,6 +40,17 @@
    11. Cross Tenant Analytics: Query across cross tenants and ETA
    12. Tenant Database connection via the catalog. To avoid database bottleneck use Elastic Database client library which will cache connection string per location and avoid a round of DB per location. Scenario explained here https://www.youtube.com/watch?v=jjNmcKBVjrc&t=1 at 59 minutes.
    13. Use of custom ARM template to provision Tenant and DB in a few mins.
+2. Multitenant App with Database per Tenant Overview
+    1. Catalog database is going to be a bottleneck and it also needs to have isolated information for each tenant. It needs to be implemented using the Elastic pool client library and RLS.  A more detailed understanding is here:https://docs.microsoft.com/en-us/azure/azure-sql/database/saas-tenancy-elastic-tools-multi-tenant-row-level-security. It also has sample example and entity framework implementation. It uses session context and also needs to apply RLS.. There is also more details about Elastic client pool library and Entity framework integration  is here https://docs.microsoft.com/en-us/azure/azure-sql/database/elastic-scale-use-entity-framework-applications-visual-studio
+    2. To implement the above change to all tables there is a best practice guideline as mentioned here https://techcommunity.microsoft.com/t5/sql-server/apply-row-level-security-to-all-tables-helper-script/ba-p/384360
+    3.Tenant will require below additional features. All Details are mentioned here https://docs.microsoft.com/en-us/azure/azure-sql/database/saas-dbpertenant-wingtip-app-overview
+       1. Provision new tenant and register that tenant in Catalog DB
+       2. Restore a single tenant
+       3. Manage DBschema
+       4. Manage and Monitor DB Performance.
+    4. There are few more features but not a high priority for now
+       1. Cross tenant query for reporting
+       2. Extract Data from tenant
    
  
 
