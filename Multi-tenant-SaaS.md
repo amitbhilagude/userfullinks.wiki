@@ -51,6 +51,8 @@
     4. There are few more features but not a high priority for now
        1. Cross tenant query for reporting
        2. Extract Data from tenant
+     5. Elastic pool library details
+https://docs.microsoft.com/en-us/azure/azure-sql/database/saas-dbpertenant-provision-and-catalog
    
  
 
