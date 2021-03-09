@@ -11,4 +11,4 @@
          2. Having a Private constructor.
          3. Having a Private static variable of the same object
          3. create a public static property that will return an instance of the private static variable of the same object if it does not instantiate yet.
-     4. Challenge with this pattern is it is not Thread-safe e.g. If we TPL parallel library and call this class object then it may instantiate multiple instances due to multiple executions and it may find null for each execution.
+     4. Challenge with this pattern is it is not Thread-safe e.g. If we use TPL parallel library and call this class object then it may instantiate multiple instances due to multiple executions and it may find null for each execution.
