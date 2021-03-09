@@ -17,4 +17,8 @@
          2. Create Private static read-only Lazy<sealedclass> _lazy= new ...
          3. Create a static private constructor(This is optional)
          4. Create public static property to return _lazy.Value
+3. Command Pattern
+     1. This pattern will create wrapper on top of business logic. e.g. Don't interact directly to the repository classes but create ICommand Interaface which takes care of this call.
+     2. We call invoke method here and provide the command. 
+     3. It will be decouple direct call
 
