@@ -28,5 +28,10 @@
 6. Null Object Pattern
       1. Every property needs to have a null check to avoid a null exception.
       2. Null object pattern recommends creating another class which is inherited the same interface and return that class with a null value check.
-      3. E.g. Learner null will have a default value set as shown in pluralsight.
+      3. E.g. Learner null will have a default value set as shown in Pluralsight.
+7. Specification pattern
+      1. This pattern is used to avoid duplication and make sure database query is executed in server and no in-memory calculations.
+      2. One example here is the use of LINQ query and use where clause in the query itself. This is good practice and SQL query generated which will also have where clause and we don't return lots of information. however, there could scenario that we will have to write where expression at multiple places, and there will be duplication.
+      3. Specification pattern is used to avoid such duplication. We can't have a common function and use it there in Linq query however C# expression will help to solve this problem. c# expression will create a function. Make sure to create generic specifications so that all C# expressions are managed in a single class.
+    
 
