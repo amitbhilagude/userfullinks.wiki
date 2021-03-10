@@ -25,4 +25,8 @@
      1. This pattern will use to abstracts and decouple methods as much as you can.
      2. IF there is a class which has many level hierarchy then we can decouple this hierarchy into two splits and inject second part in constructor reuse it.
       3. E.g. Movie pattern shown in Pluralsight and manage discount for it.
+6. Null Object Pattern
+      1. Every property needs to have a null check to avoid a null exception.
+      2. Null object pattern recommends creating another class which is inherited the same interface and return that class with a null value check.
+      3. E.g. Learner null will have a default value set as shown in pluralsight.
 
