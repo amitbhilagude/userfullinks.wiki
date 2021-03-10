@@ -18,7 +18,7 @@
          3. Create a static private constructor(This is optional)
          4. Create public static property to return _lazy. Value
 3. Command Pattern
-     1. This pattern will create a wrapper on top of business logic. e.g. Don't interact directly to the repository classes but create ICommand Interface which takes care of this call.
+     1. This pattern will create a wrapper on top of business logic. e.g. Don't interact directly with the repository classes but create an ICommand Interface which takes care of this call.
      2. We call invoke method here and provide the command. 
      3. It will be decoupled direct call
 5. Bridge Pattern
@@ -32,6 +32,7 @@
 7. Specification pattern
       1. This pattern is used to avoid duplication and make sure database query is executed in server and no in-memory calculations.
       2. One example here is the use of LINQ query and use where clause in the query itself. This is good practice and SQL query generated which will also have where clause and we don't return lots of information. however, there could scenario that we will have to write where expression at multiple places, and there will be duplication.
-      3. Specification pattern is used to avoid such duplication. We can't have a common function and use it there in Linq query however C# expression will help to solve this problem. c# expression will create a function. Make sure to create generic specifications so that all C# expressions are managed in a single class.
+      3. Specification pattern is used to avoid such duplication. We can't have a common function and use it there in the Linq query however C# expression will help to solve this problem. c# expression will create a function. Make sure to create generic specifications so that all C# expressions are managed in a single class.
+      4. Pluralsight example with Linq with Movie filter based on Rating like children, adults, etc.
     
 
