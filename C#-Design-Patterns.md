@@ -3,6 +3,7 @@
     2. Decouple code as much as you and avoid duplicates.
     3. This is implemented by creating an Interface and calling that interface from the method.
     4. This interface may have inherited by multiple classes so we dynamically decide which class to be invoked.
+    5. This is how .net core works by adding interface into the constructor.
 2. Singleton Pattern
     1. This pattern is used when we wish to instantiate only once throughout the application.
     2. We will have to instantiate this object with lazy loading. Instantiate when it is required.
@@ -18,7 +19,7 @@
          3. Create a static private constructor(This is optional)
          4. Create public static property to return _lazy. Value
 3. Command Pattern
-     1. This pattern will create a wrapper on top of business logic. e.g. Don't interact directly with the repository classes but create an ICommand Interface which takes care of this call.
+     1. This pattern will create a wrapper on top of business logic. e.g. Don't interact directly with the repository classes but create an ICommand Interface that takes care of this call.
      2. We call invoke method here and provide the command. 
      3. It will be decoupled direct call
 5. Bridge Pattern
