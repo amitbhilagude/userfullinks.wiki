@@ -23,7 +23,15 @@
               3. Transform data into Azure Data Factory or databricks
 5. Common Big data technologies
       1. Hadoop
+          1. Cloud Provides who have own Hadoop Service
+             1. HDInsights in Azure
+             2. EMR in Amazon
+             3. DataProc in GCP
+ 
       2. Spark
+         1. Advanced version of Hadoop. Used for in-memory data set instead of Disk.
+         2. Data brick is most commonly used in Spark space.
+         3. Azure has Azure Databrick which is on top of Databrick space
       3. Kafka
       5. Hive
       6. Presto
@@ -34,3 +42,5 @@
       4. Data Scientist: AI and Machine Learning expert
       5. Machine Learning Engineer:  Administrative tasks on Machine learning
       6. Chief data/ analytics/ Officer: In charge of data and business decision
+6. Data Lake
+      1. Repository for storing Big Data.
