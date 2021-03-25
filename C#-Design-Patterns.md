@@ -38,5 +38,10 @@
 8. State design Pattern
       1. This pattern is used to avoid the complexity increases during state management e.g. Workflow to work with flag and disable or enable conditions.
       2. Pluralsight examples shown that how do we improve by creating context and class for each state and manage the transition state
+9. Repository Pattern
+      1. Most commonly used pattern nowadays.
+      2. IT decouples API layer or Business Layer with Data Layer
+      3. API doesn't need to worry about which ORM is used e.g. is it EF or something else.
+      5. You get more control on which object should we return from API.
     
 
