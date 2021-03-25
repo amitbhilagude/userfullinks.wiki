@@ -29,7 +29,7 @@
              3. DataProc in GCP
  
       2. Spark
-         1. Advanced version of Hadoop. Used for in-memory data set instead of Disk.
+         1. Advanced version of Hadoop. Used for in-memory data set instead of Disk. If you use Spark SQL, Those data sets will be stored in Data frames.
          2. Data brick is most commonly used in Spark space.
          3. Azure has Azure Databrick which is on top of Databrick space
       3. Kafka
@@ -44,3 +44,6 @@
       6. Chief data/ analytics/ Officer: In charge of data and business decision
 6. Data Lake
       1. Repository for storing Big Data.
+7. Parquet file
+      1. New file format over CSV file
+      2. This format is heavily used to store files in data lake which requires smaller space in compression
