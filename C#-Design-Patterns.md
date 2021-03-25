@@ -56,6 +56,18 @@
         4. Ghost Object
 12. Mediator Pattern
     1. This pattern used when there are a lot of nested objects calls. Objects are getting referenced by other objects and these may refer with initial objects. Object reference structure will look like a graph. Mediator patter will help to solve this complexity. It work work as mediator to communicate to the other objects.
+13. Factory Pattern
+   1. Create implementation as much in one Factory and end-user will worry about to call the method and call only a few necessary parameters.
+   2. It will reused across entire applications.
+   3. Most commonly used in business logic.
+14. Observer pattern
+   1. It is an observable and subscriber pattern. The observer will take care of updates the subscriber when state gets changed.
+   2. E.g. Angular JS, Observer and subscribe for httpclient. Service bus Topics and subscriptions.
+15. Adapter Pattern
+   1. Bridge gap between two different applications.
+   2. If you have two applications, with one spitting out output as XML with the other requiring JSON input, then you’ll need an adapter between the two to make them work seamlessly.
+16. Builder Pattern
+     1. 
  
     
 
