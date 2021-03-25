@@ -47,6 +47,13 @@
      1. This pattern is used on top of the Repository pattern.
      2. If you wish to commit transactions in multiples repositories, One option to use savechanges will be called one for each repository. That will have multiple roundtrips to the database.
      3. Unit of work pattern is another class on top of IRepositories and initialize these IRepository objects and create common EF context and use savechanges only once.
+11. Lazy Loading Pattern
+    1. This pattern has many flavors.
+        1. Lazy Initialisation
+              This is used for singleton pattern scenarios. Create a private variable and public property. Get it from property if it already have data.
+        2. Value header
+        3. Virtual Proxy
+        4. Ghost Object
  
     
 
