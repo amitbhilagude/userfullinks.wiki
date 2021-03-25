@@ -27,3 +27,10 @@
       3. Kafka
       5. Hive
       6. Presto
+6. Big Data Roles
+      1. Data Analyst: Focus on analyzing data and understand data in a business context
+      2. Data Engineer: Coder, Builds Data pipeline and Transforms it using code or visualization
+      3. Data Skewed: Put Goverenece on data
+      4. Data Scientist: AI and Machine Learning expert
+      5. Machine Learning Engineer:  Administrative tasks on Machine learning
+      6. Chief data/ analytics/ Officer: In charge of data and business decision
