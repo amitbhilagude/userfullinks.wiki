@@ -42,6 +42,11 @@
       1. Most commonly used pattern nowadays.
       2. IT decouples API layer or Business Layer with Data Layer
       3. API doesn't need to worry about which ORM is used e.g. is it EF or something else.
-      5. You get more control on which object should we return from API.
+      5. You get more control over which object should we return from API.
+10. Unit of Work pattern
+     1. This pattern is used on top of the Repository pattern.
+     2. If you wish to commit transactions in multiples repositories, One option to use savechanges will be called one for each repository. That will have multiple roundtrips to the database.
+     3. Unit of work pattern is another class on top of IRepositories and initialize these IRepository objects and create common EF context and use savechanges only once.
+ 
     
 
