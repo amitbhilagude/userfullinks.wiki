@@ -54,6 +54,8 @@
         2. Value header
         3. Virtual Proxy
         4. Ghost Object
+12. Mediator Pattern
+    1. This pattern used when there are a lot of nested objects calls. Objects are getting referenced by other objects and these may refer with initial objects. Object reference structure will look like a graph. Mediator patter will help to solve this complexity. It work work as mediator to communicate to the other objects.
  
     
 
