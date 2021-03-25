@@ -1,0 +1,23 @@
+1. Big Data Technology Evolutions
+    1. Teradata
+    2. Apache Hadoop
+    3. Apache Spark
+    4. Data Lake
+    5. Data Warehouse
+    6. AI and Machine learning using ML Studio, TensorFlow, etc.
+2. Big Data Scenarios
+    1. Analytics by capturing clicks, logs
+    2. IoT devices like RFIDs
+3. What is big data
+    1. Data volume in the 100s of TBs or PBs
+    2. It does parallel processing using some of the technology like hadoop, spark.
+4. Data Transformation and Pipelines
+    1. It performs in two different ways
+       1.  ETL: Extract, Transform and Load
+              1.  Extract data from source and store into DataLake
+              2.  Transform data into Azure Data Factory or databricks
+              3.  Load data into Destinations like SQL data warehouse
+       2.  ELT: Extract, Load and Transform
+              1. Extract data from source and store into DataLake
+              2. Load data into Destinationtion like SQL data warehouse
+              3. Transform data into Azure Data Factory or databricks
