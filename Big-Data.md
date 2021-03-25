@@ -21,3 +21,9 @@
               1. Extract data from source and store into DataLake
               2. Load data into Destinationtion like SQL data warehouse
               3. Transform data into Azure Data Factory or databricks
+5. Common Big data technologies
+      1. Hadoop
+      2. Spark
+      3. Kafka
+      5. Hive
+      6. Presto
