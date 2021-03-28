@@ -66,6 +66,8 @@
 15. Adapter Pattern
     1. Bridge gap between two different applications.
     2. If you have two applications, with one spitting out output as XML with the other requiring JSON input, then you’ll need an adapter between the two to make them work seamlessly.
+16. CQRS: Command Query Responsibility segregation
+     1. Make sure your update mode which is command and read model which queries are separated as Query model will be in lighter size.
 16. Builder Pattern
      
  
