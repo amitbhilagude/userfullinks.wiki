@@ -37,5 +37,11 @@
 13. Triggers
      1. Execute SQL script if any event occurs e.g. Insert, Update, Delete, and Instead of
      2. Instead of will skip Insert, update or delete operation and perform the only trigger.
+14. Recursive Stored Procedure
+     1. It is similar to recursive function and call the stored procedure again and again
+15. Trace Flag
+16. Substring and char index
+     1. Substring will return String from StartIndex and EndIndex
+     2. CharIndex will return the index of specific char
     
    
