@@ -24,4 +24,11 @@
 7. Tools used for Microservices
     1. Defining contract we use Open API Specification and import Azure APIM to finalize the contract.
     2. Swagger and swashbuckler to create the open API specification
- 
+8. Why use the container for Microservices
+    1.  Docker container help you build images with all the dependency and you can easily deploy them into any machine.
+    2. If you want to scale-out the microservices then it can easily deploy into another node.
+9. Semantic Monitoring
+    1. Take one critical business case and check if end to end flow works fine.
+10. CDC 
+     1. Consumer Driven Contract. Build contract first.
+11. 
