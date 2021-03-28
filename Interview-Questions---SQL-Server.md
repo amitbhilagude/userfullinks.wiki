@@ -43,5 +43,41 @@
 16. Substring and char index
      1. Substring will return String from StartIndex and EndIndex
      2. CharIndex will return the index of specific char
+17. Mirroring Server
+     1. Mirroring server is a secondary server in Azure for failover.
+18. SQL Server curser
+     1. Read each record one by one where the cursor is pointed.
+19. SQL Performance best practices
+    1. How you design schema
+    2. How you manage the connections
+    3. How much data you retrieve
+    4. How many round trips you do. Is your database chatty?
+    5. How many concurrent connections are opened
+    7. Memory and CPU or plan selected for your SQL server
+20. Stored Proc vs Function
+    1. Function must return value. Store proc is optional
+    2. You can use the function in the Select query. This was used in our data masking script.
+21. Joins in SQL
+    1. Inner Join
+    2. inLeft Jo
+    3. Full Join
+    4. Right Join
+22. Check Constraint in SQL
+     1. Check is basically used to check the conditions in columns
+     2. It is used in creating a table and adding a check will allow these values.
+23. Floor Function
+     1. Round up the function
+24. Sp_locks
+     1. List of locks currently held by the database.
+25. Sign Function
+     1. Check if the number is negative, Positive
+26. Common performance issue in SQL Server
+     1. Fragmentation
+     2. Input or Output bottleneck
+     3. Blocking
+     4. Deadlock
+     5. Missing Index
+   
+      
     
    
