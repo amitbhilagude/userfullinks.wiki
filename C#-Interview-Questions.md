@@ -48,5 +48,41 @@
      1. Conversion of string into another data type. e.g. Int.Parse("1") or DateTime.Parse("dataformat");
 25. Delegate
      1. It is basically a function pointer. You can pass function reference as the input parameter. It is defined using the Delegate keyword.
+     2. Events are implemented using delegates
+26. System.String and System.Text.StringBuilder
+     1. System.String is immutable that means every time a new object gets created and assigns new memory for modification. StringBuilder is mutable.
+27. CopyTo and CloneTo
+     1. CopyTo copies into an existing variable. CloneTo create a new variable.
+28. Generic
+     1. It is implemented for Reusable code. If we define Class<T> that we can any create any type of object. System.Generic namespace. It is better than ArrayList for optimisation
+29. Finalise vs dispose
+    1. Developer can dispose to free up unmanaged resources immediately. It needs to be derived from IDisposable namespace. A most common use of this is Using keyword.
+    2. Finalise method will allow GC to free up unmanaged resources. It is derived from the object class. 
+    3. Best practice to call Dispose as it is invoked immediately
+    4. E.g. Unamanged resources DB Connection, File handler, IO operations,
+30. StreamWritter, StreamReader and File
+    1. StreamWritting is writing into Buffer
+    2. StreamReader is reading into Buffer
+    3. Manipulation with file. e.g Read, Write, open, spend etc.
+31. Multithreading, System.Threading.Thread and System.Threading.Task
+    1. Parallel computing
+    2. Task will have return result
+32. Events
+     1. Events are actions or notifications. e.g. Itemadding e
+     2. It is implemented using delegates
+33. Synchronous and Asynchronous 
+     1. Synchronous will have a single thread and it will wait until operations are completed
+     2. Asynchronous method call will not wait there but perform the operation.
+     3. It works differently in WebAPi if uses the async-await keyword. Where it will wait there however free up all resources until we get a response.
+     3. In windows based application, it will not block the main thread so UI will be responsive
+32. Deadlock
+     1. Commonly happened in multithreading when threads are waiting for mode due to shared resources and they never be able to complete the task.
+33. Race condition
+     1. Two Threads try to access to the shared resource and modify it. It doesn't give a guarantee of which thread will have priority.
+34. Thread Pooling
+     1. Max or Min number of Threads are available for a particular process. It is decided on a CPU core. Primary Thread uses Thread from thread pool to created secondary,
+
+   
+     
      
    
