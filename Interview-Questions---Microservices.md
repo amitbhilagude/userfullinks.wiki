@@ -21,4 +21,7 @@
     1. Unit test: to test your microservices
     2. Integration Test: To test your contract
     3. Acceptance Test: Functionality Acceptance 
+7. Tools used for Microservices
+    1. Defining contract we use Open API Specification and import Azure APIM to finalize the contract.
+    2. Swagger and swashbuckler to create the open API specification
  
