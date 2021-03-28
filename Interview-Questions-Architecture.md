@@ -20,6 +20,12 @@
     2. How is it used
     3. Advantages of Dependency Injection
     4. IOC is a principle to define clear boundaries of classes and let that object do the activity e.g. IN DI, IServiceCollection takes of providing the object instance you want. The constructor who is referring doesn't have to worry about it.
+8. SOLID Principal
+    1. S- Single Responsibility Principal: One class should do 
+    2. O- Open Close Principal
+    3. L- Liskow Substution Princpal
+    4. I- Interface Segregation Principal
+    4. D- Dependency Injection Principal
      
     
 
