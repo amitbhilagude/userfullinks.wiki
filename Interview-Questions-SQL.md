@@ -87,9 +87,20 @@
 23. Group Function: It returns only one result e.g. AVG, COUNT, MAX, MIN, SUM
 24. Difference between BETWEEN and IN
       1. Between has range however IN check value in a set of values like IN(10,20,30)
+25. MERGE: Conditional update. If the row not exists will do INSERT, If the row exists then will do an update.
+26. Difference between HAVING and WHERE
+      1. HAVING will be applied for Select and always with Group By else it will work as WHERE
+      2. WHERE will be applied for each type of statement.
+27. Ways to Execute Dynamic SQL
+      1. Write query with parameter
+      2. exe
+      3. sp_executesql
+28. Case Manipulations: Lower, upper, Initcap
+     
      
     
      
+
 
    
 
