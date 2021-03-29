@@ -48,13 +48,25 @@
 11. SQL Query to display the current date: Select GetDate()
 12. What is Denormalisation?
      1. It is a flat data structure and incorporates data into a single table.
-     2. It is opposite to the normalisation
+     2. It is opposite to the normalization
 13. Entities and Relationship
      1. Entity is a Unit that will have different attributes
      2. Relationship is the relationship between the entities
 14. Index
      1. Performance tuning method to allow faster record retrieval
-15. 
+15. Advantages of Normalisation
+     1. Structure approach
+     2. Avoids Data Duplication and Redundancy
+     3. Faster query
+     4. Easy maintain
+16. Difference between DROP and TRUNCATE
+     1. DROP will drop the table
+     2. Truncate will remove the rows.
+17. Normalisation Forms
+     1. 1NF: Each cell should have a unique value. Create separate tables and relationships to avoid this.
+     2. 2NF: The database should be 1NF and it must have a single primary key.
+     3. 3NF: The database should be 2NDF and it must not have any functional dependencies.
+     4. BCNF: after 3NF if you still more normalization due to anomaly to continue so it will be one candidate key.
     
      
 
