@@ -17,5 +17,33 @@
     3. Right Join
     4. Full JOin
 5. Difference between CHAR and VARCHAR
-    1. CHAR is fixed length so if we define Char(10) then it is going to allow string of length 10 only.
-    2. VARCHAR is variable length so if we define varchar(10) then it will allow any length upto 10 char.
+    1. CHAR is fixed length so if we define Char(10) then it is going to allow a string of length 10 only.
+    2. VARCHAR is variable-length so if we define varchar(10) then it will allow any length up to 10 char.
+6. Primary Key and Foreign Key
+    1. Column in the table which has unique record and it is set as Primary Key to managing the relationship with other tables.
+    1. Link between Parent and Child Table where Parent Table has Primary Kay and Child Table has Foreign key. It will allow you query or avoid deleting records in Parent table.
+7. Constraints: Allow you to limit the datatype
+   1. Not NULL: It Will make sure a particular column will never allow null value.
+   2. Unique: It will make sure a particular column will have a unique value
+   3. Check: It will allow the condition and column value must fall in that range
+   4. Default: Set the default value when no values are specified
+   5. Index: Used for indexing that column.
+8. SQL vs SQL Server vs MySQL  
+   1. SQL: Language
+   2. SQL Server: DBMS
+   3. MySQL: DMBS
+9. Data Integrity.
+   1. Accuracy and Consistency of data is called Data Integrity.
+10. Clustered Index and Non-Cluster Index
+    1. Clustered Index
+         1. Clustered Index alters actual record gets arrange with B+ Tree data structure
+         2. Data retrieval will be faster
+         3. One Cluster Index per table needs to be created
+    2. Non-Clustered Index
+         1. Actual Records doesn't get alter but the additional table will be maintained with pointers
+         2. Data retrieval will be slower
+         3. Allow many cluster index per table
+     
+
+   
+
