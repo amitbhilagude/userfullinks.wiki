@@ -3,7 +3,8 @@
     2. Decouple code as much as you and avoid duplicates.
     3. This is implemented by creating an Interface and calling that interface from the method.
     4. This interface may have inherited by multiple classes so we dynamically decide which class to be invoked.
-    5. This is how .net core works by adding interface into the constructor.
+    5. This is how .net core works by adding an interface into the constructor.
+    6. This pattern is used for different bookkeeping system which has similar functionality which has common interface and each bookkeeping class has own implementation.
 2. Singleton Pattern
     1. This pattern is used when we wish to instantiate only once throughout the application.
     2. We will have to instantiate this object with lazy loading. Instantiate when it is required.
@@ -54,15 +55,18 @@
         2. Value header
         3. Virtual Proxy
         4. Ghost Object
+        5. Lazy loading pattern is used for Redis cache.
 12. Mediator Pattern
     1. This pattern used when there are a lot of nested objects calls. Objects are getting referenced by other objects and these may refer with initial objects. Object reference structure will look like a graph. Mediator patter will help to solve this complexity. It work work as mediator to communicate to the other objects.
 13. Factory Pattern
-    1. Create implementation as much in one Factory and end-user will worry about to call the method and call only a few necessary parameters.
+    1. Create implementation as much in one Factory and end-user will worry about calling the method and call only a few necessary parameters.
     2. It will reused across entire applications.
     3. Most commonly used in business logic.
+    4. Factory Pattern
 14. Observer pattern
     1. It is an observable and subscriber pattern. The observer will take care of updates the subscriber when state gets changed.
     2. E.g. Angular JS, Observer and subscribe for httpclient. Service bus Topics and subscriptions.
+    4. Angular JS.
 15. Adapter Pattern
     1. Bridge gap between two different applications.
     2. If you have two applications, with one spitting out output as XML with the other requiring JSON input, then you’ll need an adapter between the two to make them work seamlessly.
