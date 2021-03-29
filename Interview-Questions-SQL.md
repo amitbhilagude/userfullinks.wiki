@@ -51,7 +51,7 @@
      2. It is opposite to the normalization
 13. Entities and Relationship
      1. Entity is a Unit that will have different attributes
-     2. Relationship is the relationship between the entities
+     2. Relationship is the relationship between the entities. It will be one-to-one, one-to-many, many-to-one and self referencing
 14. Index
      1. Performance tuning method to allow faster record retrieval
 15. Advantages of Normalisation
@@ -67,6 +67,27 @@
      2. 2NF: The database should be 1NF and it must have a single primary key.
      3. 3NF: The database should be 2NDF and it must not have any functional dependencies.
      4. BCNF: after 3NF if you still more normalization due to anomaly to continue so it will be one candidate key.
+18. ACID Property
+     1. Automicity
+     2. Consistency
+     3. Isolation
+     4. Durability
+19. Operators
+     1. Arithmetic
+     2. Bitwise
+     3. Comparision
+     4. Compound
+     5. Logical
+20. Cross Join vs Natural Join
+     1. Cross columns of two tables which we join
+     2. Natural Join of two tables both have the same columns and data type.
+21. Different Types of Subquery
+     1. Correlated and Non-Correlated: Inner query is referring out query table then it is correlated else non-correlated.
+22. Query with the name of employee begin with A is like "A%"
+23. Group Function: It returns only one result e.g. AVG, COUNT, MAX, MIN, SUM
+24. Difference between BETWEEN and IN
+      1. Between has range however IN check value in a set of values like IN(10,20,30)
+     
     
      
 
