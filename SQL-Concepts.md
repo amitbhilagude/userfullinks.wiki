@@ -18,6 +18,8 @@
     2.  LEFT JOIN
         1.  All records for first table and matched records of second table
     3.  RIGHT JOIN
+    4. Full JOIN
+        1. Combine record from both table from where criteria
 3.  Merge Operators
     1. UNION
     2. UNION ALL
