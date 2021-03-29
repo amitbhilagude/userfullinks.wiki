@@ -96,6 +96,32 @@
       2. exe
       3. sp_executesql
 28. Case Manipulations: Lower, upper, Initcap
+29. SET Operations: UNIONS, INTERSECT and MINUS
+30. ALIAS Command: Give Particular name AS and user in where clause.
+31. Aggregate and Scaler Functions
+      1. Aggregrate functions are arithmetic function e.g. sum or max
+      2. Scaler function is return value based on input e.g. Now()
+32. How to fetch alternate record: Use of Mod function e.g Mode(rowno, 2)
+32. Pattern Matching character % for 0 to more and _ for one character
+33. Select Unique records using a distinct keyword.
+34. SQL Vs PL/SQL
+      1. SQL: Single statement for insert, update, or delete
+      2. PL/SQL: Called Procedural SQL to need to define a variable and then use these statement of insert or update or delete.
+35. Views
+      1. Virtual Table with a relationship where we can create the Views
+36. Different types of User-Defined functions
+      1. Scaler functions
+      2. Inline table value function
+      3. Multi statement value functions
+37. Collations
+      1. Rules on how data can be sorted or compare
+38. Auto Increment
+      1. Commonly used for Primarykey to auto increment. It uses IDENTITY command
+39. Difference between STUFF or REPLACE
+      1. STUFF: Replace chars from start to end index
+      2. REPLACE: Replace substring 
+
+ 
      
      
     
