@@ -10,9 +10,12 @@
    1. Relational: Relationships in table
    2. Hierarchical: nested tree structure
    3. Network: Many to many relationships
-   4. Object-Oriented : Store each object
+   4. Object-Oriented: Store each object
 4. JOINS in SQL 
     1. Inner Join
     2. Left Join
     3. Right Join
     4. Full JOin
+5. Difference between CHAR and VARCHAR
+    1. CHAR is fixed length so if we define Char(10) then it is going to allow string of length 10 only.
+    2. VARCHAR is variable length so if we define varchar(10) then it will allow any length upto 10 char.
