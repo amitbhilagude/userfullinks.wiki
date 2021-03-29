@@ -34,7 +34,7 @@
    3. MySQL: DMBS
 9. Data Integrity.
    1. Accuracy and Consistency of data is called Data Integrity.
-10. Clustered Index and Non-Cluster Index
+10. Clustered Index vs Non-Cluster Index vs Unique Index
     1. Clustered Index
          1. Clustered Index alters actual record gets arrange with B+ Tree data structure
          2. Data retrieval will be faster
@@ -43,6 +43,19 @@
          1. Actual Records doesn't get alter but the additional table will be maintained with pointers
          2. Data retrieval will be slower
          3. Allow many cluster index per table
+    3. Unique Index
+         1. Doesn't allow default value.
+11. SQL Query to display the current date: Select GetDate()
+12. What is Denormalisation?
+     1. It is a flat data structure and incorporates data into a single table.
+     2. It is opposite to the normalisation
+13. Entities and Relationship
+     1. Entity is a Unit that will have different attributes
+     2. Relationship is the relationship between the entities
+14. Index
+     1. Performance tuning method to allow faster record retrieval
+15. 
+    
      
 
    
