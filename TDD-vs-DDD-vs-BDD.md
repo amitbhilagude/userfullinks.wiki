@@ -18,5 +18,8 @@
            3. DomainModel: Each subdomain will have a different model defined and they are a domain model. It differs in bounded context.
            4. Ubiquitous Language: Having the same term language used by dev, tester, domain expert, analyst, etc.
        2. Tactical Context
+          1. Here we focus on Design patterns. 
+          2. Model-Driven design.
+          3. Creating layers.
 
 
