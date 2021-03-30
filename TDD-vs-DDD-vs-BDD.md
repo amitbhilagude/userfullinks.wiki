@@ -13,9 +13,9 @@
        3. It is a top-down approach and needs to understand the business first before taking Technology Decision.
     2. Every software design there are two main Tools
        1. Strategic Context: This is used for building software and create a strategy for it.
-           1. BoundedContext: Defined a subdomain and create a boundary for this and a clear definition of each submodel.
+           1. BoundedContext: Defined a subdomain and create a boundary for this and a clear definition of each submodel. Every context has its own roles and responsibilities.
            2. Context Map: Relationships between subdomain.
-           3. DomainModel: Each subdomain will have a different model defined and they are a domain model.
+           3. DomainModel: Each subdomain will have a different model defined and they are a domain model. It differs in bounded context.
            4. Ubiquitous Language: Having the same term language used by dev, tester, domain expert, analyst, etc.
        2. Tactical Context
 
