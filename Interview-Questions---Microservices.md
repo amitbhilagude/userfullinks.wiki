@@ -2,6 +2,7 @@
    1. Split the entire application into smaller pieces so that they can deploy and manage separately.
    2. Explain the scenario about our cloud suite, How many teams are there, How do they communicate with each other through APIs.
    3. Give examples of microservice which is used in your project.
+   4. Always follow Domain Driven Design pattern for building Microservices.
 2. Explain Monolithic
    1. Opposite to Microservice, Single deployment with single solutions with all projects.
    2. Build and Deploy as a single Package.
