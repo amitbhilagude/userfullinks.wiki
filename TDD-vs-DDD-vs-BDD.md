@@ -10,6 +10,7 @@
     1. Overview
        1. DDD is used to simplify business logic and solve the problem of complex applications.
        2. Keep note that it is only applicable for the business logic layer. It doesn't support performance improvement or Big data problem.
+       3. It is a top-down approach and needs to understand the business first before taking Technology Decision.
     2. Principals
        1. Bridge the gap between Developers and Experts. Make sure Developer uses same terms in their classes name to avoid the confusion.
        2. Bounded context: There should be clear boundaries between the system and do not mix them.
