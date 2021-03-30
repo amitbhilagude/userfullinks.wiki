@@ -9,10 +9,14 @@
 3. DDD
     1. Overview
        1. DDD is used to simplify business logic and solve the problem of complex applications.
-       2. Keep note that it is only applicable for the business logic layer. It doesn't support performance improvement or Big data problem.
+       2. Keep note that it is only applicable to the business logic layer. It doesn't support performance improvement or Big data problems.
        3. It is a top-down approach and needs to understand the business first before taking Technology Decision.
     2. Every software design there are two main Tools
-       1. Strategic Context
+       1. Strategic Context: This is used for building software and create a strategy for it.
+           1. BoundedContext: Defined a subdomain and create a boundary for this and a clear definition of each submodel.
+           2. Context Map: Relationships between subdomain.
+           3. DomainModel: Each subdomain will have a different model defined and they are a domain model.
+           4. Ubiquitous Language: Having the same term language used by dev, tester, domain expert, analyst, etc.
        2. Tactical Context
 
 
