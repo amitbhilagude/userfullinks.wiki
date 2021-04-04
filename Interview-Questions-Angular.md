@@ -13,3 +13,9 @@
 3. SPA
    1. One HTML renders from Server
    2. Angular components get renders based on each view.
+4. Angular starter app or basic app
+   1. ng new myapp
+5. Angular Starter flow
+   1. Index.html: It has reference of app-root component. Runtime refers main.js
+   2. Main.ts: It is transpired to the main.js. it has the functionality to bootstrap the main module.
+   3. Main Module: The main module has app-root components and views from it will get rendered.
