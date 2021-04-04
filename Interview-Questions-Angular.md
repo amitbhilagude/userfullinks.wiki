@@ -9,4 +9,7 @@
             2. Component - Class which contains business logic
             3. Both are bound to the property or event binding
         3. Services
-            1. Doesn't have UI and injectable in Componenets.
+            1. Doesn't have UI and injectable in Components.
+3. SPA
+   1. One HTML renders from Server
+   2. Angular components get renders based on each view.
