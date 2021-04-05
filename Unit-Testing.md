@@ -17,5 +17,11 @@
    1. Class Attribute: No decoration
    2. Initialise Test cases Method: Replaced with the constructor of a class
    3. Each Test case method: [Fact]
+5. Visual Studio Enterprise Version Features
+   1. Code Coverage
+      1. Gives detailed information about how much code coverage we have for each method.
+   2. Live Unit Testing
+      1. Gives you to test your code during development.
+      2. You don't have to go to test explorer. you can start live testing by putting a breakpoint. it also gives an indication if this method is covered by test cases.
 
  
