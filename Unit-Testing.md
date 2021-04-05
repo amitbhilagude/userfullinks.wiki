@@ -23,8 +23,8 @@
    2. Live Unit Testing
       1. Gives you to test your code during development.
       2. You don't have to go to test explorer. you can start live testing by putting a breakpoint. it also gives an indication if this method is covered by test cases.
-6. Unit Testing for Static methods
-   1. Challenge with Static method if there is class A is calling Static class B then we can't test.
+6. Unit Testing for Static methods for NUnit where every test cases works in Isolation.
+   1. Challenge with Static method if there is class A is calling Static class B then we can't test. If static class B is referring app setting for DB connections
    2. Better option is to use Dependency injection and use class B through DI only.
 
  
