@@ -9,6 +9,7 @@
     7. Load balancer: distribute traffic to nodes and exposes Node port and required service to external traffic
     8. Ingress rules: Redirect request to appropriate application hosted in Pod.
     9. Virtual node: Created whenever necessary. 
+    10. Ingress: An API object that manages external access to the services in a cluster, typically HTTP. Ingress may provide load balancing, SSL termination, and name-based virtual hosting.
 2. Deployment Prerequisites 
     1. Azure AD Permission for Service Principal and AKS Deployment
     2. Register provider in subscription: Microsoft.containerservice and Microsoft.ContainerInstance.
