@@ -81,6 +81,12 @@
      1. Two Threads try to access to the shared resource and modify it. It doesn't give a guarantee of which thread will have priority.
 34. Thread Pooling
      1. Max or Min number of Threads are available for a particular process. It is decided on a CPU core. Primary Thread uses Thread from thread pool to created secondary,
+34. Generations in GC
+    1. GC Memory divided into space.
+          1. Generation 0: Short-lived object with small size.
+          2. Generation 1: Intermediate space between short-lived and long-lived layers.
+          3. Generation 2: Long-lived object.
+
 
    
      
