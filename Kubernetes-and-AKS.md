@@ -202,5 +202,9 @@ Upgrade Kubernates cluster
     2. Scale up and down easily
     3. Environment consistency.  
     4. Easy to monitor.
+21. Run Asp.net application in .Net 5.0
+    1. Install Docker for desktop
+    2. Right-click on Project and select the docker support option. which will automatically create a docker file. Changing this option, Visual studio automatically setup everything for you and there will be an option to debug option in a docker container.
+    3. Dockerfile will have two base images. One with asp.net core runtime and another with asp.net SDK. There is option to use anyone for them. SDK basically has a .net core dependency and used for development. That means during development it will use this image but publish will take light weight asp.net core image.
    
 
