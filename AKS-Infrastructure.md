@@ -86,15 +86,14 @@ termination, and name-based virtual hosting.
                 1. Enable encryption.
                 2. Use SSL\TLS for communication
                 3. Pods can access secrets, only admin needs to access for pod deployment
-                4. best practices to create secrets is yaml as it is not encrypte?
-                 
-2. Deployment Prerequisites 
+                4. best practices to create secrets is yaml as it is not encrypte?                
+9. Deployment Prerequisites 
     1. Azure AD Permission for Service Principal and AKS Deployment
     2. Register provider in subscription: Microsoft.containerservice and Microsoft.ContainerInstance.
     3. Azure CLI
     4. kubectl tool
     5. SSH Key pair. SSH: Basically created for admin to execute task in server from remote command. More details about difference between SSH and HTTPS are here: https://www.rapidsslonline.com/ssl/difference-between-ssh-and-ssl/#:~:text=SSH%2C%20or%20Secure%20Shell%2C%20is,part%20of%20a%20network%20remotely.
-3. Networking
+10. Networking
      1. Consideration
           1. Do we need isolated cluster 
           2. Azure Services required to interact with cluster
@@ -122,10 +121,10 @@ termination, and name-based virtual hosting.
                1. Do you need PODs IPs from Subnet and exposed outside for intergation with other services? Use CNI
                2. Simple requirement with isolated PODs: use defaults.
                
- 4. Service Principal consideration
+11. Service Principal consideration
       1. dedicate service principal per cluster
-5. Storage requirements.
-6. Deployment (Default network)
+12. Storage requirements.
+13. Deployment (Default network)
      1. Script under https://github.com/jamesbannan/pluralsight/tree/master/azure-devops-kubernetes-infrastructure/module-deploy/scripts used to deploy AKS cluster.it also uses ARM template under https://github.com/jamesbannan/pluralsight/tree/master/azure-devops-kubernetes-infrastructure/module-deploy/arm/logAnalytics for long analytics. It also creates another resource group networkings and VMs. It includes:
 
             1. Check Microsoft.containerservice is registered or not.
@@ -141,7 +140,7 @@ termination, and name-based virtual hosting.
             1.  Use kubectl command to check nodes 
             2.  use kubectl command to open dashboard to proxy and verify dashboard.     
    3. Scale up and down using kubectl command.
-7. Deployment (CNI)
+14. Deployment (CNI)
     1. It is done using terraform here. https://github.com/jamesbannan/pluralsight/tree/master/azure-devops-kubernetes-infrastructure/module-terraform.
            Using ARM template: https://github.com/Azure/azure-quickstart-templates/tree/master/101-aks-advanced-networking/
           1. Create resource group
@@ -149,17 +148,7 @@ termination, and name-based virtual hosting.
           3. Provision service principal account
           4. Create Azure vnet 
           5. Create cluster
-8. Deployment Application
-      1.        
-   
- 
-  
-	
-
-
-
-
-1 Create docker image
+15. Create docker image
 	2. Create ACR and upload image using CLI
 	3. Create AKS
 		a. Create AKS cluster 
@@ -172,3 +161,26 @@ termination, and name-based virtual hosting.
 		a. AKS CLI for increase pod or node
 	5. Deployment 
 Upgrade Kubernates cluster 
+16. Prerequisites for setting up Local Dev environment
+    1. Docker Desktop
+    2. Azure CLI or (Terraform and helm)
+    3. Docker SDk
+17. Prerequisites for Setting up dev environment in Azure. (Recommended)
+      1. Bridge to Kubernates for setting up local environment. Azure Subscription with DevOps space was recommended setup network https://docs.microsoft.com/en-us/azure/dev-spaces/configure-networking but it will be expired in 2023. Extension is available here. https://marketplace.visualstudio.com/items?itemName=ms-azuretools.mindaro
+      2. Azure CLI
+      3. Helm 3
+      4. Visual Studio 2019 with Azure development workload and container development tool.
+             https://espressocoder.com/2019/04/03/debugging-an-asp-net-core-docker-container-in-windows-and-linux/
+             https://espressocoder.com/2019/06/11/getting-started-with-docker-in-visual-studio-2019/    
+      5. https://docs.microsoft.com/en-us/azure/dev-spaces/how-dev-spaces-works       
+18. Available tools.
+    1. Azure devOps : Versioning control and build pipeline
+    2. AKS Dev cluster: Development debug and run
+    3. Helm chart(Installed by terraform):  Image validation and upload into ACR
+    4. ACR: Uploading image
+    5. Terraform: Production Cluster provising
+    6. Azure Policy: Policy for AKS cluster
+    7. Application Insights: Application monitoring
+    8. Log Analytics: Cluster monitoring, health and real time log analytics
+    9. Azure monitor: Dev and production cluster monitoring
+
