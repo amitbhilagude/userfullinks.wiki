@@ -47,7 +47,9 @@ termination, and name-based virtual hosting.
    1. Building block for hosting container.
    2. Each pod has unique ip address with port 80 to communicate with other pods.
    3. Ideally pod can have only container however if there is requirements to have multiple container in a single pod due to have dependancy of application which requires same schedule, we can still host multiples container however need to different ports (not 80)
-    4. Liveness and readyness probes: Used to check health of Pods. Containers gets restarted if probe shows failure in Liveness. Readyess redirect request to the Pod if certain condition is met.
+    4. Liveness and readyness probes: Used to check health of Pods. Containers gets restarted if probe shows failure in Liveness. Readyess redirect request to the Pod if certain condition is met. We cofigure this in yaml file with ping URL.
+    5. Ingress controller: Set of rules, SSL termantion or routing or port is manged my ingress controller. nginx is commonly used here. It will configure in yml with ingress kind.
+
 5. Deployments and Replica sets
    1. Replica sets
        1. Used by deployments to create Pods.
