@@ -12,7 +12,6 @@
     10. Ingress: An API object that manages external access to the services in a cluster, typically HTTP. Ingress may provide load balancing, SSL 
 termination, and name-based virtual hosting.
     11. Liveness and Readiness Probe: Liveness is going to check Pod/container health status and it is not healthy and restart the Probe. Readiness is going to serve the request when the condition is met.
-1. Concepts
     1. Node: Virtual Machine can run mutliple PODs.
     2. POD: Can host containers.
     3. Master node: Creates automatically who is driver for other nodes.
