@@ -49,22 +49,21 @@ termination, and name-based virtual hosting.
    3. Ideally pod can have only container however if there is requirements to have multiple container in a single pod due to have dependancy of application which requires same schedule, we can still host multiples container however need to different ports (not 80)
     4. Liveness and readyness probes: Used to check health of Pods. Containers gets restarted if probe shows failure in Liveness. Readyess redirect request to the Pod if certain condition is met.
 5. Deployments and Replica sets
-    1. Replica sets
-           1. Used by deployments to create Pods.
-           2. It creates multiple pods based on request for scaling.
-           3. It also takes care of fault tolerance if any pod goes down.
-           4. Zero downtime
-    2. Deployment
-           1. Wrapper to Replica sets
-           2. Manages rollback functionality
-           3. Creates label.
-           4. kubectl support create pod directly with pod command, replica set command and Deployment command. Recommended option is use deployment commands as it also supports number of replicas, CPUs, memory specification, create labels and Selectors.
-
-          5. Deployment Options
-                     1. Rolling updates : zero downtime, create new pod for new updates and start deleting old pods and creates new.
-                     2. Blue green deployment: Having mutliple environment and decide which environment need to keep live(a/b testing)
-                     3. Canary deployments : Used for small amount of traffic
-                     4. Roll back deployments : Roll back to previous version.
+   1. Replica sets
+       1. Used by deployments to create Pods.
+       2. It creates multiple pods based on request for scaling.
+       3. It also takes care of fault tolerance if any pod goes down.
+       4. Zero downtime
+   2. Deployment
+       1. Wrapper to Replica sets
+       2. Manages rollback functionality
+       3. Creates label.
+       4. kubectl support create pod directly with pod command, replica set command and Deployment command. Recommended option is use deployment commands as it also supports number of replicas, CPUs, memory specification, create labels and Selectors.
+       5. Deployment Options
+           1. Rolling updates : zero downtime, create new pod for new updates and start deleting old pods and creates new.
+           2. Blue green deployment: Having mutliple environment and decide which environment need to keep live(a/b testing)
+           3. Canary deployments : Used for small amount of traffic
+           4. Roll back deployments : Roll back to previous version.
 6. Services
       1. Single point of entry for all pods. New IP will get creates for every new pods so service take cares of redirecting request in PODS.
       2. Types
