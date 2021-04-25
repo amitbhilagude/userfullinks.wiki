@@ -33,8 +33,7 @@
 		a. Inbound request goes to front end server 
 		b. Outbound request goes from worker process
 	5. Plan
-		a. Free, basic, standard, premium, Isolated 
-		b. For VFU, start with Standard to allow 10 instances with autoscale if there is no requirement of Isolated Vnet
+		a. Free, basic, standard, premium, Isolated
 	6. Steps to create app service 
 		a. Create app service plan
 		b. Provision app service 
