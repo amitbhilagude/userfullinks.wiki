@@ -95,6 +95,14 @@
     3. Ref keyword 
     4. Tuple to return multiple parameter Tuple<int, char, List<int>>
     5. Return (int, char, List<int>>
+37. Extension methods
+    1. Extension methods are static methods that will extend existing functionalities without modifying, deriving, and recompiling existing type.
+    2. Create a Static class with a static method, which will take input as this keyword with an input parameter. e.g. string
+    3. Use this extension method for string.
+    4. Need to check on how to pass additional parameters here.
+38. God class
+    1. https://www.c-sharpcorner.com/article/god-object-a-code-smell/
+    
 
 
 
