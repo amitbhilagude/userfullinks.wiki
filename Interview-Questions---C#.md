@@ -86,6 +86,11 @@
           1. Generation 0: Short-lived object with small size.
           2. Generation 1: Intermediate space between short-lived and long-lived layers.
           3. Generation 2: Long-lived object.
+35. Early Binding vs Late Binding
+    1. Early binding: The compiler detects the object run time and it will throw an error at compile-time itself is called early binding. e.g. Call method of a class which does not exist then compile will give you an error.
+    2. Late binding: The compiler doesn't detect the object and it will be done at run time. e.g. dynamic object assigned with float value. it will be detected run time. is called late binding.
+
+
 
 
    
