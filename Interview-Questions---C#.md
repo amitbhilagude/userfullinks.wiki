@@ -89,7 +89,12 @@
 35. Early Binding vs Late Binding
     1. Early binding: The compiler detects the object run time and it will throw an error at compile-time itself is called early binding. e.g. Call method of a class which does not exist then compile will give you an error.
     2. Late binding: The compiler doesn't detect the object and it will be done at run time. e.g. dynamic object assigned with float value. it will be detected run time. is called late binding.
-
+36. Way to return parameter from the function
+    1. Return keyword
+    2. Out keyword
+    3. Ref keyword 
+    4. Tuple to return multiple parameter Tuple<int, char, List<int>>
+    5. Return (int, char, List<int>>
 
 
 
