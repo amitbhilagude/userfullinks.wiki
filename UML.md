@@ -10,7 +10,15 @@
    4. There are parallel activities going on and it needs to finish before going to the next flow then add two lines above and below the parallel activity
    5. If the activity has an external dependency. Use Rectangle which has an angular bracket pointer
    6. If activity splits to the multiple activities into flow use diamond
-   7. End the activity by double circle with inner circle is full filled dot.
+   7. End the activity with a circle with the inner circle as a full-filled dot.
+3. Sequence Diagram
+   1. Sequence diagram is used to draw the flow between objects.
+   2. Each object will be mentioned on top with a vertical dotted line as a boundary. It can be overlapped if there is async or threading.
+   3. Boundry will have object lifetime or activation by adding a vertical bar.
+   4. Arrow between two objects is flow between them and dotted object represents return arrow.
+   5. Any objects passed or return between object is mentioned in arrow.
+   
+
 
   
    
