@@ -17,6 +17,12 @@
    3. Boundry will have object lifetime or activation by adding a vertical bar.
    4. Arrow between two objects is flow between them and dotted object represents return arrow.
    5. Any objects passed or return between object is mentioned in arrow.
+4. Class Diagram
+   1. Represents the class name, properties, and methods in one card.
+   2. Shows the relationships between these classes. e.g. Class A is used by Class B as a list then it will be one too many relationships.
+   3. It also has a concept of Associations, Aggregations, and compositions. Need to explore more on this.
+5. Inheritance Relationship Diagram
+   1. Represents inheritance with multiple notations
    
 
 
