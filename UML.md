@@ -23,6 +23,7 @@
    3. It also has a concept of Associations, Aggregations, and compositions. Need to explore more on this.
 5. Inheritance Relationship Diagram
    1. Represents inheritance with multiple notations
+6. State Diagram
    
 
 
