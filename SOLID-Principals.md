@@ -10,7 +10,8 @@
    1. Options to follow the principal
       1. Implement Inheritance so that you can extend as many derived classes without impacted the existing
       2. Dependency injections: Give responsibility to other classes in Inject
-      3. Extensions method: Use of extension method to extend existing class functionlaity
+      3. Extensions method: Use of extension method to extend existing class functionality
+      4. Using Abstract class or Virtual methods
      
     
     
