@@ -18,6 +18,8 @@
 4. Interface Segregation Principal
    1. Do not create a large interface, only expose methods that are relevant to the consumer.
    2. Splitting up one large interface with multiple interfaces is the best practice so that consumers can use one of them which is relevant to them.
+5. Dependency Inversion Principal
+   1. This is a combination of abstraction and loosely coupled. Abstraction is the client doesn't have to worry about the actual implementation he can only worry about parameter to be passed and returns. Loose coupling creates an interface and injects it through the constructor. It will make loosely coupled architecture. this process is called Dependency Injections. That means the dependency Injection and dependency Inversion principle go hand in hand.
 
      
     
