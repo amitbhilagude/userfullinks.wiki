@@ -14,7 +14,11 @@
       4. Using Abstract class or Virtual methods
 3. Liskov Principal
    1. Extended class with the help of the Open close principle shouldn't break the functionality of the base class
-   2. E.g. Base class is Rectangle and assume extended this class for Square. All squares are rectangles so when we call the GetRectangles method, It should return all rectangles including squares. If we call the get area method, the area should be calculated correctly irrespective of square or rectangle you provided.
+   2. E.g. Base class is Rectangle and assume extended this class for Square. All squares are rectangles so when we call the GetRectangles method, It should return all rectangles including squares. If we call the get area method, the area should be calculated correctly irrespective of the square or rectangle you provided.
+4. Interface Segregation Principal
+   1. Do not create a large interface, only expose methods that are relevant to the consumer.
+   2. Splitting up one large interface with multiple interfaces is the best practice so that consumers can use one of them which is relevant to them.
+
      
     
     
