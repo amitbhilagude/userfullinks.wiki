@@ -12,7 +12,7 @@
       2. Dependency injections: Give responsibility to other classes in Inject
       3. Extensions method: Use of extension method to extend existing class functionality
       4. Using Abstract class or Virtual methods
-3. Leskow Principal
+3. Liskov Principal
    1. Extended class with the help of the Open close principle shouldn't break the functionality of the base class
    2. E.g. Base class is Rectangle and assume extended this class for Square. All squares are rectangles so when we call the GetRectangles method, It should return all rectangles including squares. If we call the get area method, the area should be calculated correctly irrespective of square or rectangle you provided.
      
