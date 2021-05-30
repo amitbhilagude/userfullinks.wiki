@@ -80,6 +80,11 @@
      3. Hostpath Volume
            1. This volume is used to bind your host path with the container.
            2. E.g. Setup docker in a container by routing all traffic to the host container.
+     4. PersistenVolume and PersistentVolume Claim
+           1. Support of external volume and mount this path
+           2. PersistenVolume claim needs to be created and use that claim in a container to access that volume.
+           3. StorageClass
+                 1. This is used for managing volumes dynamically.
           
  
 
