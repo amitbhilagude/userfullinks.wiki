@@ -61,10 +61,13 @@
            3. kubectl get all
 5. Service
      1. Overview
-           1. Service is another kind that is used to communicate POD from an external network
-           2. Every pod gets a dynamic IP address allocated and will be difficult to use that IP from the browser. Service can find Pods based on labels.
+           1. Service is another kind that is used to communicate POD.
+           2. Service can find Pods based on labels.
            3. Service also supports Loadbalancing and Node Port functionality.
-           4. Service of type ClusterIP is used by Pods to communicate internally. If we create a cluster IP Service, Service will take care of load balancing and the request will route one of the pods. You can test this by going inside one of the pods, try to access another pod URL using cluster IP.
+     2. ClusterIP Service
+           1. Every pod gets a dynamic IP address allocated and will be difficult to use that IP.
+           2. Service of type ClusterIP is used by Pods to communicate internally. If we create a cluster IP Service, Service will take care of load balancing and the request will route one of the pods. You can test this by going inside one of the pods, try to access another pod URL using cluster IP.
+     3. NodePort Service
  
 
     
