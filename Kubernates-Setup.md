@@ -14,7 +14,7 @@
 3. POD
    1. POD commands
       1. Create a Pod without Yaml
-          1. kubectl run [podname ] image= nginx:alpine
+          1. kubectl run [podname ] --image= nginx:alpine
       2. Get all Pods
           1. kubectl get pods
       3. Expose pod port to available over internet
