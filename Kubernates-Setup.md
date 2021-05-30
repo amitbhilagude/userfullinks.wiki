@@ -18,11 +18,11 @@
       2. Get all Pods
           1. kubectl get pods
       3. Expose pod port to available over internet
-          1. kubectl port forward [name of pod] 8080:80
+          1. kubectl port-forward [name of pod] 8080:80
           2. 8080 is an external port and 80 is the internal port
       4. Delete a Pod
           1. kubectl delete pod [name of pod]
-          2. Kubernetes detects and the pod is deleted and it creates again
+          2. Kubernetes detects and the pod is deleted and it creates again. If you run in prod which has health probes.
       5. Delete a pod permanently
           1. kubectl delete deployment [name of deployment]
       6. Creating a pod using YAML. Yaml file sample for pod is [Here](https://kubernetes.io/docs/tasks/configure-pod-container/static-pod/)
