@@ -38,3 +38,15 @@
               1. kubectl delete pod [name of pod]
           2. Deleting a pod using Yaml file which was created earlier
               1. kubectl delete f file.pod.yml
+       8. Execution inside a pod
+           1. Go inside pod kubectl exec [podname] -it sh
+       9. Pod Health
+           1. Pod Health will be added in yaml file. 
+           2. Liveness Prob
+              1. Check Pod's health and decide when to restart as per the configuration mentioned in the yaml file.
+              2. It has HTTP get to request which contains a path which pings
+              3. It also has additional configuration about frequency etc.
+           3. Readiness Prob
+              1. Check Pod if it is ready to accept the request
+              2. It has HTTP get to request which contains a path which pings
+    
