@@ -62,8 +62,9 @@
 5. Service
      1. Overview
            1. Service is another kind that is used to communicate POD from an external network
-           2. Every pod gets a dynamic IP address allocated and will be difficult to use that IP from the browser.
+           2. Every pod gets a dynamic IP address allocated and will be difficult to use that IP from the browser. Service can find Pods based on labels.
            3. Service also supports Loadbalancing and Node Port functionality.
+           4. Service of type ClusterIP is used by Pods to communicate internally. If we create a cluster IP Service, Service will take care of load balancing and the request will route one of the pods.
  
 
     
