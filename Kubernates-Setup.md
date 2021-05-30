@@ -25,7 +25,7 @@
           2. Kubernetes detects and the pod is deleted and it creates again. If you run in prod which has health probes.
       5. Delete a pod permanently
           1. kubectl delete deployment [name of deployment]
-      6. Creating a pod using YAML. Yaml file sample for pod is [Here](https://kubernetes.io/docs/tasks/configure-pod-container/static-pod/)
+      6. Creating a pod using YAML. Yaml file sample for the pod is [Here](https://kubernetes.io/docs/tasks/configure-pod-container/static-pod/)
           1. kubectl create -f file.pod.yml
           2. Perform a "trial" create and also validate the YAML
               1. kubectl create -f file.pod.yml --dry-run --validate=true 
@@ -41,7 +41,7 @@
        8. Execution inside a pod
            1. Go inside pod kubectl exec [podname] -it sh
        9. Pod Health
-           1. Pod Health will be added in yaml file. 
+           1. Pod Health will be added in the yaml file. 
            2. Liveness Prob
               1. Check Pod's health and decide when to restart as per the configuration mentioned in the yaml file.
               2. It has HTTP get to request which contains a path which pings
@@ -49,4 +49,16 @@
            3. Readiness Prob
               1. Check Pod if it is ready to accept the request
               2. It has HTTP get to request which contains a path which pings
+4. Deployment
+     1. Overview
+           1. Deployment is used to deploy resources like Pods with additional features like Replica, Xero downtime, etc.
+           2. Deployment is wrapped on top of the Replica set which manages the scalability.
+           3. All deployments are managed using deployment command so we don't need to use create POD commands
+           4. Deployment yaml sample is available [here](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/).
+     2. Command
+           1. kubectl apply -f deployment.yml  deployment.yml has replica properties to mention how many replicas to be created. it will also have labels that are used to group the application and choose the template based on labels.
+           2. kubectl get deployments --show-labels
+           3. kubectl get all
+ 
+
     
