@@ -25,7 +25,7 @@
           2. Kubernetes detects and the pod is deleted and it creates again
       5. Delete a pod permanently
           1. kubectl delete deployment [name of deployment]
-      6. Creating a pod using YAML
+      6. Creating a pod using YAML. Yaml file sample for pod is [Here](https://kubernetes.io/docs/tasks/configure-pod-container/static-pod/)
           1. kubectl create -f file.pod.yml
           2. Perform a "trial" create and also validate the YAML
               1. kubectl create -f file.pod.yml --dry-run --validate=true 
