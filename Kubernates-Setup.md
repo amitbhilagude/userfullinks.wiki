@@ -3,7 +3,7 @@
 2. Enable UI Dashboard locally
    1. Install Dashboard
       1. kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.1.0/aio/deploy/recommended.yaml
-   2. UI Dashboard is secured and it will require a token to access. The new user will be created into Kubernetes and get that token for that user.Create a Sample User Account that can Access the Dashboard via Token
+   2. UI Dashboard is secured and it will require a token to access. The new user will be created into Kubernetes and get that token for that user. Create a Sample User Account that can Access the Dashboard via Token
       1. kubectl apply -f https://gist.githubusercontent.com/dahlsailrunner/bbd453f3bb6259b66c08a70d0908283f/raw/5727723217e2df4b65d8933adf04d009cfb0fe3f/local-dashboard-account.yml
    3. Grab the Token for the Sample User
       1. $(kubectl -n kubernetes-dashboard get secret | sls admin-user | ForEach-Object { $_ -Split '\s+' } | Select -First 1)
@@ -25,4 +25,11 @@
           2. Kubernetes detects and the pod is deleted and it creates again
       5. Delete a pod permanently
           1. kubectl delete deployment [name of deployment]
-   
+      6. Creating a pod using YAML
+          1. kubectl create -f file.pod.yml
+          2. Perform a "trial" create and also validate the YAML
+              1. kubectl create -f file.pod.yml --dry-run --validate=true 
+          3. Alternate way to create or apply changes to a Pod from YAML   
+              1. kubectl apply -f file.pod.yml
+          4. Use save config when you want to use kubectl apply in the future. This will save yaml filed in pod configuration under annotations. You can check it later anytime about the last YAML used.
+              1. kubectl create -f file.pod.yml --save-config
