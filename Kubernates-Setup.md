@@ -72,6 +72,17 @@
            1. NodePort service is used to map external with internal port.
      4. Load Balancing Service
            1. Used for load balancing and map the external IP.
+6. Volume
+     1. Volume is used to store or access persistent storage data in Containers
+     2. EmptyDir Volume
+           1. This volume's lifespan depends on the pod. If the Pods gets deleted or restarted, this volume will be deleted
+           2. This is a good option if you want to access data from one container to another within pod
+     3. Hostpath Volume
+           1. This volume is used to bind your host path with the container.
+           2. E.g. Setup docker in a container by routing all traffic to the host container.
+          
+ 
+
  
 
     
