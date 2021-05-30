@@ -33,3 +33,8 @@
               1. kubectl apply -f file.pod.yml
           4. Use save config when you want to use kubectl apply in the future. This will save yaml filed in pod configuration under annotations. You can check it later anytime about the last YAML used.
               1. kubectl create -f file.pod.yml --save-config
+       7. Deleting a pod
+          1. Deleting a pod 
+              1. kubectl delete pod [name of pod]
+          2. Deleting a pod using Yaml file which was created earlier
+              1. kubectl delete f file.pod.yml
