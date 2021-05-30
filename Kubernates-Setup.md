@@ -56,7 +56,7 @@
            3. All deployments are managed using deployment command so we don't need to use create POD commands
            4. Deployment yaml sample is available [here](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/).
      2. Command
-           1. kubectl apply -f deployment.yml  deployment.yml has replica properties to mention how many replicas to be created. it will also have labels that are used to group the application and choose the template based on labels.
+           1. kubectl apply -f deployment.yml has replica properties to mention how many replicas count to be created. it will also have labels that are used to group the application and choose the template based on labels.
            2. kubectl get deployments --show-labels
            3. kubectl get all
  
