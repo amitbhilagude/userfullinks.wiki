@@ -11,4 +11,18 @@
       1. start kubectl proxy
    5. Explore the Dashboard
       1. http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kubernetes-dashboard:/proxy/
+3. POD
+   1. POD commands
+      1. Create a Pod without Yaml
+          1. kubectl run [podname ] image= nginx:alpine
+      2. Get all Pods
+          1. kubectl get pods
+      3. Expose pod port to available over internet
+          1. kubectl port forward [name of pod] 8080:80
+          2. 8080 is an external port and 80 is the internal port
+      4. Delete a Pod
+          1. kubectl delete pod [name of pod]
+          2. Kubernetes detects and the pod is deleted and it creates again
+      5. Delete a pod permanently
+          1. kubectl delete deployment [name of deployment]
    
