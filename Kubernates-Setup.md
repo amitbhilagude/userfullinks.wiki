@@ -59,6 +59,11 @@
            1. kubectl apply -f deployment.yml has replica properties to mention how many replicas count to be created. it will also have labels that are used to group the application and choose the template based on labels.
            2. kubectl get deployments --show-labels
            3. kubectl get all
+5. Service
+     1. Overview
+           1. Service is another kind that is used to communicate POD from an external network
+           2. Every pod gets a dynamic IP address allocated and will be difficult to use that IP from the browser.
+           3. Service also supports Loadbalancing and Node Port functionality.
  
 
     
