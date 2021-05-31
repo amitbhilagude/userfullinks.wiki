@@ -98,8 +98,9 @@
     1.  It supports secrets like passwords, certificates, etc.
     2.  Go through Kubernetes docs for managing secrets best practices.
     3.  Commands
-           1. Create a secret and store securely in Kubernetes:    kubectl create secret generic my-secret --from-literal=pwd=my password
+           1. Create a secret and store it securely in Kubernetes:    kubectl create secret generic my-secret --from-literal=pwd=my password
            2. Create a secret from a file:  kubectl create secret generic my-secret --from-file=ssh-privatekey=~.ssh/id_rsa  and  --from-file=ssh.publickey=~ssh/id_rsa.pub
+           3. Sample examples are [here](https://kubernetes.io/docs/concepts/configuration/secret/)
   
 
  
