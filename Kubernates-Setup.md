@@ -93,6 +93,7 @@
           1. Create a ConfigMap using data from a config file: kubectl create configmap [cm name] --from-file=[path-to-file]
           2. Create ConfigMap from an env file: kubectl create configmap [cm name] --from-env-file=[path-to-file]  
           3. Get a ConfigMap: kubectl get cm [cm name] o yaml    
+          4. Sample examples are [here](https://kubernetes.io/docs/tasks/configure-pod-container/configure-pod-configmap/)
   
 
  
