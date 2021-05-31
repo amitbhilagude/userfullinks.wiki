@@ -85,15 +85,21 @@
            2. PersistenVolume claim needs to be created and use that claim in a container to access that volume.
            3. StorageClass
                  1. This is used for managing volumes dynamically.
-7. Configmap and Secrets
-     1. It supports storing configuration like app settings and secrets like passwords, certificates etc.
+7. Configmap
+     1. It supports storing configuration like app settings and secrets like passwords, certificates, etc.
      2. ConfigMap will be accessing in Pod using Environment variables or files in a volume.
-     3. ConfigMap can be defined inside yaml file or access seperate file and reference in yaml.
+     3. ConfigMap can be defined inside yaml file or access separate file and reference in yaml.
      4. Commands
           1. Create a ConfigMap using data from a config file: kubectl create configmap [cm name] --from-file=[path-to-file]
           2. Create ConfigMap from an env file: kubectl create configmap [cm name] --from-env-file=[path-to-file]  
           3. Get a ConfigMap: kubectl get cm [cm name] o yaml    
           4. Sample examples are [here](https://kubernetes.io/docs/tasks/configure-pod-container/configure-pod-configmap/)
+8. Secrets
+    1.  It supports secrets like passwords, certificates, etc.
+    2.  Go through Kubernetes docs for managing secrets best practices.
+    3.  Commands
+           1. Create a secret and store securely in Kubernetes:    kubectl create secret generic my-secret --from-literal=pwd=my password
+           2. Create a secret from a file:  kubectl create secret generic my-secret --from-file=ssh-privatekey=~.ssh/id_rsa  and  --from-file=ssh.publickey=~ssh/id_rsa.pub
   
 
  
