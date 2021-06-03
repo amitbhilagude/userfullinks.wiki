@@ -32,4 +32,7 @@
     1. Take one critical business case and check if end to end flow works fine.
 10. CDC 
      1. Consumer Driven Contract. Build contract first.
-11. 
+11. Deployment Options
+     1. Rolling Upgrade: Deploy each node one by one by keeping rest nodes serving the request
+     2. Canary Deployment: Deploy based on geographical region
+     3. Blue-Green Deployment: Keep two versions one with new features and old features e.g. Deployment slots in-app service.
