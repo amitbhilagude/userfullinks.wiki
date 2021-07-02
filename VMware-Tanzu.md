@@ -6,4 +6,10 @@
        4. Antrea\Calico: Container pod networking
        5. NSX Advanced Load balancer: vmware Load balancer
     2. Tanzu Standard
+       1. Additional features and support of multi-cloud
     3. Tanzu Advanced
+       1. Additional features on top of Tanzu Standard
+2. Tanzu Application Service(TAS)
+    1. Used for deploying Microservices in Kubernetes
+    2. Autoscaling feature 
+    3. 
