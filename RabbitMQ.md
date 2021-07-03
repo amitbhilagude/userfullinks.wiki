@@ -9,3 +9,8 @@
     3. Option for send test message, Purge-it or read the messages 
 3. Message Persistent and durable queue
     1. It depends on how you create the queue. If it durable queue then the queue will persist irrespective of server restart this will be no loss of message.
+4. Message Exchange Pattern
+    1. One to one: The sender sends and the receiver receives.
+    2. WorkerQueue: Sender sends and multiple receivers but one of them will receive
+    3. Topic Subscribe(Fanout pattern): Send sender and all receivers will receive
+    4. Remote Procedure Call Pattern: It is a request and response pattern same as Service Bus
