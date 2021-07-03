@@ -1,7 +1,7 @@
 1. Overview
    1. Used for event-driven architecture. Similar to Service Bus you need to set up RabbitMQ Windows Service
    2. It works on AMQP Protocol
-   3. It provides APIs and.Net Packages to communicate to RabbitMQ. Use RabbitMQ Client Package, Create ConnectionFactory. It uses Hostname where this service is installed, Username, and Password. Need to explore more what are the other authentication mechanism. This will be used to create queue, topic, and send messages.
+   3. It provides APIs and.Net Packages to communicate to RabbitMQ. Use RabbitMQ Client Package, Create ConnectionFactory. It uses Hostname where this service is installed, Username, and Password. Need to explore more what are the other authentication mechanism. This will be used to create queues, topics, and send messages. You can create a dynamic queue which is valid for scope.
    4. It also have Admin UI portal to monitor all the queue.
 2. Admin UI
     1. It provides multiple options to create Queue, Create Exchange. The exchange type could be Topics, Fanout, etc.
