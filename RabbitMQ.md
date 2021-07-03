@@ -3,4 +3,7 @@
    2. It works on AMQP Protocol
    3. It provides APIs and.Net Packages to communicate to RabbitMQ. Use RabbitMQ Client Package, Create ConnectionFactory. It uses Hostname where this service is installed, Username, and Password. Need to explore more what are the other authentication mechanism
    4. It also have Admin UI portal to monitor all the queue.
-   
+2. Admin UI
+    1. It provides multiple options to create Queue, Create Exchange. The exchange type could be Topics, Fanout, etc.
+    2. Do the binding of the queue to the exchange type  
+    3. Option for send test message, Purge-it or read the messages 
