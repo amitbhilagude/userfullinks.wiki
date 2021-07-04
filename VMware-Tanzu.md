@@ -14,5 +14,7 @@
     2. Autoscaling feature 
 3. Vmware Labs
     1. https://labs.hol.vmware.com/HOL/catalogs/
+    2. Start with Lightening lab
+    3. Comprehensive Lab
 4. Vmware Tanzu Developer guide
     1. https://tanzu.vmware.com/developer/
