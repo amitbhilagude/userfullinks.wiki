@@ -12,4 +12,7 @@
 2. Tanzu Application Service(TAS)
     1. Used for deploying Microservices in Kubernetes
     2. Autoscaling feature 
-    3. 
+3. Vmware Labs
+    1. https://labs.hol.vmware.com/HOL/catalogs/
+4. Vmware Tanzu Developer guide
+    1. https://tanzu.vmware.com/developer/
