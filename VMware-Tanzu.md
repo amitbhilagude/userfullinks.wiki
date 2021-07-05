@@ -25,3 +25,5 @@
     4. VMware with Tanzu provides VMware hyper-converged infrastructure (HCI) stack that combines compute, storage, and networking with unified management
     5. Technical Overview
         1. Video Link https://www.youtube.com/watch?v=z-rxqWFC2OU
+        2. Runtime Services: Includes Tanzu Kubernetes Grid.
+        3. Infrastructure Services: Includes full Kubernetes and RESTful API access that spans creating and manipulating virtual machines, containers, storage, networking, and other core capabilities.
