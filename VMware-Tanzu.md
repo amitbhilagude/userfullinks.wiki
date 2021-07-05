@@ -21,3 +21,7 @@
 5. Vsphare with Tanzu
     1. Kubernetes is now built into vSphere with Tanzu.
     2. VMware delivers embedded Tanzu Kubernetes Grid Service for fully compliant and conformant Kubernetes capabilities for containerized applications. This approach provides Kubernetes APIs to developers, enabling CI/CD (continuous integration / continuous delivery)
+    3. It supports application-focused management. This enables VI admins to organize multiple objects into a logical group and then apply policies to the entire group. For example, an administrator can apply security policies and storage limits to a group of virtual machines and Kubernetes clusters that represent an application, rather than to all of the VMs and clusters individually.
+    4. VMware with Tanzu provides VMware hyper-converged infrastructure (HCI) stack that combines compute, storage, and networking with unified management
+    5. Technical Overview
+        1. Video Link https://www.youtube.com/watch?v=z-rxqWFC2OU
