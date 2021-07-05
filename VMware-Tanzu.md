@@ -18,3 +18,6 @@
     3. Comprehensive Lab
 4. Vmware Tanzu Developer guide
     1. https://tanzu.vmware.com/developer/
+5. Vsphare with Tanzu
+    1. Kubernetes is now built into vSphere with Tanzu.
+    2. VMware delivers embedded Tanzu Kubernetes Grid Service for fully compliant and conformant Kubernetes capabilities for containerized applications. This approach provides Kubernetes APIs to developers, enabling CI/CD (continuous integration / continuous delivery)
