@@ -27,3 +27,4 @@
         1. Video Link https://www.youtube.com/watch?v=z-rxqWFC2OU
         2. Runtime Services: Includes Tanzu Kubernetes Grid.
         3. Infrastructure Services: Includes full Kubernetes and RESTful API access that spans creating and manipulating virtual machines, containers, storage, networking, and other core capabilities. The main components are Pod Service, Registery Service, Storage Service and Network service.
+        4. Supervisor Kubernetes Cluster:  The Supervisor cluster provides the Kubernetes backbone onto which we have built services that can be consumed by both Operators and DevOps teams.
