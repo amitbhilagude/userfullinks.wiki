@@ -35,5 +35,9 @@
     4. Create Kubernetes
     5. Publish Images into Harbor
     6. Use PiTTY and SSH command to deploy these changes into Kubernates. Use of kubectl command.
+7. Tanzu Kuberantes Grid
+    1. Options
+        1. Standalone: Used for multiCloud
+        2. VSphare with Tanzu: Used for Private cloud in vSphare
 
     
