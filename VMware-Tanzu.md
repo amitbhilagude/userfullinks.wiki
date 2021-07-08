@@ -34,5 +34,6 @@
     3. Create Namespace
     4. Create Kubernetes
     5. Publish Images into Harbor
-    6. Use PiTTY and SSH command to deploy these change into Kubernates. Use of kubectlcommand.
+    6. Use PiTTY and SSH command to deploy these changes into Kubernates. Use of kubectl command.
+
     
