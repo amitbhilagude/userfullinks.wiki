@@ -12,7 +12,7 @@
     1. Revise all best patterns
     2. Create one microservice with event-driven architecture using Rabbit MQ and Kafka
 5. Kubernetes cluster hands-on - 26th July to 1st Aug
-    1. Docker
-    2. Kubernetes
+    1. Docker and Kubernetes wiki page
+    2. Vmware hands on lab 
     3. Deploy the solution
 6. Revision
