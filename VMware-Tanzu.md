@@ -29,7 +29,7 @@
         3. Infrastructure Services: Includes full Kubernetes and RESTful API access that spans creating and manipulating virtual machines, containers, storage, networking, and other core capabilities. The main components are Pod Service, Registery Service, Storage Service and Network service.
         4. Supervisor Kubernetes Cluster:  The Supervisor cluster provides the Kubernetes backbone onto which we have built services that can be consumed by both Operators and DevOps teams.
 6. Steps
-    1. log in to Vsphare Web Client portal
+    1. log in to the Vsphare Web Client portal
     2. Create HA Proxy which will act as a Load balancer. Menu->Content Library
     3. Create Namespace
     4. Create Kubernetes
@@ -37,7 +37,8 @@
     6. Use PiTTY and SSH command to deploy these changes into Kubernates. Use of kubectl command.
 7. Tanzu Kuberantes Grid
     1. Options
-        1. Standalone: Used for multiCloud
-        2. VSphare with Tanzu: Used for Private cloud in vSphare
+        1. Standalone: Used for multi-Cloud
+        2. VSphare with Tanzu: Used for Private cloud in vSphare or as a service in Multicloud
+        3. TKG as SaaS: Supports multi-cloud and hybrid
 
     
