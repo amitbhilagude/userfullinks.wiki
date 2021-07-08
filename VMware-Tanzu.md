@@ -35,10 +35,13 @@
     4. Create Kubernetes
     5. Publish Images into Harbor
     6. Use PiTTY and SSH command to deploy these changes into Kubernates. Use of kubectl command.
-7. Tanzu Kuberantes Grid
+7. Tanzu Kuberantes Grid(TKG)
     1. Options
         1. Standalone: Used for multi-Cloud
         2. VSphare with Tanzu: Used for Private cloud in vSphare or as a service in Multicloud
         3. TKG as SaaS: Supports multi-cloud and hybrid
+    2. TKG Local Control Pane or Management Cluster or Supervisor Cluster     
+        1. Building and Maintaining workload for the workload cluster
+        2. Management Cluster is bootstrapped using KinD(Kubernetes in Docker) cluster. What is KinD?
 
     
