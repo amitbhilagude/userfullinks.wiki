@@ -43,5 +43,10 @@
     2. TKG Local Control Pane or Management Cluster or Supervisor Cluster     
         1. Building and Maintaining workload for the workload cluster
         2. Management Cluster is bootstrapped using KinD(Kubernetes in Docker) cluster. What is KinD?
+    3. Steps
+        1. Download TKG installer
+        2. Setup the installer and it will open an UI to installed it into vSphare or Azure or Aws
+        3. Setup Management Cluster
+        4. Setup Worker cluster
 
     
