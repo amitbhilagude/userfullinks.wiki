@@ -40,6 +40,7 @@
     4. After installing the OVF template then TKG Cli is available to launch the TKG UI to install the TKG.
 4. Tanzu Kuberantes Grid(TKG)
    1. It is Kubernetes runtime. Used for installing or managing Kuberantes on vSphare7 or another cloud. It is similar to AKS in Azure provides networking, storage, and compute for VMs
+   2. It basically creates a  Kubernetes cluster called Management cluster which allow you to create another Kubernetes clusters using Cluster APIs
    2. Options
         1. Standalone: Used for multi-Cloud
         2. VSphare with Tanzu: Used for Private cloud in vSphare or as a service in Multicloud
