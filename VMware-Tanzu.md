@@ -38,6 +38,8 @@
         2. OVF template for Photons OS to run HA Proxy which works as a load balancer.
     3. OVF Templates can be selected from Content Library or manual upload. They are available on the VMware site.
     4. After installing the OVF template then TKG Cli is available to launch the TKG UI to install the TKG.
+5. HA Proxy
+    1. Load balancer used by Management Cluster.
 5. Cloud-Native Storage(CNS)
     1. It is used for persistent storage for Kubernetes.
     2. These are prerequisites for Kubernetes 
