@@ -11,6 +11,7 @@
        1. Additional features on top of Tanzu Standard
 2. Overview Videos
    1. Overview: https://www.youtube.com/watch?v=vpWiO-wWySE
+   2. Tanzu application Service: https://www.youtube.com/watch?v=66K6MkXdNoE
    2. In-depth Kubernetes with vSphare 7 :  https://www.youtube.com/watch?v=bQ4FcieZlZg
 2. Main Components
    1. Tanzu Kuberantes Grid(TKG)
@@ -30,6 +31,11 @@
         1. Open Source web interface to manage the Kubernetes cluster. If you don't want to use kubectl then you can this open-source interface.
     2. PiTTY
         1. Run SSH command remotely
+4. OVF Templates
+    1. Templates used for creating setup on VM.
+    2. Setting up Tanzu Kubernetes Grid requires two templates
+        1. OVF template for Photon OS to run Kubernetes
+        2. OVF template for Photons OS to run HA Proxy which works as a loadbalancer.
 4. Tanzu Kuberantes Grid(TKG)
    1. It is Kubernetes runtime. Used for installing or managing Kuberantes on vSphare7 or another cloud. It is similar to AKS in Azure provides networking, storage, and compute for VMs
    2. Options
