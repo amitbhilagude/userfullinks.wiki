@@ -37,6 +37,7 @@
     5. Publish Images into Harbor
     6. Use PiTTY and SSH command to deploy these changes into Kubernates. Use of kubectl command.
 7. Tanzu Kuberantes Grid(TKG)
+    1. Used for installing or managing Kuberantes on vSphare7. It is similar like AKS in Azure provides networking, storage and compute for VMs
     1. Options
         1. Standalone: Used for multi-Cloud
         2. VSphare with Tanzu: Used for Private cloud in vSphare or as a service in Multicloud
