@@ -38,6 +38,9 @@
         2. OVF template for Photons OS to run HA Proxy which works as a load balancer.
     3. OVF Templates can be selected from Content Library or manual upload. They are available on the VMware site.
     4. After installing the OVF template then TKG Cli is available to launch the TKG UI to install the TKG.
+5. Cloud-Native Storage(CNS)
+    1. It is used for persistent storage for Kubernetes.
+    2. These is prerequisites for Kubernetes  
 4. Tanzu Kuberantes Grid(TKG)
    1. It is Kubernetes runtime. Used for installing or managing Kuberantes on vSphare7 or another cloud. It is similar to AKS in Azure provides networking, storage, and compute for VMs
    2. It basically creates a  Kubernetes cluster called Management cluster which allow you to create another Kubernetes clusters using Cluster APIs
