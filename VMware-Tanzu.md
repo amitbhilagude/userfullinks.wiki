@@ -35,7 +35,8 @@
     1. Templates used for creating setup on VM.
     2. Setting up Tanzu Kubernetes Grid requires two templates
         1. OVF template for Photon OS to run worker node and control pane
-        2. OVF template for Photons OS to run HA Proxy which works as a loadbalancer.
+        2. OVF template for Photons OS to run HA Proxy which works as a load balancer.
+    3. OVF Templates can be selected from Content Library or manual upload. They are available on VMware site.
 4. Tanzu Kuberantes Grid(TKG)
    1. It is Kubernetes runtime. Used for installing or managing Kuberantes on vSphare7 or another cloud. It is similar to AKS in Azure provides networking, storage, and compute for VMs
    2. Options
