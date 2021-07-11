@@ -11,8 +11,8 @@
        1. Additional features on top of Tanzu Standard
 2. Overview Videos
    1. Overview: https://www.youtube.com/watch?v=vpWiO-wWySE
-   2. Tanzu application Service: https://www.youtube.com/watch?v=66K6MkXdNoE
    2. In-depth Kubernetes with vSphare 7 :  https://www.youtube.com/watch?v=bQ4FcieZlZg
+   3. Tanzu application Service: https://www.youtube.com/watch?v=66K6MkXdNoE
 2. Main Components
    1. Tanzu Kuberantes Grid(TKG)
       1.  It is Kubernetes runtime. Used for installing or managing Kuberantes on vSphare7 or another cloud
@@ -22,8 +22,8 @@
    3. Tanzu Mission Control
       1. Managing multiple Kubernetes hosted in different cloud providers in one place. 
       2. It is a web user interface.
-   4. Tanzu Observability
-      1. Logging and Monitoring Kubernetes
+   4. Tanzu Wavefront
+      1. Logging and Monitoring Kubernetes, Nodes,CPUs etc.
    5. Tanzu Application Catalog
       1. Integration with external services like Redis, SQL, etc.
 3. Open Source Frameworks
