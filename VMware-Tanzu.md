@@ -9,7 +9,10 @@
        1. Additional features and support of multi-cloud
     3. Tanzu Advanced
        1. Additional features on top of Tanzu Standard
-2. Tanzu Application Service(TAS)
+2. Must Go through
+   1. Overview: https://www.youtube.com/watch?v=vpWiO-wWySE
+   2. In-depth Kubernetes with vSphare :  https://www.youtube.com/watch?v=bQ4FcieZlZg
+3. Tanzu Application Service(TAS)
     1. Used for deploying Microservices in Kubernetes
     2. Autoscaling feature 
 3. Vmware Labs
@@ -19,7 +22,7 @@
 4. Vmware Tanzu Developer guide
     1. https://tanzu.vmware.com/developer/
 5. Vsphare with Tanzu
-    1. Introduction video Kubernates on vSphere https://www.youtube.com/watch?v=bQ4FcieZlZg
+   
     1. Kubernetes is now built into vSphere with Tanzu.
     2. VMware delivers embedded Tanzu Kubernetes Grid Service for fully compliant and conformant Kubernetes capabilities for containerized applications. This approach provides Kubernetes APIs to developers, enabling CI/CD (continuous integration / continuous delivery)
     3. It supports application-focused management using namespace. This enables VI admins to organize multiple objects into a logical group and then apply policies to the entire group. For example, an administrator can apply security policies and storage limits to a group of virtual machines and Kubernetes clusters that represent an application, rather than to all of the VMs and clusters individually.
