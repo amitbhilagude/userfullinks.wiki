@@ -46,6 +46,10 @@
 6. Tag, Categorie, and Policies
     1. It is used for tagging resources in different categories and associate Policy to use. This policy can be referred to in the Yaml file.
     2. E.g. If you wish to use CNS then Tag will be created which will be associated with Category and Policy. The same policy is used in the Yaml file.
+7. Harbor Registry
+    1. Private Registry to store docker images
+8  CF Commands
+    1. Cloud Foundry(CF) commands. E.g CF Push is used to push images into Harbor Registery
 4. Tanzu Kuberantes Grid(TKG)
    1. It is Kubernetes runtime. Used for installing or managing Kuberantes on vSphare7 or another cloud. It is similar to AKS in Azure provides networking, storage, and compute for VMs
    2. It basically creates a  Kubernetes cluster called Management cluster which allows you to create another Kubernetes cluster using Cluster APIs
