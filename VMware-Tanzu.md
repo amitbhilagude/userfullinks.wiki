@@ -45,7 +45,7 @@
         2. VSphare with Tanzu: Used for Private cloud in vSphare or as a service in Multicloud
         3. TKG as SaaS: Supports multi-cloud and hybrid
    3. Steps
-        1. Download TKG installer
+        1. Installation steps: https://www.youtube.com/watch?v=66K6MkXdNoE
         2. Setup the installer and it will open a UI to install it into vSphare or Azure or Aws
         3. Setup Management Cluster
         4. Setup Worker cluster
