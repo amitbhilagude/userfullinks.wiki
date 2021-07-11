@@ -40,10 +40,13 @@
     4. After installing the OVF template then TKG Cli is available to launch the TKG UI to install the TKG.
 5. Cloud-Native Storage(CNS)
     1. It is used for persistent storage for Kubernetes.
-    2. These is prerequisites for Kubernetes  
+    2. These are prerequisites for Kubernetes 
+6. Tag, Categorie, and Policies
+    1. It is used for tagging resources in different categories and associate Policy to use. This policy can be referred to in the Yaml file.
+    2. E.g. If you wish to use CNS then Tag will be created which will be associated with Category and Policy. The same policy is used in the Yaml file.
 4. Tanzu Kuberantes Grid(TKG)
    1. It is Kubernetes runtime. Used for installing or managing Kuberantes on vSphare7 or another cloud. It is similar to AKS in Azure provides networking, storage, and compute for VMs
-   2. It basically creates a  Kubernetes cluster called Management cluster which allow you to create another Kubernetes clusters using Cluster APIs
+   2. It basically creates a  Kubernetes cluster called Management cluster which allows you to create another Kubernetes cluster using Cluster APIs
    2. Options
         1. Standalone: Used for multi-Cloud
         2. VSphare with Tanzu: Used for Private cloud in vSphare or as a service in Multicloud
