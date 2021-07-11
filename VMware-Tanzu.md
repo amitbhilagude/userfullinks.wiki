@@ -12,7 +12,25 @@
 2. Overview Videos
    1. Overview: https://www.youtube.com/watch?v=vpWiO-wWySE
    2. In-depth Kubernetes with vSphare 7 :  https://www.youtube.com/watch?v=bQ4FcieZlZg
-3. Tanzu Kuberantes Grid(TKG)
+2. Main Components
+   1. Tanzu Kuberantes Grid(TKG)
+      1.  It is Kubernetes runtime. Used for installing or managing Kuberantes on vSphare7 or another cloud
+   2. Tanzu Application Service(TAS)
+      1. Used for deploying Microservices in Kubernetes
+      2. Autoscaling feature
+   3. Tanzu Mission Control
+      1. Managing multiple Kubernetes hosted in different cloud providers in one place. 
+      2. It is a web user interface.
+   4. Tanzu Observability
+      1. Logging and Monitoring Kubernetes
+   5. Tanzu Application Catalog
+      1. Integration with external services like Redis, SQL, etc.
+3. Open Source Frameworks
+    1. Octant
+        1. Open Source web interface to manage the Kubernetes cluster. If you don't want to use kubectl then you can this open-source interface.
+    2. PiTTY
+        1. Run SSH command remotely
+4. Tanzu Kuberantes Grid(TKG)
    1. It is Kubernetes runtime. Used for installing or managing Kuberantes on vSphare7 or another cloud. It is similar to AKS in Azure provides networking, storage, and compute for VMs
    2. Options
         1. Standalone: Used for multi-Cloud
@@ -24,13 +42,13 @@
         3. Setup Management Cluster
         4. Setup Worker cluster
         5. Scale up or Scale down cluster. You can also kubectl command to do the same.
-4. TKG Local Control Pane or Management Cluster or Supervisor Cluster. 
+5. TKG Local Control Pane or Management Cluster or Supervisor Cluster. 
    1. These sets of VM(Max 3) get created in vSphare to manage the other clusters. You login to this Control Pane  VM and run Kubectl command. 
    2. It gives granular level permission and allow to run command if you have permission for it.    
    3. Building and Maintaining workload for the workload cluster
    4. Management Cluster is bootstrapped using KinD(Kubernetes in Docker) cluster. What is KinD?
    5. You have the option to create another guest cluster here. which can be used for different teams.
-5. Vsphare with Tanzu
+6. Vsphare with Tanzu
     1. Kubernetes is now built into vSphere with Tanzu.
     2. VMware delivers embedded Tanzu Kubernetes Grid Service for fully compliant and conformant Kubernetes capabilities for containerized applications. This approach provides Kubernetes APIs to developers, enabling CI/CD (continuous integration / continuous delivery)
     3. It supports application-focused management using namespace. This enables VI admins to organize multiple objects into a logical group and then apply policies to the entire group. For example, an administrator can apply security policies and storage limits to a group of virtual machines and Kubernetes clusters that represent an application, rather than to all of the VMs and clusters individually.
@@ -47,20 +65,19 @@
          4. Create Kubernetes
          5. Publish Images into Harbor
     6. Use PiTTY and SSH command to deploy these changes into Kubernates. Use of kubectl command.
-6. Tanzu Application Service(TAS)
+7. Tanzu Application Service(TAS)
     1. Used for deploying Microservices in Kubernetes
     2. Autoscaling feature 
-8. Octant
-    1. Open Source web interface to manage the Kubernetes cluster. If you don't want to use kubectl then you can this open-source interface.
-9. Tanzu Mission Control
+8. Tanzu Mission Control
     1. Managing multiple Kubernetes hosted in different cloud providers in one place. 
     2. It is a web user interface.
-3. Vmware Labs
-    1. https://labs.hol.vmware.com/HOL/catalogs/
-    2. Start with Lightening lab
-    3. Comprehensive Lab
-4. Vmware Tanzu Developer guide
-    1. https://tanzu.vmware.com/developer/
+9. Additional Documentation
+    1. Vmware Labs
+       1. https://labs.hol.vmware.com/HOL/catalogs/
+       2. Start with Lightening lab
+       3. Comprehensive Lab
+    2. Vmware Tanzu Developer guide
+       1. https://tanzu.vmware.com/developer/
 
  
 
