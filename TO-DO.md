@@ -30,8 +30,9 @@
     1. Mongo
     2. Postgres
 4. C# and Microservices Handson- 2nd Aug to 8th Aug
-    1. Revise all best patterns
-    2. Create one microservice with event-driven architecture using Rabbit MQ and Kafka
+    1. Microservice Architecture
+    2. Revise all best patterns
+    3. Create one microservice with event-driven architecture using Rabbit MQ and Kafka
 5. Kubernetes cluster hands-on - 26th July to 1st Aug
     1. Docker and Kubernetes wiki page
     2. Vmware hands on lab 
