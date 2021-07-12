@@ -1,8 +1,16 @@
 1. vmware tanzu Labs  	- 11th July
     1. Details Labs
     2. CI-CD
-2. JavaScripts  -  12th July to 18th July
-    1. Dell Frameworks go through and understand
+2. C# and Microservices Handson- 12th July to 18th July
+    1. Microservice Architecture
+    2. Revise all best patterns
+    3. Create one microservice with event-driven architecture using Rabbit MQ and Kafka
+3. Kubernetes cluster hands-on - 19th July to 25th July
+    1. Docker and Kubernetes wiki page
+    2. Vmware hands on lab 
+    3. Deploy the solution
+4. JavaScripts  -  26th July to 1st Aug 
+    1. portal Frameworks go through and understand
        1. CMS - Lithium
        2. Analytics-
             1. ClickTale
@@ -26,15 +34,7 @@
             1. Adobe Target
     2. Pluralsight Training to create Micro front end in javascript
     3. Create Micro frond-end architecture
-3. Storages-    19th July to 25th July
+5. Storages- 2nd Aug to 8th Aug   
     1. Mongo
     2. Postgres
-4. C# and Microservices Handson- 2nd Aug to 8th Aug
-    1. Microservice Architecture
-    2. Revise all best patterns
-    3. Create one microservice with event-driven architecture using Rabbit MQ and Kafka
-5. Kubernetes cluster hands-on - 26th July to 1st Aug
-    1. Docker and Kubernetes wiki page
-    2. Vmware hands on lab 
-    3. Deploy the solution
 6. Revision
