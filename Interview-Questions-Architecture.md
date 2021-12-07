@@ -9,7 +9,8 @@
 2. Talk about design patterns you have used in a project. Don't give only names but how did you use them.
    1. Difference between Factory and Abstract Factory pattern
 3. Most common Diagrams you have created
-   1. UML Diagram for class diagram
+   1. UML Diagram for class diagram  https://www.guru99.com/uml-relationships-with-example.html
+
    2. Sequence diagram 
    3. High-level design diagram using Azure Stencils
 5. Why have you used Microservices and not monolithic?
