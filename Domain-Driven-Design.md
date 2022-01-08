@@ -2,3 +2,8 @@
    1. It is used to solve problems of the complex business domains and it is not used for solving technical complexity.
    2. DDD should be used only for complex business problems, It is not used if you have a simple domain or simple CRUD operation service.
    3. It is a good option for customers, businesses to convenience the problem or speak in their terminology. 
+   4. the First step of this design is to collaborate with a Domain expert and get the Domain related queries and requirements. Make sure you don't talk much any programming language with domain expert to confuse him. 
+   5. Write the high level of flow or view of the requirements.
+2. Bounded Context
+   1. This is second after getting requirements from a Domain expert.
+   2. BoundedContext is to define the boundary of the subdomain so that they will not overlap. E.g. If you are building a system for Appointment scheduling and payment after the visit. It will be two different bounded contexts like Appointment Scheduling and Billing and we don't want to use patient details common between them as Patient CC details or billing details are not necessary during Appointment Scheduling.
