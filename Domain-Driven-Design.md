@@ -6,5 +6,9 @@
    5. Write the high level of flow or view of the requirements.
 2. Bounded Context
    1. This is second after getting requirements from a Domain expert.
-   2. BoundedContext is to define the boundary of the subdomain so that they will not overlap. E.g. If you are building a system for Appointment scheduling and payment after the visit. It will be two different bounded contexts like Appointment Scheduling and Billing and we don't want to use patient details common between them as Patient CC details or billing details are not necessary during Appointment Scheduling.
-   3. When we start the coding by considering bounded context, keep these separate either by creating namespace, folder or projects,
+   2. BoundedContext is to define the boundary of the context so that they will not overlap. E.g. If you are building a system for Appointment scheduling and payment after the visit. It will be two different contexts like Appointment Scheduling and Billing and we don't want to use patient details common between them as Patient CC details or billing details are not necessary during Appointment Scheduling. So this context can have client details managed separately and not to share the same client view so these are bounded contexts with no overlap.
+   3. When we start the coding by considering bounded context, keep these separate either by creating namespace, folder or projects.
+3. Context Map
+   1. Context map is used to define boundary.
+   2. Shared kernel.
+   3. Microservice architecture for each boundry.
