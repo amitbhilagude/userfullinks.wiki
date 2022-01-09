@@ -4,10 +4,13 @@
    3. It is a good option for customers, businesses to convenience the problem or speak in their terminology. 
    4. the First step of this design is to collaborate with a Domain expert and get the Domain related queries and requirements. Make sure you don't talk much any programming language with domain expert to confuse him. 
    5. Write the high level of flow or view of the requirements.
-   6. Concepts- Core Domain: Main customer Domain
-                SubDomians: Seperate domain
-                BoundedContext: Boundries between context
-                ContextMapping: Flow in domain
+   6. Concepts- 
+        1. Core Domain: Main customer Domain
+        2. SubDomians: Seperate domain
+        3. BoundedContext: Boundries between context
+        4. ContextMapping: Flow in domain
+        5. Entity(Domain class in DDD but it is data model in EF core). Context(Boundexcontext in DDD but it is DBContext in EF core)
+        6. ValueObject
                
                   
 2. Bounded Context
