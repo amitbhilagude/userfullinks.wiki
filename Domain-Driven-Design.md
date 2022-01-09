@@ -26,3 +26,17 @@
 5. Valueobject
     1. Value Object is immutable. This is one of the concepts in DDD to find a class that needs to be implemented as Immutable.
     2. In general, We don't want to replace any single property of this class, we should be expected to update all properties. I.e. create new objects always.
+6. Aggregates and Aggreateroot
+    1. Aggregates are used to create relationships between Entities. It is recommended to use the one-directional relationship to avoid complexity.
+    2. Each aggregate can have aggregateroot.
+7. Repository Pattern
+    1. needs to identify which object needs to be persistent storage in DB or Non-persistenet storage
+    2. Repository pattern will have abstract layer and it can be interacted with Interfaces
+    3. Need to have clear details do we need to have in-memory collection or caching etc.
+8. Domain Events
+    1. Good for notifying events and don't need to understand what will happen after. Decoupling.
+9. Anti-corruption Layer
+    1. There could be scenarios that you already have DDD and there is another legacy application and don't want to break your DDD.
+    2. Create Anti-corruption layer using Adapter pattern. 
+ 
+  
