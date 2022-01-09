@@ -18,5 +18,5 @@
    1. Context map is used to define boundary.
    2. Shared kernel: There could be scenario that some common area needs to be shared between multiple bounded context then it can be put as Shared Kerned
    3. Microservice architecture for each boundary.
-4. Ubiquitious Languages
+4. Ubiquitious Language
     1. Common Language between with Domain expert and architect to avoid any requirement misunderstanding
