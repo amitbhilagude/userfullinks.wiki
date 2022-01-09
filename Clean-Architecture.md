@@ -8,4 +8,8 @@
            1. DB connectivity and implementation is here
         3. API or Web Project
            1. Front-end application that contains endpoint and interacts with the core project. Controllers in this project are very small as all business logic is reside in the Core project.
+3. Principals
+     1. Separation of Concerns.
+          1. Separate code which has different responsibilities by creating folder or namespace etc.
+     2. Single Responsibility from SOLID i.e. Avoid Guard Classes which does everything
      
