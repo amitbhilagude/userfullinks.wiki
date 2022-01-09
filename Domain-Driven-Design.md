@@ -38,5 +38,8 @@
 9. Anti-corruption Layer
     1. There could be scenarios that you already have DDD and there is another legacy application and don't want to break your DDD.
     2. Create Anti-corruption layer using Adapter pattern. 
+10. Should we use DDD in Microservices Architecture
+     1. Microservice needs to be isolated without being dependent on others however DDD will have bounded context may have shared kernel and Entities.
+     2. It is recommended to use DDD within a single Microservice and each Microservice can have BoundedContext.
  
   
