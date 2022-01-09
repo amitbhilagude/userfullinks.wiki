@@ -23,3 +23,6 @@
    3. Microservice architecture for each boundary.
 4. Ubiquitious Language
     1. Common Language between with Domain expert and architect to avoid any requirement misunderstanding
+5. Valueobject
+    1. Value Object is immutable. This is one of the concepts in DDD to find a class that needs to be implemented as Immutable.
+    2. In general, We don't want to replace any single property of this class, we should be expected to update all properties. I.e. create new objects always.
