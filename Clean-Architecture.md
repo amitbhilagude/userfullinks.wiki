@@ -1,7 +1,7 @@
 1. Nuget package download for clean Architecture template
       https://github.com/ardalis/CleanArchitecture
 2. Clean architecture overview
-     1. Solution contains 3 main projects
+     1. Solution contains 3 main projects. it is alternative for n-tier architecture
         1. Core Project
            1. Most of the business logic and domain model is implemented here
         2. Infrastructure Project
