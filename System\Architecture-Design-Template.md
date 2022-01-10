@@ -33,9 +33,11 @@
       1. Code review
       2. Unit Testing Automation
       3. Integration Testing Automation
-      4. Security Checks and Quality Gates as part of Build pipeline e.g. Sonarqube
+      4. Functional Testing Automation
+      5. Security Checks and Quality Gates as part of Build pipeline e.g. Sonarqube
 7. Production Readiness
       1. Pen Testing
       2. Load/performance Testing
+      
 
         
