@@ -25,4 +25,6 @@
      2. All Projects should depend on the Core Project
      3. Innerproject should implement the Interface and the outer project should implement always e.g. Core project will have interfaces always.
      4. Avoid direct dependency with Repository project except for Startup.cs and Integration test.
+     5. Core Project shouldn't have dependencies except Standerd Nuget packages
+     6. It contains Interfaces, DDD Concepts: Entities, Value Objects, Aggregates, Domain Services and exceptions.
      
