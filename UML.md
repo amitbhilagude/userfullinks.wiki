@@ -25,6 +25,15 @@
        2. Attributes : Each property in attribute is defined as <symbol> propertyname:Type e.g. + Id:int. Possible symbols are - private, + public, 
 (#) protected,  (~)internal
        3. Methods: Each property in method defined as <symbol> methodName(Type):returntype e.g + getData(int):int
+    4. Relationships
+       1. Associations: If there is a relations ship between two classes e.g. Class Student and class Course, then Student chooses the course is association. This is denoted by a solid line and Lable e.g. chooses. has an etc. There is an arrow on how to read this diagram. The student chooses the course then it should right arrow towers the course class. It can have below types
+          1. Aggregate: It is loosely coupled where two classes are independent are there are no impacts if the stated class is deleted. Its status with hollow diamond. They can live without others.
+           2. Composition: it is highly coupled where one class is dependent on another stated with solid diamond. It will have primary -foreign key relationship.
+       2. Inheritance: Used for parent and child relationships. It is shown by connecting opposite T with arrow towards the parent. If any of the class is abstract then it shown in the << name >>
+       3. Association Class: It is used to represent many to many to the relationship between classes and it is represented by another class with dotted line,
+       4. Dependency Relationship: Used for dependency relationships
+       5. Always keep minimal information. VIdeo details are here. https://www.youtube.com/watch?v=iLsJ0Ix_dho
+          
 5. Inheritance Relationship Diagram
    1. Represents inheritance with multiple notations
 6. State Diagram
