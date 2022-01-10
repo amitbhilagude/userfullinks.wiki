@@ -27,5 +27,6 @@
      4. Avoid direct dependency with Repository project except for Startup.cs and Integration test.
      5. Core Project shouldn't have dependencies except Standerd Nuget packages
      6. It contains Interfaces, DDD Concepts(Entities, Value Objects, Aggregates, Domain Services and exceptions), Domain Events and Event Handlers.
+     7. It uses Specification Pattern. Query-based pattern to communicate to repository pattern or Core Project
  
      
