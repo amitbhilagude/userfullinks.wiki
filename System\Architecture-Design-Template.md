@@ -16,6 +16,7 @@
         3. Core: Business logic. We will have a more detailed class diagram, Relationships, etc.
         4. Infrastructure: Finalasing Storage 
         5. Design Patterns: Strategy pattern, Repository pattern, Adapter pattern, State pattern.
+        6. SOLID Principles
 4. Cloud Architecture
      1. Storage Options
         1. Database: Structured DB: SQL, Non-Structured DB: Cosmos DB. 
