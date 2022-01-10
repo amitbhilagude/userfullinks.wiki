@@ -20,7 +20,11 @@
 4. Class Diagram
    1. Represents the class name, properties, and methods in one card.
    2. Shows the relationships between these classes. e.g. Class A is used by Class B as a list then it will be one too many relationships.
-   3. It also has a concept of Associations, Aggregations, and compositions. Need to explore more on this.
+   3. Each class is defined as box which contains three parts
+       1. Class Name
+       2. Attributes : Each property in attribute is defined as <symbol> propertyname:Type e.g. + Id:int. Possible symbols are - private, + public, 
+(#) protected,  (~)internal
+       3. Methods: Each property in method defined as <symbol> methodName(Type):returntype e.g + getData(int):int
 5. Inheritance Relationship Diagram
    1. Represents inheritance with multiple notations
 6. State Diagram
