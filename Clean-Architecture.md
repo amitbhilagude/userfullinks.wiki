@@ -29,5 +29,8 @@
      5. Core Project shouldn't have dependencies except Standerd Nuget packages.It contains Interfaces, DDD Concepts(Entities, Value Objects, Aggregates, Domain Services and exceptions), Domain Events and Event Handlers.It uses Specification Pattern. Query-based pattern to communicate to repository pattern or Core Project
      6. Infrastructure Project: It contents Repositories, EF Core context, Cached Repository, HTTP Clients, Email send or any other interfaces which is used by internal Infrastructure project e.g. Blob Interface to connect to blob storage. It needs to loosely-coupled pattern which can be replaced easily by any other.
      7. Web Project: Controllers, Views, Razor pages, View Models, Filters etc. or any interfaces used inside.
+6. Fully working example
+     1. https://github.com/dotnet-architecture/eShopOnWeb
+   
  
      
