@@ -18,6 +18,11 @@
      1. This Architecture heavily depends on the DB layer and is difficult to test each layer separately.
      2. Clean Architecture is Domain-Centric Design and Domain Model is the focus.
 4. Domain Model vs Data Model
-     1. Data Model are EF Entities(Not a DDD Entities) which fetches the Data in different views as per requirement
+     1. Data Model are EF Entities(Not DDD Entities) which fetches the Data in different views as per requirement
      2. Domain Models are Entities(DDD Concept- Classes), Interfaces, Services and More
+5. Rules
+     1. Domain Model should be part of Core Project
+     2. All Projects should depend on the Core Project
+     3. Innerproject should implement the Interface and the outer project should implement always e.g. Core project will have interfaces always.
+     4. Avoid direct dependency with Repository project except for Startup.cs and Integration test.
      
