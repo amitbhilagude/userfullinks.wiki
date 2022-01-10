@@ -28,7 +28,7 @@
          1. App Insights
 5. Deployment 
       1. Build and Release pipeline
-6. Development Process
+6. Code Quality
       1. Code review
       2. Unit Testing Automation
       3. Integration Testing Automation
