@@ -15,6 +15,7 @@
         2. Web: Define API Endpoints.
         3. Core: Business logic. We will have a more detailed class diagram, Relationships, etc.
         4. Infrastructure: Finalasing Storage 
+        5. SharedKernel: Logging Framework, Authentication Implementation, Guard Classes, Extensions
         5. Design Patterns: Strategy pattern, Repository pattern, Adapter pattern, State pattern.
         6. SOLID Principles
 4. Cloud Architecture
