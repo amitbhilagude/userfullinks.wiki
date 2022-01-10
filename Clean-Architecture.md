@@ -6,6 +6,7 @@
            1. DB connectivity and implementation is here
         3. API or Web Project
            1. Front-end application that contains endpoint and interacts with the core project. Controllers in this project are very small as all business logic is reside in the Core project.
+
         4. Nuget package download for clean Architecture template https://github.com/ardalis/CleanArchitecture
         
 2. Principals
