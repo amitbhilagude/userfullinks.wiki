@@ -20,6 +20,7 @@
    17. Async-await: Tell programmer to wait until task is complete. Flow doesn't go to next statement like JavaScript but it will free up resource.
    18. Attributes: Help to attach attributes runtime .e.g Create helpattribute inherited from attribute class and use it in everywhere to display url or topic
    19. Guard Clauses: Check if the parameter exists in a function immediately. 
+   20. God class/Object: Referred to many objects which causes anti-pattern and code smell.
 2. OOPS
    1. Abstraction means hiding the unnecessary details from type consumers. You used Abstraction when you kept many details private in each class.
    2. Encapsulation means that a group of related properties, methods, and other members are treated as a single unit or object. You used Encapsulation when you defined classes for each of the different account types. Those classes described the behavior for that type of account. In Bankaccount examples with multiple classes
