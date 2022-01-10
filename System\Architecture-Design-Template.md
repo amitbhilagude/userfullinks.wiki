@@ -10,7 +10,7 @@
 4. Architecture Pattern: Layers or Clean Architecture
      1. Layer(UI, Business Layer, Data Layer)
      2. Clean Architecture(Web, Core, Infrastructure, SharedKernel)
-     3. Architecture Pattern Implementation
+     3. Architecture Pattern Implementation 
         1. Deep-dive in each Project
         2. Web: Define API Endpoints.
         3. Core: Business logic. We will have a more detailed class diagram, Relationships, etc.
@@ -38,6 +38,9 @@
 7. Production Readiness
       1. Pen Testing
       2. Load/performance Testing
+8. Capture Documents
+      1. HLD
+      2. LLD
       
 
         
