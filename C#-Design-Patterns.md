@@ -73,6 +73,8 @@
 16. CQRS: Command Query Responsibility segregation
      1. Make sure your update mode which is command and read model which queries are separated as Query model will be in lighter size.
 16. Builder Pattern
+17. Anti-Pattern
+    1. These are opposite to the pattern where it gives information about how not to solve the problem. Or They are identified as more frequent use patterns which created the problem.
      
  
     
