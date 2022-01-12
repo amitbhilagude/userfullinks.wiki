@@ -1,4 +1,6 @@
-	1. Ambassador Pattern
+https://docs.microsoft.com/en-us/azure/architecture/patterns/	
+
+1. Ambassador Pattern
 		a. Helper Service on-behalf of application to send request 
 		b. Used monitoring, routing, logging, security 
 		c. Works as Proxy
@@ -16,3 +18,6 @@
 		a. One instance fail, have back up on another instance 
 	6. Cache aside pattern
 Load data in cache to improve performance 
+        7. CQRS Pattern:
+
+        8. SAGA Pattern
