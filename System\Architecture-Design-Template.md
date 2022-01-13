@@ -29,18 +29,19 @@
         4. Security: WAF, Authentication\Authorisations(OpenIdConnect, OAuth 2.0).
       3. Monitoring
          1. App Insights
-5. Deployment 
+5. Security
+6. Deployment 
       1. Build and Release pipeline
-6. Code Quality
+7. Code Quality
       1. Code review
       2. Unit Testing Automation
       3. Integration Testing Automation
       4. Functional Testing Automation
       5. Security Checks and Quality Gates as part of Build pipeline e.g. Sonarqube
-7. Production Readiness
+8. Production Readiness
       1. Pen Testing
       2. Load/performance Testing
-8. Capture Documents
+9. Capture Documents
       1. HLD
       2. LLD
       
