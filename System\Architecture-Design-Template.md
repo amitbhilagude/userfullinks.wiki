@@ -3,6 +3,7 @@
     2. Non-Functional
        1. Highly available, Secured, Scalable, Reliable, DevOps, Operation Excellence
        2. Storage requirements: Current and Forcast( Includes Replications/DR mechanism)
+    3. Any Goverence compliance required for country-specific requirements.
 2. Best Patterns:  Domain-Driven Design or Model-Driven Design
     1. Domain-Driven Design:
        1. BoundedContext, Entity, Aggregate, repositories, etc.
