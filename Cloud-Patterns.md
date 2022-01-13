@@ -18,6 +18,6 @@ https://docs.microsoft.com/en-us/azure/architecture/patterns/
 		a. One instance fail, have back up on another instance 
 	6. Cache aside pattern
 Load data in cache to improve performance 
-        7. CQRS Pattern:
+        7. CQRS Pattern: (Command and query responsibility seggrations)
 
         8. SAGA Pattern
