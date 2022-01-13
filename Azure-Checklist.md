@@ -1,5 +1,5 @@
 1. Concept or Pluralsight Video
-2. Go to Azure Architecture Center
+2. Go to Azure Architecture Center https://docs.microsoft.com/en-us/azure/architecture/browse/
 3. Check existing solution ideas on architecture site. 
    https://docs.microsoft.com/en-us/azure/architecture/architectures/index
 4. Look at the architecture style during design consideration
