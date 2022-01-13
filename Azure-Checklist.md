@@ -12,7 +12,7 @@
     https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design
 8. Performance Testing scenerios
    https://docs.microsoft.com/en-us/azure/architecture/performance/
-9. Go through all Five pillars of Azure subscription
+9. Go through Azure Well Architecture Framework
    https://docs.microsoft.com/en-us/azure/architecture/framework/
 10. Look for design pattern needed to build solutions
     https://docs.microsoft.com/en-us/azure/architecture/patterns/
