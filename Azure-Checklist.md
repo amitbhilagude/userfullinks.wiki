@@ -1,5 +1,5 @@
 1. Concept or Pluralsight Video
-2. Microsoft Azure documentation considering all best practices, load balancing, scalablilty, availiblity etc.
+2. Go to Azure Architecture Center
 3. Check existing solution ideas on architecture site. 
    https://docs.microsoft.com/en-us/azure/architecture/architectures/index
 4. Look at the architecture style during design consideration
