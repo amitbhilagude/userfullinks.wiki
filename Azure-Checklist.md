@@ -14,7 +14,7 @@
    https://docs.microsoft.com/en-us/azure/architecture/performance/
 9. Go through Azure Well Architecture Framework
    https://docs.microsoft.com/en-us/azure/architecture/framework/
-10. Look for design pattern needed to build solutions
+10. Look for Cloud esign pattern needed to build solutions
     https://docs.microsoft.com/en-us/azure/architecture/patterns/
 11. Check more solution ideas here
     https://docs.microsoft.com/en-us/azure/architecture/solution-ideas/articles/application-integration-using-event-grid
