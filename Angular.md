@@ -30,6 +30,7 @@
                          3) StyleUrls :  An array can have multiple style files paths or an inline css array. Limited to components
         3. ng_modules: Where all dependencies are installed
         4. e2e: Used for an end to end testing
+            1. Option is to use the protracter which is built using Selenium web driver. More details are here. https://medium.com/swlh/angular-end-to-end-testing-with-protractor-55897de591be
         5. Package.json: It has all dependencies. Angular dependencies are started with @angular and angular version will be available there.Run a project: command for running a project is ng serve. This will create an http server and host your angular application into that. It will create a URL for you to test that application.
         6. Index.html: Start up file		
 
