@@ -31,6 +31,7 @@
     1. Code Reviews
     2, Class naming conventions, etc.
 10. WBS Estimation Technique
+    1. Work Breakdown Structure
 11. N-Layer\3-Tier Layer vs Clean Architecture
     1. N-Layer\3-Tier layer contains UI layer, Business Logic Layer and Data Layeer. There will be scenarios that any later may end up with interacting with data source layer.
     2. Clean Architecture Layer, New way of building application. Web Project, Test Project, Core Project(Domain model and Abstractions) and Infrastructure Project.
