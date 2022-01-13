@@ -10,7 +10,7 @@
 2. Principals
      1. Separation of Concerns.
           1. Separate code which has different responsibilities by creating folder or namespace etc.
-     2. Single Responsibility from SOLID i.e. Avoid Guard Classes which does everything
+     2. Single Responsibility from SOLID i.e. Avoid God Classes which does everything
      3. Don't repeat or duplications
      4. Dependency Inversion: Should talk using abstractions using Interfaces.
 3. Challenges with n-tier Architecture
