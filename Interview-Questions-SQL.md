@@ -68,7 +68,7 @@
      3. 3NF: The database should be 2NDF and it must not have any functional dependencies.
      4. BCNF: after 3NF if you still more normalization due to anomaly to continue so it will be one candidate key.
 18. ACID Property
-     1. Automicity
+     1. Automicity : Commit all transactions or options to roll back
      2. Consistency
      3. Isolation
      4. Durability
