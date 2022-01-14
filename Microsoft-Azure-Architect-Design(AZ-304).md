@@ -38,8 +38,8 @@
      1. DNS: Private and Public
      2. network peering
      3. Service endpoints and private endpoints
-         1. Service Endpoints: Enable access of Azure Resources within Virtual network e.g. Access of Microsoft.stroage in vent
-         2. Private endpoint: Enable access of Azure PaaS through private endpoint e.g. Enable access of log analytics in On-Prem
+         1. Service Endpoints: Enable access of Azure Resources within Virtual network e.g. Access of Microsoft.storage invent. Traffic flow for service endpoint over a public network.
+         2. Private endpoint: Enable access of Azure PaaS through private endpoint e.g. Enable access of log analytics in On-Prem. Traffic flow over Microsoft network. This is specially used for on-prem connectivity.
 4. Design migration
 
 
