@@ -27,23 +27,23 @@
        9. Spot Instances: Spot VM will allow to used of unused capacity. Good for batch processing.
        
    4. Operational Excellence
-       1. DevOps is key and automated as much as possible. Continuous Integration(CI) and Continous Delivery(CD) are commonly used practices.
+       1. DevOps is key and automated as much as possible. Continuous Integration(CI) and Continous Delivery(CD) are commonly used practices.The infrastructure of Code(IaC). Post-deployment use Azure automation Runbook to run the script. 
        2. Use of monitoring and analytics to gain insights e.g. App insights, Log Analytics, and Azure Monitor. Set the alert for proactiveness.
        3. Testing Strategy: Having a testing strategy e.g.Unit testing, Integration testing, Load testing etc and regular security check-in automated way.
        4. Environment consistency.
        5. Monitoring Types
           1. Core monitoring: Azure Platform level monitoring e.g. Performance, Health of service, who changed what e.g. Azure Monitor, Dashboard, Advisor, Service Health, and Activity log
-          2. Deep infrastructure monitoring: Log Analytics, Network Monitoring, Service map etc.
-          3. Deep Application Monitoring: Applications Insights
+          2. Deep infrastructure monitoring: Get logs from SQL or VM etc. Log Analytics, Network Monitoring, Service map, etc.
+          3. Deep Application Monitoring:  Usage, Application performance metric, etc.Applications Insights:
    5. Performance Efficiency
        1. Autoscaling and Load balancing
        2. Optimise Network performance: Avoid roundtrip to storage by introducing caching. Avoid Latency by choosing the right storage
        3. Optimise storage performance: Choose the right storage with the plan, Partition key, caching, etc.
        4. Identify bottleneck and single point of failure.
    6. Reliability
-       1. Avoid single point of failure.
+       1. Avoid a single point of failure.
        2. Auto healing: Recover from failure.
-       3. Site Recovery Process of recovering site in secondary region.Site Recover Service Azure service which helps to provision VMs into Secondary Regions.
+       3. Site Recovery Process of recovering site in the secondary region.Site Recover Service Azure service which helps to provision VMs into Secondary Regions.
        4. Recover Point Objective(RPO) : Acceptable data loss. Recover data from 2 hours from point of failure.RPO- Objectives from which point data is restored. E.g If RPO is set to 12 hours and if we are able to restore data 10 hours old from the time it is failed then this objective is achieved
        5. Recovery Time Objective(RTO): Acceptable Downtime. Objectives to achieve site up and running in secondary Regions. 
 
