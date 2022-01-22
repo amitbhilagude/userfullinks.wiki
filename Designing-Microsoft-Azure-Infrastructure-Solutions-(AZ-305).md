@@ -25,4 +25,9 @@
        2. Optimise Network performance: Avoid roundtrip to storage by introducing caching. Avoid Latency by choosing the right storage
        3. Optimise storage performance: Choose the right storage with the plan, Partition key, caching, etc.
        4. Identify bottleneck and single point of failure.
+   6. Reliablity
+       1. Avoid single point of failure.
+       2. Auto healing: Recover from failure.
+          1. Recovery Point Objective(RPO)
+          2. Recovery Time Objective(RTO)
 
