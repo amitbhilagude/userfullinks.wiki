@@ -15,4 +15,14 @@
        2. Plan and Estimate the cost: Plan cost based on resources to develop and cloud resources. Cloud resources can be estimated using Estimation Tools.
        3. Provision with Optimisation: Choose the best offering based on requirement and choose PaaS Service over IaaS to avoid any VM or patches etc.
        4. Use Monitoring and Analytics to gain the cost insights:  Use budget functionality, Cost center, Billing, and alerts to see the cost
-       5. Choose pay-as-go model, auto-scaling so that you can pay the cost when it is needed
+       5. Choose a pay-as-go model, auto-scaling so that you can pay the cost when it is needed
+   4. Operational Excellence
+       1. DevOps is key and automated as much as possible. Continuous Integration(CI) and Continous Delivery(CD) are commonly used practices.
+       2. Use of monitoring and analytics to gain insights e.g. App insights, Log Analytics, and Azure Monitor. Set the alert for proactiveness.
+       3. Testing Strategy: Having a testing strategy e.g.Unit testing, Integration testing, Load testing etc and regular security check-in automated way.
+   5. Performance Efficiency
+       1. Autoscaling and Load balancing
+       2. Optimise Network performance: Avoid roundtrip to storage by introducing caching. Avoid Latency by choosing the right storage
+       3. Optimise storage performance: Choose the right storage with the plan, Partition key, caching, etc.
+       4. Identify bottleneck and single point of failure.
+
