@@ -20,6 +20,9 @@
           1. Pay-as-go model
           2. Enterprise Agreement: Gets benefits due to long-term commitment. Included other services line Microsoft 365.
        7. Organisation resource by limiting permission or option to choose the plan using Azure Policy.
+       8. Reserve the resources for the year to 3 years will have a discount.
+       9. Spot Instances: Spot VM will allow to used of unused capacity. Good for batch processing.
+       
    4. Operational Excellence
        1. DevOps is key and automated as much as possible. Continuous Integration(CI) and Continous Delivery(CD) are commonly used practices.
        2. Use of monitoring and analytics to gain insights e.g. App insights, Log Analytics, and Azure Monitor. Set the alert for proactiveness.
