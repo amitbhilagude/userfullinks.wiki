@@ -32,7 +32,7 @@
        3. Testing Strategy: Having a testing strategy e.g.Unit testing, Integration testing, Load testing etc and regular security check-in automated way.
        4. Environment consistency.
        5. Monitoring Types
-          1. Core monitoring: Azure Monitor, Dashboard, Advisor, Service Health and Activity log
+          1. Core monitoring: Azure Platform level monitoring e.g. Performance, Health of service, who changed what e.g. Azure Monitor, Dashboard, Advisor, Service Health, and Activity log
           2. Deep infrastructure monitoring: Log Analytics, Network Monitoring, Service map etc.
           3. Deep Application Monitoring: Applications Insights
    5. Performance Efficiency
