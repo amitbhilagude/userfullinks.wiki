@@ -30,6 +30,7 @@
        1. DevOps is key and automated as much as possible. Continuous Integration(CI) and Continous Delivery(CD) are commonly used practices.
        2. Use of monitoring and analytics to gain insights e.g. App insights, Log Analytics, and Azure Monitor. Set the alert for proactiveness.
        3. Testing Strategy: Having a testing strategy e.g.Unit testing, Integration testing, Load testing etc and regular security check-in automated way.
+       4. Environment consistency.
    5. Performance Efficiency
        1. Autoscaling and Load balancing
        2. Optimise Network performance: Avoid roundtrip to storage by introducing caching. Avoid Latency by choosing the right storage
