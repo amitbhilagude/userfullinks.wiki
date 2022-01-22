@@ -31,6 +31,10 @@
        2. Use of monitoring and analytics to gain insights e.g. App insights, Log Analytics, and Azure Monitor. Set the alert for proactiveness.
        3. Testing Strategy: Having a testing strategy e.g.Unit testing, Integration testing, Load testing etc and regular security check-in automated way.
        4. Environment consistency.
+       5. Monitoring Types
+          1. Core monitoring: Azure Monitor, Dashboard, Advisor, Service Health and Activity log
+          2. Deep infrastructure monitoring: Log Analytics, Network Monitoring, Service map etc.
+          3. Deep Application Monitoring: Applications Insights
    5. Performance Efficiency
        1. Autoscaling and Load balancing
        2. Optimise Network performance: Avoid roundtrip to storage by introducing caching. Avoid Latency by choosing the right storage
@@ -48,7 +52,7 @@
            1. Health Insurance Portability and Accountability Act (HIPAA). Health Industry in US
            2. Payment Card Industry Data Security Standard. Financial Industry
            3. General Data Protection Regulation (GDPR). In Europe
-      2. Multilayer approach is used to secure each environment. Called as Defence in Defect.
+      2. Multilayer approach is used to secure each environment. Called as Defence in Depth.
            1. Data: Data in rest and transit security. TLS and Encryption key(Customer managed and Microsoft managed)
            2. Applications: Injecting malicious code.
            3. VM/compute: Avoid executing malware code.
