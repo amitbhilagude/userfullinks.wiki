@@ -28,6 +28,9 @@
    6. Reliablity
        1. Avoid single point of failure.
        2. Auto healing: Recover from failure.
-          1. Recovery Point Objective(RPO)
-          2. Recovery Time Objective(RTO)
+       3. Site Recovery Process of recovering site in secondary region.Site Recover Service Azure service which helps to provision VMs into Secondary Regions.
+       4. Recover Point Objective(RPO) : Acceptable data loss. Recover data from 2 hours from point of failure.RPO- Objectives from which point data is restored. E.g If RPO is set to 12 hours and if we are able to restore data 10 hours old from the time it is failed then this objective is achieved
+       5. Recovery Time Objective(RTO): Acceptable Downtime. Objectives to achieve site up and running in secondary Regions. 
+
+Tool to analyze migration of .net Framework to .net is Portability Analyzer. Which identifies the list of assemblies not supported. https://docs.microsoft.com/en-us/dotnet/standard/analyzers/portability-analyzer
 
