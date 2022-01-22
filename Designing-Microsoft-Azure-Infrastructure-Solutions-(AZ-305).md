@@ -25,12 +25,24 @@
        2. Optimise Network performance: Avoid roundtrip to storage by introducing caching. Avoid Latency by choosing the right storage
        3. Optimise storage performance: Choose the right storage with the plan, Partition key, caching, etc.
        4. Identify bottleneck and single point of failure.
-   6. Reliablity
+   6. Reliability
        1. Avoid single point of failure.
        2. Auto healing: Recover from failure.
        3. Site Recovery Process of recovering site in secondary region.Site Recover Service Azure service which helps to provision VMs into Secondary Regions.
        4. Recover Point Objective(RPO) : Acceptable data loss. Recover data from 2 hours from point of failure.RPO- Objectives from which point data is restored. E.g If RPO is set to 12 hours and if we are able to restore data 10 hours old from the time it is failed then this objective is achieved
        5. Recovery Time Objective(RTO): Acceptable Downtime. Objectives to achieve site up and running in secondary Regions. 
 
-Tool to analyze migration of .net Framework to .net is Portability Analyzer. Which identifies the list of assemblies not supported. https://docs.microsoft.com/en-us/dotnet/standard/analyzers/portability-analyzer
+   7. Security
+       1. Laws
+           1. Health Insurance Portability and Accountability Act (HIPAA). Health Industry in US
+           2. Payment Card Industry Data Security Standard. Financial Industry
+           3. General Data Protection Regulation (GDPR). In Europe
+      2. Multilayer approach is used to secure each environment. Called as Defence in Defect.
+           1. Data: Data in rest and transit security. TLS and Encryption key(Customer managed and Microsoft managed)
+           2. Applications: Injecting malicious code.
+           3. VM/compute: Avoid executing malware code.
+           4. Networking: Protocols, Port, etc.
+           5. Perimeter: DDoS Attacks (OWASP)
+           6. Policies and access: Authentication and Authorisation. OpenId Connect, OAuth
+           7. Physical security: Unauthorised access to premises.
 
