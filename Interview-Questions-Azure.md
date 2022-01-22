@@ -7,3 +7,7 @@
     RTO- Objectives to achieve site up and running in secondary Regions.
 4. Tool to analyze migration of .net Framework to .net is Portability Analyzer. Which identifies the list of assemblies not supported.
 https://docs.microsoft.com/en-us/dotnet/standard/analyzers/portability-analyzer
+5. Choose the right cost for Blob
+    1. Hot access Tier: Highest storage costs but lowest access costs. Good for accessing often.
+    2. Cool access tier: Lower storage costs and higher access costs compared to hot storage. Good for data storing for 30 days.
+    3. Archive access tier: Lowest storage cost and highest data retrieval costs compared to hot and cool storage. Good for rarely accessed and stored for at least 180 days,
