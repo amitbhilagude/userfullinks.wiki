@@ -14,7 +14,10 @@
        1. Moving to the cloud will save a cost. Purchasing own infrastructure capital expense (CapEx) is more than Cloud expense are categorized as an operating expense (OpEx), because of their consumption model.
        2. Plan and Estimate the cost: Plan cost based on resources to develop and cloud resources. Cloud resources can be estimated using Estimation Tools.
        3. Provision with Optimisation: Choose the best offering based on requirement and choose PaaS Service over IaaS to avoid any VM or patches etc.
-       4. Use Monitoring and Analytics to gain the cost insights:  Use budget functionality, Cost center, Billing, and alerts to see the cost
+       4. Use Monitoring and Analytics to gain the cost insights:  Use budget functionality, Azure Cost Management, Cost Analysis, Billing, and alerts to see the cost
+          1. Budget alert: Alert when Budget value is exceeded.
+          2. Credit Alert: Used for enterprise agreement when expected credit is reached to the threshold.
+          3. Department Spending quota alert: Quota is reached for a specific department.
        5. Choose a pay-as-go service, auto-scaling so that you can pay the cost when it is needed
        6. Azure Subscription options
           1. Pay-as-go model
