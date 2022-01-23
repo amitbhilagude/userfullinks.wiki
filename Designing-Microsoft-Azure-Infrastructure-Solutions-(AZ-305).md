@@ -44,6 +44,7 @@
           1. SQL: Geo-Replication to the closest region of the User so that Read will not have any latency. Geo replication is for primary and secondary region data sync. The second option is SQL data sync where you can sync it any specified region.
           2. Cosmos: Globally distributed and select the closest region.
           3. Caching: Introducing of Globally distributed cache like Redis.
+          4. Polyglot Persistence: Use of different storages based on requirement e.g. File will be stored into blob as it is faster to fetch binaries compared with SQL, Non-SQL into Cosmos, and relational into SQL.
        6. Optimise Web application performance
           1. Deploy a new instance in the close region and use traffic manager performance or geographic endpoint to route it to the close region.
           2. CDN content close to the region.
