@@ -40,6 +40,15 @@
        2. Optimise Network performance: Avoid roundtrip to storage by introducing caching. Avoid Latency by choosing the right storage
        3. Optimise storage performance: Choose the right storage with the plan, Partition key, caching, etc.
        4. Identify bottleneck and single point of failure.
+       5. Optimise the Performance at the storage level
+          1. SQL: Geo-Replication to the closest region of the User so that Read will not have any latency. Geo replication is for primary and secondary region data sync. The second option is SQL data sync where you can sync it any specified region.
+          2. Cosmos: Globally distributed and select the closest region.
+          3. Caching: Introducing of Globally distributed cache like Redis.
+       6. Optimise Web application performance
+          1. Deploy a new instance in the close region and use traffic manager performance or geographic endpoint to route it to the close region.
+          2. CDN content close to the region.
+       7. On-Prem to Azure Connectivity
+          1. Use of express route: High speed and option to create a connection based on region. Also, Good option for the private regions.   
    6. Reliability
        1. Avoid a single point of failure.
        2. Auto healing: Recover from failure.
