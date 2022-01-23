@@ -81,21 +81,14 @@
           1. VM Backup: Possible options Azure Backup Agent, System Center Data Protection Manager, Azure Backup Server, and Azure IaaS VM Backup.
           2. Azure Blob Storage: Hot, Archive, and Cool access tier options, and it doesn't support automotive backup.
           3. SQL Server: Automatic backup with no extra cost. Full backups are created weekly, with differential backups performed every 12 hours, and log backups created every five minutes.
-          4. App Service: Options for a scheduled backup which is limited to 10 GB but the alternate option is to redeploy the environment.
+          4. App Service: Options for a scheduled backup which is limited to 10 GB but the alternate option is to redeploy the environment.    
 
-
-
-       
-
-         
-
-
-   7. Security
+    7. Security
        1. Laws
            1. Health Insurance Portability and Accountability Act (HIPAA). Health Industry in US
            2. Payment Card Industry Data Security Standard. Financial Industry
            3. General Data Protection Regulation (GDPR). In Europe
-      2. Multilayer approach is used to secure each environment. Called as Defence in Depth.
+       2. Multilayer approach is used to secure each environment. Called as Defence in Depth. The common principles that help define a security posture are confidentiality, integrity, and availability, known collectively as CIA.CIA models are categorized into below security layer.
            1. Data: Data in rest and transit security. TLS and Encryption key(Customer managed and Microsoft managed)
            2. Applications: Injecting malicious code.
            3. VM/compute: Avoid executing malware code.
@@ -103,4 +96,17 @@
            5. Perimeter: DDoS Attacks (OWASP)
            6. Policies and access: Authentication and Authorisation. OpenId Connect, OAuth
            7. Physical security: Unauthorised access to premises.
+       3. It should follow Zero Trust Model i.e. which states that you should never assume trust but instead continually validate trust.
+       4. Options for Security
+           1. Identity Provider
+               1. Identity Provider integration with SSO and MFA
+               2. Conditional Access Policy
+               3. Azure AD Application Proxy: Corporate application within VM needs to have remote access.
+          2. Infrastructure Protections
+               1. RBAC
+               2. Auditing: Azure AD Privileged Identity Management (PIM) is an additional paid-for offering that provides oversight of role assignments, self-service, and just-in-time (JIT) role activation.
+               3. Service Principals: An identity is just a thing that can be authenticated .e.g username and password. A principal is an identity that acts with certain roles or claims. Service Principals an identity that a service or application uses.
+               4. Managed identity 
+          
+      
 
