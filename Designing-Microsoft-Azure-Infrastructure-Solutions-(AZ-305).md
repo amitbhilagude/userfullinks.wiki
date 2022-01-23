@@ -67,12 +67,17 @@
       9. Disaster Recovery Plan
           1. A disaster recovery plan is a single document that details the procedures that are required to recover from data loss and downtime caused by a disaster, and identifies who's in charge of directing those procedures
           2. Risk assessment and process inventory  First step are to assess each service and plan the recovery, RPO, and RTO.
-          3. Plan
+          3. Create a plan for Process Recovery and Data Recovery.
+          4. Plan
              1. Backup: How ofter Data backup is done for the storage.
              2. Replicas: No replicas and it's consistency. Option to switch over to another Replica.
              3. Deployment: Failover scenario and provision resources in Secondary regions or rollback.
              4. Dependency on External Resources: Process to switch over and contact information.
-             5. Configuration and Notification: Maintainance window, Notify users etc.
+             5. Configuration and Notification: Maintainance window, Notify users, etc.
+          5. Azure Site Recovery: Good option for workload running on VMs. it replicates VM automatically in the secondary region.
+          6. PaaS Services has different features: Azure App Service has Backup and Restore features.
+          7. Choose intervals to perform different types and scopes of tests, such as testing backups and failover mechanisms every month, and performing a full-scale disaster recovery simulation every six months
+
 
 
        
