@@ -77,6 +77,11 @@
           5. Azure Site Recovery: Good option for workload running on VMs. it replicates VM automatically in the secondary region.
           6. PaaS Services has different features: Azure App Service has Backup and Restore features.
           7. Choose intervals to perform different types and scopes of tests, such as testing backups and failover mechanisms every month, and performing a full-scale disaster recovery simulation every six months
+      10. Azure Backup and Restore capabilities
+          1. VM Backup: Possible options Azure Backup Agent, System Center Data Protection Manager, Azure Backup Server, and Azure IaaS VM Backup.
+          2. Azure Blob Storage: Hot, Archive, and Cool access tier options, and it doesn't support automotive backup.
+          3. SQL Server: Automatic backup with no extra cost. Full backups are created weekly, with differential backups performed every 12 hours, and log backups created every five minutes.
+          4. App Service: Options for a scheduled backup which is limited to 10 GB but the alternate option is to redeploy the environment.
 
 
 
