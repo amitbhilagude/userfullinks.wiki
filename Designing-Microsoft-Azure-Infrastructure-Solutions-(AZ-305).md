@@ -106,7 +106,7 @@
                1. RBAC
                2. Auditing: Azure AD Privileged Identity Management (PIM) is an additional paid-for offering that provides oversight of role assignments, self-service, and just-in-time (JIT) role activation.
                3. Service Principals: An identity is just a thing that can be authenticated .e.g username and password. A principal is an identity that acts with certain roles or claims. Service Principals an identity that a service or application uses.
-               4. Managed identity 
+               4. Managed identity: When you create a managed identity for a service, you're creating an account on the Azure AD tenant. Azure infrastructure will automatically take care of authenticating the service and managing the account. You can then use that account like any other Active Directory account, including letting the authenticated service securely access other Azure resources.
           
       
 
