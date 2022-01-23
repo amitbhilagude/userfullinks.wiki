@@ -119,6 +119,7 @@
                2. Communication between resources is vNet
                3. Filter Traffic from the Internet or within vNet using NSG.
                4. Secure traffic from on-prem to Azure using Express route
+               5. Service endpoint and Private endpoint.
 
           
       
