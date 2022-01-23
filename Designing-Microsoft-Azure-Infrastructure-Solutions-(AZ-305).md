@@ -107,6 +107,19 @@
                2. Auditing: Azure AD Privileged Identity Management (PIM) is an additional paid-for offering that provides oversight of role assignments, self-service, and just-in-time (JIT) role activation.
                3. Service Principals: An identity is just a thing that can be authenticated .e.g username and password. A principal is an identity that acts with certain roles or claims. Service Principals an identity that a service or application uses.
                4. Managed identity: When you create a managed identity for a service, you're creating an account on the Azure AD tenant. Azure infrastructure will automatically take care of authenticating the service and managing the account. You can then use that account like any other Active Directory account, including letting the authenticated service securely access other Azure resources.
+          3. Encryptions at the storage
+               1. Microsoft has default encryption for each store so that anyone who has access to a physical drive will not able to see it.
+               2. Blob: Advanced Encryption Standard (AES) standard used.
+               3. VM: Bitlocker encryption feature.
+               4. SQL: DB Encryption Key
+               5. Use of key vaults
+               6. Backups: Transferred as Encrypted, HTTPS, and TLS 1.2. Stored as encrypted. Secure in Transit and Rest.
+          4. Network security
+               1. Internet Protection using WAF
+               2. Communication between resources is vNet
+               3. Filter Traffic from the Internet or within vNet using NSG.
+               4. Secure traffic from on-prem to Azure using Express route
+
           
       
 
