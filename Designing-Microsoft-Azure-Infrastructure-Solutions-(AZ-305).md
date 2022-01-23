@@ -64,6 +64,20 @@
        8. High Availability(HA) concepts
           1. Availability sets: Availability sets are a way for you to inform Azure that VMs that belong to the same application workload should be distributed to prevent simultaneous impact from hardware failure and scheduled maintenance. Availability sets are made up of updated domains and fault domains. Update domain is a logical section of VMs. They will be part of the same Rack but will not do maintenance at the same time. Fault domain where they will be part of different racks so it is the physical separation of power, cooling, and network hardware.
           2. Availablity Zone: Availability zones are independent physical data center locations within a region. Each Region will have multiple zones. Azure VM or Paas Service have the option to choose Zone-Rededunt(Deploy within the single zone) or Zonal Service(Options to choose the Zone). Almost of the Pass Service supports Availability Zones. There are some services that need to be worked on independent to region specially used for DR e.g.Azure Front door or Traffic manager. They are region-independent.
+      9. Disaster Recovery Plan
+          1. A disaster recovery plan is a single document that details the procedures that are required to recover from data loss and downtime caused by a disaster, and identifies who's in charge of directing those procedures
+          2. Risk assessment and process inventory  First step are to assess each service and plan the recovery, RPO, and RTO.
+          3. Plan
+             1. Backup: How ofter Data backup is done for the storage.
+             2. Replicas: No replicas and it's consistency. Option to switch over to another Replica.
+             3. Deployment: Failover scenario and provision resources in Secondary regions or rollback.
+             4. Dependency on External Resources: Process to switch over and contact information.
+             5. Configuration and Notification: Maintainance window, Notify users etc.
+
+
+       
+
+         
 
 
    7. Security
