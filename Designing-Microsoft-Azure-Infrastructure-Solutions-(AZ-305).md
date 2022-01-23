@@ -54,8 +54,17 @@
        1. Avoid a single point of failure.
        2. Auto healing: Recover from failure.
        3. Site Recovery Process of recovering site in the secondary region.Site Recover Service Azure service which helps to provision VMs into Secondary Regions.
-       4. Recover Point Objective(RPO) : Acceptable data loss. Recover data from 2 hours from point of failure.RPO- Objectives from which point data is restored. E.g If RPO is set to 12 hours and if we are able to restore data 10 hours old from the time it is failed then this objective is achieved
+       4. Recover Point Objective(RPO): Acceptable data loss. Recover data from 2 hours from point of failure.RPO- Objectives from which point data is restored. E.g If RPO is set to 12 hours and if we are able to restore data 10 hours old from the time it is failed then this objective is achieved
        5. Recovery Time Objective(RTO): Acceptable Downtime. Objectives to achieve site up and running in secondary Regions. 
+       6. Service Level Agreement(SLA): Agreement with the customer to provide service High availability(HA) with different metrics.
+          1. 99%: 3.65 days downtime per year.
+          2. 99.95%: 4.38 hours
+          3. 99.99%: 52.56 minutes
+       7. Service Level Objective(SLO): Metric used to measure performance.
+       8. High Availability(HA) concepts
+          1. Availability sets: Availability sets are a way for you to inform Azure that VMs that belong to the same application workload should be distributed to prevent simultaneous impact from hardware failure and scheduled maintenance. Availability sets are made up of updated domains and fault domains. Update domain is a logical section of VMs. They will be part of the same Rack but will not do maintenance at the same time. Fault domain where they will be part of different racks so it is the physical separation of power, cooling, and network hardware.
+          2. Availablity Zone: Availability zones are independent physical data center locations within a region. Each Region will have multiple zones. Azure VM or Paas Service have the option to choose Zone-Rededunt(Deploy within the single zone) or Zonal Service(Options to choose the Zone). Almost of the Pass Service supports Availability Zones. There are some services that need to be worked on independent to region specially used for DR e.g.Azure Front door or Traffic manager. They are region-independent.
+
 
    7. Security
        1. Laws
