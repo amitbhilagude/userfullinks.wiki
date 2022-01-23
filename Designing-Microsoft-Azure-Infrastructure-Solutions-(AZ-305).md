@@ -34,7 +34,7 @@
        5. Monitoring Types
           1. Core monitoring: Azure Platform level monitoring e.g. Performance, Health of service, who changed what e.g. Azure Monitor, Dashboard, Advisor, Service Health, and Activity log
           2. Deep infrastructure monitoring: Get logs from SQL or VM etc. Log Analytics, Network Monitoring, Service map, etc.
-          3. Deep Application Monitoring:  Usage, Application performance metric, etc.Applications Insights:
+          3. Deep Application Monitoring:  Usage, Application performance metric, etc.Applications Insight. App Insight is Application Performance Management(APM) solution.
    5. Performance Efficiency
        1. Autoscaling and Load balancing
        2. Optimise Network performance: Avoid roundtrip to storage by introducing caching. Avoid Latency by choosing the right storage
