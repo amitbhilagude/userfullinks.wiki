@@ -120,6 +120,9 @@
                3. Filter Traffic from the Internet or within vNet using NSG.
                4. Secure traffic from on-prem to Azure using Express route
                5. Service endpoint and Private endpoint.
+          5. Application Security
+               1. TLS 1.2 and Https
+               2. Key vaults 
 
           
       
