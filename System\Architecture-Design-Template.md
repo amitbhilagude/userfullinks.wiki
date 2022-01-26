@@ -29,6 +29,11 @@
         4. Security: WAF, Authentication\Authorisations(OpenIdConnect, OAuth 2.0).
       3. Monitoring
          1. App Insights
+5. Object-Oriented design
+     1. Top-down approach
+     2. Bottom-Up approach: Objective Oriented design follows up the bottom-up approach.
+     3. the First step is the find the Actors in the design.
+     4. Define the Classes, Inheritance, Interfaces and Design patterns
 5. Security
 6. Deployment 
       1. Build and Release pipeline
