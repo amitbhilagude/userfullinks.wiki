@@ -1,22 +1,28 @@
-https://docs.microsoft.com/en-us/azure/architecture/patterns/	
-
-1. Ambassador Pattern
-		a. Helper Service on-behalf of application to send request 
-		b. Used monitoring, routing, logging, security 
-		c. Works as Proxy
-		
-		d. Disadvantage 
-			i. Network lattency
-	2. Anti-corruption Layer systems 
-		a. Communicate multiple systems using this layer, irespective of technology is used
-		b. Good for if there any future migration plan any systems 
-	3. Asynchronous Request and response patter
-		a. Rest APIssync call but front end clear response 
-	4. Backend for front end pattem
-		a. Create separate backend services which is consumed by front service 
-	5. Bulkhead Pattern
-		a. One instance fail, have back up on another instance 
-	6. Cache aside pattern
+1. Categories
+    1. Data Management
+    2. Design and Implementations
+    3. Messaging
+2. Design and Implementation
+    1. Ambassador Pattern
+       1. Helper Service on-behalf of application to send request 
+       2. Commonly used for Used monitoring, routing, logging, security 
+       3. It Works as a Proxy. There could be a scenario that we have a legacy application that doesn't want to upgrade it but the requirement to interact with remote service. In that case, a new application can be built to interact with remote service which can be hosted in the same environment as legacy applications, and legacy applications can interact with requests and responses.
+       4. Disadvantage 
+          1. Network latency
+    2. Anti-corruption Layer systems 
+       1. Communicate multiple systems using this layer, irespective of technology is used
+       2. Good for if there any future migration plan any systems
+       3. Similar to the Adapter Pattern,
+    3. Asynchronous Request and response pattern
+       1. Decoupling front-end and back-end service.
+       2. Most commonaly used in web application. e.g. Front end will be angular and backend service will be in .Net
+       3. Rest APIssync call but front end clear response 
+    4. Backend for front end pattem
+       1. Create separate backend services which is consumed by any front end application
+       2. Backend service is consumed by Mobile or Web applications.
+    5. Bulkhead Pattern
+       1. One instance fail, have back up on another instance 
+       2. Cache aside pattern
 Load data in cache to improve performance 
         7. CQRS Pattern: (Command and query responsibility seggrations)
 
