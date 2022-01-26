@@ -23,9 +23,9 @@
     5. Bulkhead Pattern
        1. Isolate the services so that one service will fail, it will not impact the other services.
        2. Creating Microservice or having Pods in Kubernetes are BulkHead pattern
-
-       2. Cache aside pattern
-Load data in cache to improve performance 
-        7. CQRS Pattern: (Command and query responsibility seggrations)
+3. Data Management Pattern
+    1. Cache aside pattern
+       1. Load data in the cache to improve performance and avoid a round trip to DB.
+    2. CQRS Pattern
 
         8. SAGA Pattern
