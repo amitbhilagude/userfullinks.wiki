@@ -26,6 +26,8 @@
 3. Data Management Pattern
     1. Cache aside pattern
        1. Load data in the cache to improve performance and avoid a round trip to DB.
-    2. CQRS Pattern
-
+    2. CQRS Pattern (Command and Query Responsibility Pattern)
+       1. This pattern is used to have different models created to perform read and write operations for many reasons e.g. Security, performance etc.
+       2. e.g. This is used for Panda where you raise command to write into AAA but Read through Graph API.
+         
         8. SAGA Pattern
