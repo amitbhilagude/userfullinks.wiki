@@ -15,13 +15,15 @@
        3. Similar to the Adapter Pattern,
     3. Asynchronous Request and response pattern
        1. Decoupling front-end and back-end service.
-       2. Most commonaly used in web application. e.g. Front end will be angular and backend service will be in .Net
+       2. Most commonly used in web applications. e.g. Front end will be angular and backend service will be in .Net
        3. Rest APIssync call but front end clear response 
-    4. Backend for front end pattem
-       1. Create separate backend services which is consumed by any front end application
+    4. Backend for the front end pattern
+       1. Create separate backend services which are consumed by any front end application
        2. Backend service is consumed by Mobile or Web applications.
     5. Bulkhead Pattern
-       1. One instance fail, have back up on another instance 
+       1. Isolate the services so that one service will fail, it will not impact the other services.
+       2. Creating Microservice or having Pods in Kubernetes are BulkHead pattern
+
        2. Cache aside pattern
 Load data in cache to improve performance 
         7. CQRS Pattern: (Command and query responsibility seggrations)
