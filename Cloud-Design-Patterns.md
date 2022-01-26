@@ -23,11 +23,15 @@
     5. Bulkhead Pattern
        1. Isolate the services so that one service will fail, it will not impact the other services.
        2. Creating Microservice or having Pods in Kubernetes are BulkHead pattern
+    6. Deployment Stamp Pattern
+       1. Creating a grouping of resources based on the requirements.
+       2. Dedicated tenant per DB can be hosted in a different regions to avoid latency.
 3. Data Management Pattern
     1. Cache aside pattern
        1. Load data in the cache to improve performance and avoid a round trip to DB.
     2. CQRS Pattern (Command and Query Responsibility Pattern)
        1. This pattern is used to have different models created to perform read and write operations for many reasons e.g. Security, performance etc.
        2. e.g. This is used for Panda where you raise command to write into AAA but Read through Graph API.
+    
          
         8. SAGA Pattern
