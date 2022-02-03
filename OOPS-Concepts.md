@@ -2,8 +2,8 @@
 		○ C++ : access level is private in class and public in struct
 		○ C#: access level is private for both however struct is value type and class is reference type
 	• Finalize and Dispose
-			§ Finalize called by user code and not to wait for garbage collection for resource like database connection, file stream etc.
-			§ Dispose called by garbage collector
+			§ Dispose called by user code and not to wait for garbage collection for resource like database connection, file stream etc.
+			§ Finalise called by garbage collector
 	• Static constructor
 			§ Invokes automatically runtime and it invokes only once. If there is static constructor and static data field like class object etc. Data fields invokes first.
 	• Single tone design pattern
