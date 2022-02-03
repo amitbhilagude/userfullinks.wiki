@@ -26,7 +26,7 @@
     2. O- Open Close Principal: If any class is used in many references so don't modify the class but extend that class write the functionality so there is less impact.
     3. L- Liskow Substitution Principal- Parent class should be work without any issue even it has child class and child class has some common method using polymorphism.
     4. I- Interface Segregation Principle - Clients should not be forced to depend upon interfaces that they do not use
-    5. D- Dependency Inversion Principal - Loosely coupled architecture
+    5. D- Dependency Inversion Principal - Loosely coupled architecture.principle to define clear boundaries of classes and let that object do the activity e.g. IN DI, IServiceCollection takes of providing the object instance you want. The constructor who is referring doesn't have to worry about it.
 9. Coding Standards or Code quality
     1. Code Reviews
     2, Class naming conventions, etc.
