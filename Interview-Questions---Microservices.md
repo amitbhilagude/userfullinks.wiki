@@ -35,4 +35,4 @@
 11. Deployment Options
      1. Rolling Upgrade: Deploy each node one by one by keeping rest nodes serving the request
      2. Canary Deployment: Deploy based on geographical region
-     3. Blue-Green Deployment: Keep two versions one with new features and old features e.g. Deployment slots in-app service.
+     3. Blue-Green Deployment: Allow you to test the functionality in Production without downtime e.g. Deployment slots in App service
