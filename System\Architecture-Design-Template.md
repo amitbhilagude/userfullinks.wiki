@@ -1,7 +1,7 @@
 1. Capture Requirements
     1. Functional
     2. Non-Functional
-       1. Highly available, Secured, Scalable, Reliable, DevOps, Operation Excellence
+       1. Performance efficient, Operational Excellence, Cost optimised, Reliable and secured
        2. Storage requirements: Current and Forcast( Includes Replications/DR mechanism)
     3. Any Goverence compliance required for country-specific requirements.
     3, Identity Access Managements
