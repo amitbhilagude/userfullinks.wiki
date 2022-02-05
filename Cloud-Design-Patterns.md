@@ -81,7 +81,7 @@
 11. Deployment Stamp Pattern
     1. Creating a grouping of resources based on the requirements.
     2. Dedicated tenants per DB can be hosted in different regions to avoid latency.
-12. CQRS Pattern (Command and Query Responsibility Pattern)
+12. CQRS Pattern (Command and Query Responsibility Segrations Pattern)
     1. This pattern is used to have different models created to perform read and write operations for many reasons e.g. Security, performance etc.
     2. e.g. This is used for Panda where you raise command to write into AAA but Read through Graph API.
 13. SAGA Pattern
