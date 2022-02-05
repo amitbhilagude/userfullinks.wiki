@@ -48,7 +48,11 @@
          
     5. Bulkhead Pattern
        1. Isolate the services so that one service will fail, it will not impact the other services.
-       2. Creating Microservice or having Pods in Kubernetes are BulkHead pattern
+       2. Scenarios: 
+          1. Creating Microservice or having Pods in Kubernetes each pod will have own CPU and memory and it will not impact other Pods.
+          2. Services will have a dedicated connection pool for DBs.
+       3. Issues and considerations
+          1. Additional overhead of managing additional resources like connection pool for DB however it is a good option for Kubernetes.
     6. Deployment Stamp Pattern
        1. Creating a grouping of resources based on the requirements.
        2. Dedicated tenants per DB can be hosted in different regions to avoid latency.
