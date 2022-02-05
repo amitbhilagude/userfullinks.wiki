@@ -66,7 +66,17 @@
        2. One of the endpoints is not available for a specific time e.g. CPU usage is higher to a specific node in Microservice then the request can route to another node.
        3. This pattern also follows the retry pattern and health endpoint monitoring pattern.
        4. Scenarios
-          1. Reverse proxy like nginx or traefik or Load balancer will use circuit breaker pattern so that it will check if API is available to serve the request and it can retry it n number time after a specific duration. It can check the CPU usage node is high by using a health endpoint monitoring pattern.      
+          1. Reverse proxy like nginx or traefik or Load balancer will use circuit breaker pattern so that it will check if API is available to serve the request and it can retry it n number time after a specific duration. It can check the CPU usage node is high by using a health endpoint monitoring pattern.
+    9. Claim check pattern
+        1. Send big-size messages e.g. File into messaging architecture like service bus which has limitations to sending messages.
+        2. Service bus: 256 kB - 1 MB, Event grid - 64 KB, Event Hub 256 KB- 1 MB.
+        3. Split the message this is one option or if it is binary file upload it into storage and send the URL of storage as a claim.
+        4. Issues and considerations
+           1. Additional storage
+           2. Need to delete file from storage to grow it more
+        
+          
+             
     8. Deployment Stamp Pattern
        1. Creating a grouping of resources based on the requirements.
        2. Dedicated tenants per DB can be hosted in different regions to avoid latency.
