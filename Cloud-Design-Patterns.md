@@ -15,9 +15,14 @@
           1. Network latency
           2. Need to have a highly scalable proxy as requests will route through this and we don't want any bottleneck. 
     2. Anti-corruption Layer systems 
-       1. Communicate multiple systems using this layer, irespective of technology is used
-       2. Good for if there any future migration plan any systems
-       3. Similar to the Adapter Pattern,
+       1. Anti-corruption layer is like introducing an Adapter or facade pattern in two systems.
+       2. Scenario
+          1. One system is built in the latest technology stack and Another system is a legacy system and both need to communicate.
+          2. Communications between the system are not the same way and you need a layer that can translate the request with the appropriate form before forwarding this to the Another system.
+       3. Challenges
+          1. Introducing the Anti-corruption layer needs to consider high availability and maintainability.
+          2. Need to find out is it going to be permanent solution assuming the Legacy system will go away in the future.
+    
     3. Asynchronous Request and response pattern
        1. Decoupling front-end and back-end service.
        2. Most commonly used in web applications. e.g. Front end will be angular and backend service will be in .Net
