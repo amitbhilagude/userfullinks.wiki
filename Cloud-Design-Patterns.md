@@ -24,9 +24,17 @@
           2. Need to find out is it going to be permanent solution assuming the Legacy system will go away in the future.
     
     3. Asynchronous Request and response pattern
-       1. Decoupling front-end and back-end service.
-       2. Most commonly used in web applications. e.g. Front end will be angular and backend service will be in .Net
-       3. Rest APIssync call but front end clear response 
+       1. Client application sends an asynchronous request to the backend service and the backend service will give you a response back when it is ready.
+       2. Commonly used for a web application where the front application call APIs and gets the response of 202 accepted status and wait does the polling for status APIs.
+       3. This pattern is also uses messaging pattern where the client Application sends messages and wait to get the confirmation with the status endpoint. This is managed by Polling or a Two-way communication approach like Signal R.
+       4. Scenario:
+           1. Panda command and polling
+           2. Azure Resource Provisioning follows similar pattern.
+       5. Issues and consideration
+           1. API will return 202 accepted the response and get the location URL back for polling.
+           2. Polling retry needs to be considered well else the status endpoint will become chatty.
+           3. Polling status endpoint should return correct response e.g. 200 OK, 201 created or 204 Not content or 4xx for error content.
+
     4. Backend for the front end pattern
        1. Create separate backend services which are consumed by any front end application
        2. Backend service is consumed by Mobile or Web applications.
@@ -35,7 +43,7 @@
        2. Creating Microservice or having Pods in Kubernetes are BulkHead pattern
     6. Deployment Stamp Pattern
        1. Creating a grouping of resources based on the requirements.
-       2. Dedicated tenant per DB can be hosted in a different regions to avoid latency.
+       2. Dedicated tenants per DB can be hosted in different regions to avoid latency.
 3. Data Management Pattern
     1. Cache aside pattern
        1. Load data in the cache to improve performance and avoid a round trip to DB.
