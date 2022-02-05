@@ -7,8 +7,13 @@
        1. Helper Service on-behalf of application to send request 
        2. Commonly used for Used monitoring, routing, logging, security 
        3. It Works as a Proxy. There could be a scenario that we have a legacy application that doesn't want to upgrade it but the requirement to interact with remote service. In that case, a new application can be built to interact with remote service which can be hosted in the same environment as legacy applications, and legacy applications can interact with requests and responses.
+       5. Scenarios
+          1. Multiple applications running in the same host requires common functionalities like Logging, Routing to individual applications or Circuit breaker pattern.
+          2. Legacy application doesn't support a lot of change and having an ambassador pattern can take care of this.
+          3. New team doesn't want to break anything on the Legacy Application but they can extend the functionality.
        4. Disadvantage 
           1. Network latency
+          2. Need to have a highly scalable proxy as requests will route through this and we don't want any bottleneck. 
     2. Anti-corruption Layer systems 
        1. Communicate multiple systems using this layer, irespective of technology is used
        2. Good for if there any future migration plan any systems
