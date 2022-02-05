@@ -60,9 +60,14 @@
     7. Choreography Pattern
        1. Having multiple services then central service to do all the tasks e.g. Microservices architecture will have container orchestrator to do all jobs like deployment, routing, etc.
        2. In some of the scenarios, You may introduce many services in the future and the orchestrator needs to know all the services so the solution for this replaces the Orchestrator with Messaging architecture like service bus so received service will have a responsibility to do the job. 
-       3. Rear scenario to replace orchestrator in Microservices   
-        
-    7. Deployment Stamp Pattern
+       3. Rear scenario to replace orchestrator in Microservices  
+   8. Circuit Breaker Pattern
+       1. This pattern will make sure your system is highly available.
+       2. One of the endpoints is not available for a specific time e.g. CPU usage is higher to a specific node in Microservice then the request can route to another node.
+       3. This pattern also follows the retry pattern and health endpoint monitoring pattern.
+       4. Scenarios
+          1. Reverse proxy like nginx or traefik will use circuit breaker pattern so that it will check if API is available to serve the request and it can retry it n number time after a specific duration. It can check the CPU usage node is high by using a health endpoint monitoring pattern.      
+    8. Deployment Stamp Pattern
        1. Creating a grouping of resources based on the requirements.
        2. Dedicated tenants per DB can be hosted in different regions to avoid latency.
 3. Data Management Pattern
