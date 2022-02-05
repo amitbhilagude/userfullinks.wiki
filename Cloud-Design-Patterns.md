@@ -85,3 +85,9 @@
     1. This pattern is used to have different models created to perform read and write operations for many reasons e.g. Security, performance etc.
     2. e.g. This is used for Panda where you raise command to write into AAA but Read through Graph API.
 13. SAGA Pattern
+14. Competing Consumers Pattern
+    1. This pattern is used to manage the concurrent requests and to avoid a single receiver which may create a bottleneck in pick load.
+    2. This pattern is similar to the load balancer in front of Microservices in scenarios like AKS but it is good for Event-driven and monolith architecture
+    3. You can have a service bus instead of the load balancer and install multiple receivers so that anyone will pick that message.
+    
+    
