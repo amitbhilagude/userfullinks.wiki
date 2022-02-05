@@ -52,12 +52,15 @@
           1. Additional overhead of managing additional resources like connection pool for DB however it is a good option for Kubernetes.
     6. Cache-Aside Pattern
        1. Load data on-demand on cache from the data store. 
-       2. Scenerios
+       2. Scenarios
           1. Introducing Redis cache to avoid roundtrip with DB
        3. Issues and considerations
           1. Data consistency. How to do make sure data in the cache is consistent in DB and cache.
           2. MAS scenario in a project where a change in role doesn't reflect.
-           
+    7. Choreography Pattern
+       1. Having multiple services then central service to do all the tasks e.g. Microservices architecture will have container orchestrator to do all jobs like deployment, routing, etc.
+       2. In some of the scenarios, You may introduce many services in the future and the orchestrator needs to know all the services so the solution for this replaces the Orchestrator with Messaging architecture like service bus so received service will have a responsibility to do the job. 
+       3. Rear scenario to replace orchestrator in Microservices   
         
     7. Deployment Stamp Pattern
        1. Creating a grouping of resources based on the requirements.
