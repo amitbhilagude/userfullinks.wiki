@@ -74,6 +74,14 @@
         4. Issues and considerations
            1. Additional storage
            2. Need to delete file from storage to grow it more
+    10. Compensating transaction Pattern
+        1. This pattern is used to keep the consistency in multiple databases by creating event to another DB when one DB is updated.
+        2. This pattern is not preferable as this will become more complex when you will have a rollback when any one DB update is failed. 
+        3. Design system to avoid such pattern.
+        4. Issues and considerations
+            1. Need to maintain original state which can be used to update for rollback scenario.
+            2. Concurrency needs to be considered here if the same record gets updated by another transaction. Keep short term lock until transaction is updated is multiple databases.
+         
         
           
              
