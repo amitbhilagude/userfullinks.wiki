@@ -77,13 +77,24 @@
     3. Design system to avoid such pattern.
     4. Issues and considerations
         1. Need to maintain original state which can be used to update for rollback scenario.
-        2. Concurrency needs to be considered here if the same record gets updated by another transaction. Keep short term lock until transaction is updated is multiple databases.
+        2. Concurrency needs to be considered here if the same record gets updated by another transaction. Keep short term lock until transaction is updated in multiple databases.
 11. Deployment Stamp Pattern
     1. Creating a grouping of resources based on the requirements.
     2. Dedicated tenants per DB can be hosted in different regions to avoid latency.
-12. CQRS Pattern (Command and Query Responsibility Segrations Pattern)
+12. CQRS Pattern (Command and Query Responsibility Segregation Pattern)
     1. This pattern is used to have different models created to perform read and write operations for many reasons e.g. Security, performance etc.
     2. e.g. This is used for Panda where you raise command to write into AAA but Read through Graph API.
+    3. Common approach for this is written operations are done using command and read can directly get approach.
+    4. Scenario: 
+       1. You may have a lot of reads and few writes and option scale read API based on load
+       2. You have to write operations to do on-behalf so that you can do raise the command for writing it.
+       3. Separating and DTOs models for reading and write.
+    5. Issues and considerations
+       1. Multiple models for a single ORM tool.
+       2. Need to make sure new properties are updated in both places.
+  
+
+    
 13. SAGA Pattern
 14. Competing Consumers Pattern
     1. This pattern is used to manage the concurrent requests and to avoid a single receiver which may create a bottleneck in pick load.
