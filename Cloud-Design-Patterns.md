@@ -38,6 +38,14 @@
     4. Backend for the front end pattern
        1. Create separate backend services which are consumed by any front end application
        2. Backend service is consumed by Mobile or Web applications.
+       3. Scenarios:
+           1. Require web application and Mobile native app both need to have backend service requirement. Either create dedicated service per app or have a common service. The decision will be based on interfaces required to consume this e.g. Mobile may need to have different endpoints with low data 
+       4. Issues and considerations
+           1. Two different services will create duplications and additional maintainability. 
+           2. Decisions should be based on Teams, Interfaces required etc.
+          
+           
+         
     5. Bulkhead Pattern
        1. Isolate the services so that one service will fail, it will not impact the other services.
        2. Creating Microservice or having Pods in Kubernetes are BulkHead pattern
