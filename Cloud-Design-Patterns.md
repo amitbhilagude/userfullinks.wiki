@@ -42,10 +42,7 @@
            1. Require web application and Mobile native app both need to have backend service requirement. Either create dedicated service per app or have a common service. The decision will be based on interfaces required to consume this e.g. Mobile may need to have different endpoints with low data 
        4. Issues and considerations
            1. Two different services will create duplications and additional maintainability. 
-           2. Decisions should be based on Teams, Interfaces required etc.
-          
-           
-         
+           2. Decisions should be based on Teams, Interfaces required etc         
     5. Bulkhead Pattern
        1. Isolate the services so that one service will fail, it will not impact the other services.
        2. Scenarios: 
@@ -53,7 +50,16 @@
           2. Services will have a dedicated connection pool for DBs.
        3. Issues and considerations
           1. Additional overhead of managing additional resources like connection pool for DB however it is a good option for Kubernetes.
-    6. Deployment Stamp Pattern
+    6. Cache-Aside Pattern
+       1. Load data on-demand on cache from the data store. 
+       2. Scenerios
+          1. Introducing Redis cache to avoid roundtrip with DB
+       3. Issues and considerations
+          1. Data consistency. How to do make sure data in the cache is consistent in DB and cache.
+          2. MAS scenario in a project where a change in role doesn't reflect.
+           
+        
+    7. Deployment Stamp Pattern
        1. Creating a grouping of resources based on the requirements.
        2. Dedicated tenants per DB can be hosted in different regions to avoid latency.
 3. Data Management Pattern
