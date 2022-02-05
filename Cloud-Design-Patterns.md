@@ -2,98 +2,86 @@
     1. Data Management
     2. Design and Implementations
     3. Messaging
-2. Design and Implementation
-    1. Ambassador Pattern
-       1. Helper Service on-behalf of application to send request 
-       2. Commonly used for Used monitoring, routing, logging, security 
-       3. It Works as a Proxy. There could be a scenario that we have a legacy application that doesn't want to upgrade it but the requirement to interact with remote service. In that case, a new application can be built to interact with remote service which can be hosted in the same environment as legacy applications, and legacy applications can interact with requests and responses.
-       5. Scenarios
-          1. Multiple applications running in the same host requires common functionalities like Logging, Routing to individual applications or Circuit breaker pattern.
-          2. Legacy application doesn't support a lot of change and having an ambassador pattern can take care of this.
-          3. New team doesn't want to break anything on the Legacy Application but they can extend the functionality.
+2. Ambassador Pattern
+    1. Helper Service on-behalf of application to send request 
+    2. Commonly used for Used monitoring, routing, logging, security 
+    3. It Works as a Proxy. There could be a scenario that we have a legacy application that doesn't want to upgrade it but the requirement to interact with remote service. In that case, a new application can be built to interact with remote service which can be hosted in the same environment as legacy applications, and legacy applications can interact with requests and responses.
+    4. Scenarios
+       1. Multiple applications running in the same host requires common functionalities like Logging, Routing to individual applications or Circuit breaker pattern.
+       2. Legacy application doesn't support a lot of change and having an ambassador pattern can take care of this.
+       3. New team doesn't want to break anything on the Legacy Application but they can extend the functionality.
        4. Disadvantage 
           1. Network latency
           2. Need to have a highly scalable proxy as requests will route through this and we don't want any bottleneck. 
-    2. Anti-corruption Layer systems 
-       1. Anti-corruption layer is like introducing an Adapter or facade pattern in two systems.
-       2. Scenario
-          1. One system is built in the latest technology stack and Another system is a legacy system and both need to communicate.
-          2. Communications between the system are not the same way and you need a layer that can translate the request with the appropriate form before forwarding this to the Another system.
-       3. Challenges
-          1. Introducing the Anti-corruption layer needs to consider high availability and maintainability.
-          2. Need to find out is it going to be permanent solution assuming the Legacy system will go away in the future.
-    
-    3. Asynchronous Request and response pattern
-       1. Client application sends an asynchronous request to the backend service and the backend service will give you a response back when it is ready.
-       2. Commonly used for a web application where the front application call APIs and gets the response of 202 accepted status and wait does the polling for status APIs.
-       3. This pattern is also uses messaging pattern where the client Application sends messages and wait to get the confirmation with the status endpoint. This is managed by Polling or a Two-way communication approach like Signal R.
-       4. Scenario:
-           1. Panda command and polling
-           2. Azure Resource Provisioning follows similar pattern.
-       5. Issues and consideration
-           1. API will return 202 accepted the response and get the location URL back for polling.
-           2. Polling retry needs to be considered well else the status endpoint will become chatty.
-           3. Polling status endpoint should return correct response e.g. 200 OK, 201 created or 204 Not content or 4xx for error content.
-
-    4. Backend for the front end pattern
-       1. Create separate backend services which are consumed by any front end application
-       2. Backend service is consumed by Mobile or Web applications.
-       3. Scenarios:
-           1. Require web application and Mobile native app both need to have backend service requirement. Either create dedicated service per app or have a common service. The decision will be based on interfaces required to consume this e.g. Mobile may need to have different endpoints with low data 
-       4. Issues and considerations
-           1. Two different services will create duplications and additional maintainability. 
-           2. Decisions should be based on Teams, Interfaces required etc         
-    5. Bulkhead Pattern
-       1. Isolate the services so that one service will fail, it will not impact the other services.
-       2. Scenarios: 
-          1. Creating Microservice or having Pods in Kubernetes each pod will have own CPU and memory and it will not impact other Pods.
-          2. Services will have a dedicated connection pool for DBs.
-       3. Issues and considerations
-          1. Additional overhead of managing additional resources like connection pool for DB however it is a good option for Kubernetes.
-    6. Cache-Aside Pattern
-       1. Load data on-demand on cache from the data store. 
-       2. Scenarios
-          1. Introducing Redis cache to avoid roundtrip with DB
-       3. Issues and considerations
-          1. Data consistency. How to do make sure data in the cache is consistent in DB and cache.
-          2. MAS scenario in a project where a change in role doesn't reflect.
-    7. Choreography Pattern
-       1. Having multiple services then central service to do all the tasks e.g. Microservices architecture will have container orchestrator to do all jobs like deployment, routing, etc.
-       2. In some of the scenarios, You may introduce many services in the future and the orchestrator needs to know all the services so the solution for this replaces the Orchestrator with Messaging architecture like service bus so received service will have a responsibility to do the job. 
-       3. Rear scenario to replace orchestrator in Microservices  
-   8. Circuit Breaker Pattern
-       1. This pattern will make sure your system is highly available.
-       2. One of the endpoints is not available for a specific time e.g. CPU usage is higher to a specific node in Microservice then the request can route to another node.
-       3. This pattern also follows the retry pattern and health endpoint monitoring pattern.
-       4. Scenarios
-          1. Reverse proxy like nginx or traefik or Load balancer will use circuit breaker pattern so that it will check if API is available to serve the request and it can retry it n number time after a specific duration. It can check the CPU usage node is high by using a health endpoint monitoring pattern.
-    9. Claim check pattern
-        1. Send big-size messages e.g. File into messaging architecture like service bus which has limitations to sending messages.
-        2. Service bus: 256 kB - 1 MB, Event grid - 64 KB, Event Hub 256 KB- 1 MB.
-        3. Split the message this is one option or if it is binary file upload it into storage and send the URL of storage as a claim.
-        4. Issues and considerations
-           1. Additional storage
-           2. Need to delete file from storage to grow it more
-    10. Compensating transaction Pattern
-        1. This pattern is used to keep the consistency in multiple databases by creating event to another DB when one DB is updated.
-        2. This pattern is not preferable as this will become more complex when you will have a rollback when any one DB update is failed. 
-        3. Design system to avoid such pattern.
-        4. Issues and considerations
-            1. Need to maintain original state which can be used to update for rollback scenario.
-            2. Concurrency needs to be considered here if the same record gets updated by another transaction. Keep short term lock until transaction is updated is multiple databases.
-         
-        
-          
-             
-    8. Deployment Stamp Pattern
-       1. Creating a grouping of resources based on the requirements.
-       2. Dedicated tenants per DB can be hosted in different regions to avoid latency.
-3. Data Management Pattern
-    1. Cache aside pattern
-       1. Load data in the cache to improve performance and avoid a round trip to DB.
-    2. CQRS Pattern (Command and Query Responsibility Pattern)
-       1. This pattern is used to have different models created to perform read and write operations for many reasons e.g. Security, performance etc.
-       2. e.g. This is used for Panda where you raise command to write into AAA but Read through Graph API.
-    
-         
-        8. SAGA Pattern
+3. Anti-corruption Layer systems 
+    1. Anti-corruption layer is like introducing an Adapter or facade pattern in two systems.
+    2. Scenario
+       1. One system is built in the latest technology stack and Another system is a legacy system and both need to communicate.
+       2. Communications between the system are not the same way and you need a layer that can translate the request with the appropriate form before forwarding this to the Another system.
+    3. Challenges
+       1. Introducing the Anti-corruption layer needs to consider high availability and maintainability.
+       2. Need to find out is it going to be permanent solution assuming the Legacy system will go away in the future.
+4. Asynchronous Request and response pattern
+    1. Client application sends an asynchronous request to the backend service and the backend service will give you a response back when it is ready.
+    2. Commonly used for a web application where the front application call APIs and gets the response of 202 accepted status and wait does the polling for status APIs.
+    3. This pattern is also uses messaging pattern where the client Application sends messages and wait to get the confirmation with the status endpoint. This is managed by Polling or a Two-way communication approach like Signal R.
+   4. Scenario:
+        1. Panda command and polling
+        2. Azure Resource Provisioning follows a similar pattern.
+   5. Issues and consideration
+        1. API will return 202 accepted the response and get the location URL back for polling.
+        2. Polling retry needs to be considered well else the status endpoint will become chatty.
+        3. Polling status endpoint should return correct response e.g. 200 OK, 201 created or 204 Not content or 4xx for error content.
+4. Backends for the front ends pattern
+   1. Create separate backend services which are consumed by any front end application
+   2. Backend service is consumed by Mobile or Web applications.
+   3. Scenarios:
+       1. Require web application and Mobile native app both need to have backend service requirement. Either create dedicated service per app or have a common service. The decision will be based on interfaces required to consume this e.g. Mobile may need to have different endpoints with low data 
+   4. Issues and considerations
+       1. Two different services will create duplications and additional maintainability. 
+       2. Decisions should be based on Teams, Interfaces required etc         
+5. Bulkhead Pattern
+   1. Isolate the services so that one service will fail, it will not impact the other services.
+   2. Scenarios: 
+       1. Creating Microservice or having Pods in Kubernetes each pod will have own CPU and memory and it will not impact other Pods.
+       2. Services will have a dedicated connection pool for DBs.
+   3. Issues and considerations
+       1. Additional overhead of managing additional resources like connection pool for DB however it is a good option for Kubernetes.
+6. Cache-Aside Pattern
+   1. Load data on-demand on cache from the data store. 
+   2. Scenarios
+       1. Introducing Redis cache to avoid roundtrip with DB
+   3. Issues and considerations
+       1. Data consistency. How to do make sure data in the cache is consistent in DB and cache.
+       2. MAS scenario in a project where a change in role doesn't reflect.
+7. Choreography Pattern
+   1. Having multiple services then central service to do all the tasks e.g. Microservices architecture will have container orchestrator to do all jobs like deployment, routing, etc.
+   2. In some of the scenarios, You may introduce many services in the future and the orchestrator needs to know all the services so the solution for this replaces the Orchestrator with Messaging architecture like service bus so received service will have a responsibility to do the job. 
+   3. Rear scenario to replace orchestrator in Microservices  
+8. Circuit Breaker Pattern
+   1. This pattern will make sure your system is highly available.
+   2. One of the endpoints is not available for a specific time e.g. CPU usage is higher to a specific node in Microservice then the request can route to another node.
+   3. This pattern also follows the retry pattern and health endpoint monitoring pattern.
+   4. Scenarios
+       1. Reverse proxy like nginx or traefik or Load balancer will use circuit breaker pattern so that it will check if API is available to serve the request and it can retry it n number time after a specific duration. It can check the CPU usage node is high by using a health endpoint monitoring pattern.
+9. Claim check pattern
+    1. Send big-size messages e.g. File into messaging architecture like service bus which has limitations to sending messages.
+    2. Service bus: 256 kB - 1 MB, Event grid - 64 KB, Event Hub 256 KB- 1 MB.
+    3. Split the message this is one option or if it is binary file upload it into storage and send the URL of storage as a claim.
+    4. Issues and considerations
+        1. Additional storage
+        2. Need to delete file from storage to grow it more
+10. Compensating transaction Pattern
+    1. This pattern is used to keep the consistency in multiple databases by creating event to another DB when one DB is updated.
+    2. This pattern is not preferable as this will become more complex when you will have a rollback when any one DB update is failed. 
+    3. Design system to avoid such pattern.
+    4. Issues and considerations
+        1. Need to maintain original state which can be used to update for rollback scenario.
+        2. Concurrency needs to be considered here if the same record gets updated by another transaction. Keep short term lock until transaction is updated is multiple databases.
+11. Deployment Stamp Pattern
+    1. Creating a grouping of resources based on the requirements.
+    2. Dedicated tenants per DB can be hosted in different regions to avoid latency.
+12. CQRS Pattern (Command and Query Responsibility Pattern)
+    1. This pattern is used to have different models created to perform read and write operations for many reasons e.g. Security, performance etc.
+    2. e.g. This is used for Panda where you raise command to write into AAA but Read through Graph API.
+13. SAGA Pattern
