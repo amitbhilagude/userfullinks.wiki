@@ -14,4 +14,4 @@
 4. Server error message(5XX)
    1. 500 Internal server error
    2. 503 Service unavailable
-   3. 404 Gateway timeout
+   3. 504 Gateway timeout
