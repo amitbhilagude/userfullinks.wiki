@@ -23,6 +23,9 @@ https://docs.microsoft.com/en-us/dotnet/standard/analyzers/portability-analyzer
     6. Fault Injection:
          1. Introduce fault to the infrastructure and service. Test it if the application behaves as expected.
     7. Security Testing/Pen Testing/Ethical hacking
+7. Edge Computing
+    1. Edge is a strategy to extend a uniform environment all the way from the core data center to physical locations near users and data.
+    2. Just as a hybrid cloud strategy allows organizations to run the same workloads both in their own data centers and on public cloud infrastructure.
          
 
          
