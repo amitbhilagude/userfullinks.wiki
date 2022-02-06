@@ -116,6 +116,11 @@
      1. This pattern is used to store the configuration in the external store so that the application picks this runtime.
      2. Scenario
          1. Multiple applications using one common service URL and maintain as part of app settings. Changing this URL needs to redeploy all apps. use of Azure offerings like Azure App Configuration which supports key-value pair or external storage like Blob.
+18. Federated Identity Pattern
+     1. Delegate authenticating mechanism to external identity Provider instead of Application responsibilities.
+     2. This will allow having SSO experience for multiple applications.
+     3. Issues and Considerations
+         1. Single point of failure if it didn't scale well.
 
     
     
