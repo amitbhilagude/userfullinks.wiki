@@ -112,6 +112,10 @@
     3. Issues and considerations
         1. May cause delays in the time event published and queried before that.
         2. Massive events that get created and generated may have challenges to aggregate them. create a snapshot for a specific time range and replay another event with the latest information e.g seat availability that will request aggregations.
+17. External Configuration Pattern
+     1. This pattern is used to store the configuration in the external store so that the application picks this runtime.
+     2. Scenario
+         1. Multiple applications using one common service URL and maintain as part of app settings. Changing this URL needs to redeploy all apps. use of Azure offerings like Azure App Configuration which supports key-value pair or external storage like Blob.
 
     
     
