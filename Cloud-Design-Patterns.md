@@ -95,14 +95,16 @@
        3. Separating and DTOs models for reading and writing.
     5. Issues and considerations
        1. Multiple models for a single ORM tool.
-       2. Need to make sure new properties are updated in both places.
-  
-
-    
-13. SAGA Pattern
-14. Competing Consumers Pattern
+       2. Need to make sure new properties are updated in both places.   
+13. Competing Consumers Pattern
     1. This pattern is used to manage the concurrent requests and to avoid a single receiver which may create a bottleneck in pick load.
     2. This pattern is similar to the load balancer in front of Microservices in scenarios like AKS but it is good for Event-driven and monolith architecture
     3. You can have a service bus instead of the load balancer and install multiple receivers so that anyone will pick that message.
+14. SAGA Pattern
+15. Edge Workload Configurations Pattern
+    1. This pattern is used to manage the configuration at edge locations assuming you will have multiple edge locations and it is hard to manage the consistency in the configurations.
+    2. In this scenario, All configurations are maintained cloud and deployed using CI-CD pipelines.
+    3. It will have an auditing mechanism that is stored at the edge locations.
+
     
     
