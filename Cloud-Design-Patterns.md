@@ -105,6 +105,13 @@
     1. This pattern is used to manage the configuration at edge locations assuming you will have multiple edge locations and it is hard to manage the consistency in the configurations.
     2. In this scenario, All configurations are maintained cloud and deployed using CI-CD pipelines.
     3. It will have an auditing mechanism that is stored at the edge locations.
+16. Event Store pattern
+    1. This pattern is used to avoid the concurrency for a single record.
+    2. Scenario
+        1. e-commerce ticket booking system has a ticket availability count stored in DB as it needs to be incremented or decremented based on Tickets booked or canceled. Challenge with this when there is massive request on last day of booking there would be issue to update the record. Solution for this creates an immutable event for every action and stores that as a single record e.g. Record with booking canceled and Record with Booking done. To show the ticket available count actual query will be done on the event then do the aggregation to show the count. In this way, we are avoiding a single record to be updated.
+   3. Issues and considerations
+        1. May cause delays in the time event published and queried before that.
+        2. Massive events that get created and generated may have challenges to aggregate them. create a snapshot for a specific time range and replay another event with the latest information e.g seat availability that will request aggregations.
 
     
     
