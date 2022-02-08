@@ -163,7 +163,9 @@
      1. Set the priority of the message so that it will enqueue first. By default, there is no offering Azure e.g. Service bus will guarantee that FIFO pattern, however, there are solutions to achieve this.
       1. Service bus with Topics and subscriptions pattern. Message can have a custom filter with values like High and low. Subscription will have a filter based on this. This will filter messages and high priority messages will send to the appropriate subscription
       2. Multiple service buses and high-priority messages can send to the specific service bus.
-      3. Use of data structure like Max heap where high priority message on top. It needs to have in-memory messsages.
+      3. Use of data structure like Max heap where high priority message on top. It needs to have in-memory messages.
+29. Publisher-subscriber Pattern.
+30. Request-Reply pattern for messaging
  
 
      
