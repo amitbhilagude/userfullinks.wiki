@@ -121,6 +121,18 @@
      2. This will allow having SSO experience for multiple applications.
      3. Issues and Considerations
          1. Single point of failure if it didn't scale well.
+19. Gatekeeper Pattern
+     1. Host service in front of every service to sanitize requests before sending them back to the backend service.
+     2. This will act as a firewall.
+     3. Issues and consideration
+         1. Needs to be a highly available or scalable system.
+20. Gateway aggregations
+     1. This pattern is used when you need to call multiple backend services and need to have aggregated responses to the client.
+     2. Introducing Gateway as another service that will take care of routing requests to the backend service and aggregate the result and send it back to the client.
+     3. Issues and considerations
+         1. It needs to be highly scalable. Alternate options are the use of bulkhead pattern which will create multiple gateway aggregation services
+         2. It needs to have a retry and timeout mechanism to make sure backend service is available
+         3. Have the option to partial data in the response when one of the services is not available.
 
     
     
