@@ -148,7 +148,10 @@
       4. Exposing end-point also need security consideration so that it is not public can be protected from attacks e.g. IP restrictions or security with Key etc. 
 25. Index Table Pattern
      1. Create another index table for the secondary key if it is also frequently used.
-     2. It require schema designed planned well to avoid duplication of record and make sure we follow DB normalisations.
+     2. It requires schema designed planned well to avoid duplication of record and make sure we follow DB normalisations.
+26. Leader Election Pattern
+     1. Select a leader who will coordinate with all in-parallel tasks.
+     2. Scenario: Multiple services working in parallel and using shared resources e.g. DB or variables etc. The leader(new service) will make sure to coordinate and decide the priority.
      
      
 
