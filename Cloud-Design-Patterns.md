@@ -155,6 +155,7 @@
 27. Materialised view
      1. Good option to improve the query performance.
      2. Scenario: Require query from multiple Tables which can be created as Materialised view aggregates of all tables and required columns. The query will be executed against the view only. 
+     3. MAS caching uses caching aside pattern which has data from AAA and cosmos.
      3. Challange and considerations
          1. Need to update the view if any one of the tables get changed
          2. Expecting delay in data consistency between view and actual tables.
