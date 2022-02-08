@@ -136,6 +136,8 @@
 21. Gateway offloading
      1. Common service which is going to common tasks like SSL certificate for the services.
      2. Application gateway is one offering that can act as Gateway offloading as it does SSL offloading. If you using the PaaS offering then the certificate can be uploaded there and redirect requests to the app service. If any other service within vNet then SSL termination can be done here.
+22. Gateway Routing Pattern
+     1. Use a gateway to route the request like Application gateway or nginx.
 
 
     
