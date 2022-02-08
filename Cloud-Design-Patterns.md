@@ -138,6 +138,9 @@
      2. Application gateway is one offering that can act as Gateway offloading as it does SSL offloading. If you using the PaaS offering then the certificate can be uploaded there and redirect requests to the app service. If any other service within vNet then SSL termination can be done here.
 22. Gateway Routing Pattern
      1. Use a gateway to route the request like Application gateway or nginx.
+23. Geode Pattern
+     1. Geode(GEOgraphical noDE) pattern is geo-replication of service or DB to avoid latency
+     2. Cosmos DB, Having services in each region using Deployment stamp pattern.
 
 
     
