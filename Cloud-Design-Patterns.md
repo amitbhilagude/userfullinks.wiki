@@ -133,6 +133,10 @@
          1. It needs to be highly scalable. Alternate options are the use of bulkhead pattern which will create multiple gateway aggregation services
          2. It needs to have a retry and timeout mechanism to make sure backend service is available
          3. Have the option to partial data in the response when one of the services is not available.
+21. Gateway offloading
+     1. Common service which is going to common tasks like SSL certificate for the services.
+     2. Application gateway is one offering that can act as Gateway offloading as it does SSL offloading. If you using the PaaS offering then the certificate can be uploaded there and redirect requests to the app service. If any other service within vNet then SSL termination can be done here.
+
 
     
     
