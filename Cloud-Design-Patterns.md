@@ -141,6 +141,16 @@
 23. Geode Pattern
      1. Geode(GEOgraphical noDE) pattern is geo-replication of service or DB to avoid latency
      2. Cosmos DB, Having services in each region using Deployment stamp pattern.
+24. Health endpoint Monitoring
+      1. Checking the service or database availability at regular intervals and retry it n-times of time before it reports that it is unavailable.
+      2. E.g. Application gateway and Load balancer use the health probes.
+      3. .Net middleware also supports /health endpoint which can be used for a health check.
+      4. Exposing end-point also need security consideration so that it is not public can be protected from attacks e.g. IP restrictions or security with Key etc. 
+25. Index Table Pattern
+     1. Create another index table for the secondary key if it is also frequently used.
+     2. It require schema designed planned well to avoid duplication of record and make sure we follow DB normalisations.
+     
+     
 
 
     
