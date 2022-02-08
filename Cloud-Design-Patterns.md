@@ -166,6 +166,9 @@
       3. Use of data structure like Max heap where high priority message on top. It needs to have in-memory messages.
 29. Publisher-subscriber Pattern.
 30. Request-Reply pattern for messaging
+31. Queue based load leveling pattern
+       1. Concurrent requests will en queue into a queue that has a single consumer. 
+       2. It will act as a buffer to handle concurrency.
  
 
      
