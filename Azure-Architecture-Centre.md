@@ -16,11 +16,10 @@
           1. .Net based application with more integration or with or without container choose Service Fabric
           2. Container Application then AKS
           3. Low code with serverless then choose FaaS.
-       3. Traditional Web-Based application and SPA choice
-          1. Traditional Web-Based have most of the logic at the server-side. SPA has some logic at the Browser level and Run back end API.
-          2. Options for SPA are Front-end technology frameworks like Angular, React, Vue, and Microsoft Framework like Blazor.
-          3. Blazor allows you to write C# code for UI without any knowledge of front-end technologies
-          
+       3. Web Application Choice
+          1. Traditional Web-Based have most of the logic at the server-side. 
+          2. SPA has some logic at the Browser level and Run back end API. Front-end technology frameworks like Angular, React, Vue, and Microsoft Framework like Blazor.
+          3. Blazor App allows you to write C# code for UI without any knowledge of front-end technologies      
     2. Choose Data Store
        1. https://docs.microsoft.com/en-us/azure/architecture/guide/technology-choices/data-store-overview
     3. Choose Messaging Service
