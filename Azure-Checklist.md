@@ -1,22 +1,29 @@
-1. Concept or Pluralsight Video
-2. Go to Azure Architecture Center https://docs.microsoft.com/en-us/azure/architecture/browse/
-3. Check existing solution ideas on architecture site. 
-   https://docs.microsoft.com/en-us/azure/architecture/architectures/index
-4. Look at the architecture style during design consideration
-   https://docs.microsoft.com/en-us/azure/architecture/guide/architecture-styles/
-5. Consider below Design principle for scalablity, Resilency and soluton management
-   https://docs.microsoft.com/en-us/azure/architecture/guide/design-principles/
-6. Check service comparison here
-   https://docs.microsoft.com/en-us/azure/architecture/guide/technology-choices/compute-decision-tree
-7. Go through all best practices for required service
-    https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design
-8. Performance Testing scenerios
-   https://docs.microsoft.com/en-us/azure/architecture/performance/
-9. Go through Azure Well Architecture Framework
-   https://docs.microsoft.com/en-us/azure/architecture/framework/
-10. Look for Cloud esign pattern needed to build solutions
-    https://docs.microsoft.com/en-us/azure/architecture/patterns/
-11. Check more solution ideas here
-    https://docs.microsoft.com/en-us/azure/architecture/solution-ideas/articles/application-integration-using-event-grid
-12. Cloud Adaption framework
-    https://docs.microsoft.com/en-us/azure/cloud-adoption-framework/
+1. Choose Architecture Style
+    1. N-Tier
+    2. Microservices
+    3. Event-driven 
+    4. Web-Queue-Worker
+    5. Big Compute
+    6. Big Data 
+2. Technology Choices
+    1. Choose Compute Technology
+       1. https://docs.microsoft.com/en-us/azure/architecture/guide/technology-choices/compute-decision-tree
+    2. Choose Data Store
+       1. https://docs.microsoft.com/en-us/azure/architecture/guide/technology-choices/data-store-overview
+    3. Choose Messaging Service
+       1. https://docs.microsoft.com/en-us/azure/architecture/guide/technology-choices/messaging
+3. Design Architecture
+    1. Refer reference architecture
+      1. https://docs.microsoft.com/en-us/azure/architecture/browse/?filter=reference-architecture
+4. Design Principles
+    1. 10 Design principles to make application scalable, resilient, and Manageable
+      1. https://docs.microsoft.com/en-us/azure/architecture/guide/design-principles/
+5. Cloud Design Patterns
+    1. https://github.com/amitbhilagude/userfullinks/wiki/Cloud-Design-Patterns
+6. Best Practices
+    1. https://docs.microsoft.com/en-us/azure/architecture/best-practices/index-best-practices
+7. Security Best Practices
+    1. https://docs.microsoft.com/en-us/security/compass/applications-services
+8. Quality Pillars
+    1. Pillars in Microsoft Well-Architected Framework
+    2. https://github.com/amitbhilagude/userfullinks/wiki/AZ-305-:-Build-great-solutions-with-the-Microsoft-Azure-Well-Architected-Framework
