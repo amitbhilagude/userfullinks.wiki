@@ -3,6 +3,8 @@
     2. Microservices
     3. Event-driven 
     4. Web-Queue-Worker
+       1. Patten when we would like to do some long-running job and Web app either needs notification later or not required at all. 
+       2. This pattern example is App service->Message Queue->Azure Function. Notification can be done using email or a polling mechanism.
     5. Big Compute
     6. Big Data 
 2. Technology Choices
