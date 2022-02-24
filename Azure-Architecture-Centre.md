@@ -10,7 +10,7 @@
     6. Big Compute
        1. Big compute is to do a lot of parallel tasks which has lots of computations. Big data also uses big compute some times. 
 2. Technology Choices
-    1. Choose Compute Technology
+    1. Choose Compute Technology(Compute stands for Hosting models for applications)
        1. https://docs.microsoft.com/en-us/azure/architecture/guide/technology-choices/compute-decision-tree
     2. Choose Data Store
        1. https://docs.microsoft.com/en-us/azure/architecture/guide/technology-choices/data-store-overview
