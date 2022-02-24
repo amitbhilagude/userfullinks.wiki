@@ -5,8 +5,10 @@
     4. Web-Queue-Worker
        1. Patten when we would like to do some long-running job and Web app either needs notification later or not required at all. 
        2. This pattern example is App service->Message Queue->Azure Function. Notification can be done using email or a polling mechanism.
-    5. Big Compute
-    6. Big Data 
+    5. Big Data
+       1. Used for data ingestion, Transformations, and Reporting. All analytics pipelines are parts of Big Data design pattern.
+    6. Big Compute
+       1. Big compute is to do a lot of parallel tasks which has lots of computations. Big data also uses big compute some times. 
 2. Technology Choices
     1. Choose Compute Technology
        1. https://docs.microsoft.com/en-us/azure/architecture/guide/technology-choices/compute-decision-tree
