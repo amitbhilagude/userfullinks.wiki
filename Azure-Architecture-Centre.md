@@ -43,6 +43,7 @@
             3. Federated Authentication system: External system which interacts with on-Prem for authentication. Azure AD route to the Federated auth system.
      4. Choose Storage Options
          1. Disks required for VMs - Azure Managed Disk
+            1. Types of Disks and ordered with Max throughput and I\O operations to low: Ultra, Premium SSD(solid-state drives), Standard SSD, Standard HDD(hard disk drives)
          2. Store Images, Documents, and Other media files - Blob Storage
          3. Store VM Logs, Application Logs, Azure Monitor Logs - Blob Storage. Then logs analytics or Azure Monitor can query these logs.
          4. Backups of Databases like SQL - Blob Storage
