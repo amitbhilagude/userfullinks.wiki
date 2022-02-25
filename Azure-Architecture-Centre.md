@@ -81,15 +81,15 @@
        9. Database scenarios:
           1. https://docs.microsoft.com/en-us/azure/architecture/data-guide/relational-data/online-analytical-processing
        10. Data Transfer to and From Azure Options
-          1. Physical Transfer
-             1. Azure Import/export Service: to import\Export data to Physical Hard Disk and ship Physical Hard disk to Azure Datacenter.
-             2. Azure Data box: Microsoft provided device so no additional Hard disk is required.
+           1. Physical Transfer
+              1. Azure Import/export Service: to import\Export data to Physical Hard Disk and ship Physical Hard disk to Azure Datacenter.
+              2. Azure Data box: Microsoft provided device so no additional Hard disk is required.
            2. Command-line tools
-             1. Azure CLI: Upload into Azure Storage
-             2. Az Copy: Windows or Linux tool to copy over Azure Storage from machine
-             3. Powershell
-             4. Adl copy: Blob to Data Lake
-             5. Polybase: Copy to relation DB like SQL Server
+              1. Azure CLI: Upload into Azure Storage
+              2. Az Copy: Windows or Linux tool to copy over Azure Storage from machine
+              3. Powershell
+              4. Adl copy: Blob to Data Lake
+              5. Polybase: Copy to relation DB like SQL Server
     3. Choose Analytical Option
         1. Analytical store and services options
              1. Azure Synapse Analytics: is upgraded version SQL DW + ML +Power BI that integrates with ADLS + Data Bricks.
