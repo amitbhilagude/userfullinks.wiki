@@ -26,6 +26,7 @@
        1. Azure App Service: Good for Web applications and Web APIs in a container or native code
        2. Azure Container Instances: Good for scheduled operation with pay as go options
        3. AKS and Service fabric: Microservices architecture
+       4. Spring boot container: Good for Sprint Boot(Java-based Framework) for Microservices
          
     2. Choose Data Store
        1. https://docs.microsoft.com/en-us/azure/architecture/guide/technology-choices/data-store-overview
