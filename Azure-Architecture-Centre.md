@@ -11,7 +11,7 @@
        1. Big compute is to do a lot of parallel tasks which has lots of computations. Big data also uses big compute sometimes. 
 2. Technology Choices
     1. Choose Compute Technology(Compute stands for Hosting models for applications)
-       1. Comparision choose between all Azure Services https://docs.microsoft.com/en-us/azure/architecture/guide/technology-choices/compute-decision-tree
+       1. Comparision diagram to choose between all Azure Services https://docs.microsoft.com/en-us/azure/architecture/guide/technology-choices/compute-decision-tree
        2. Microservices Choice
           1. .Net based application with more integration or with or without container choose Service Fabric
           2. Container Application then AKS
@@ -21,7 +21,12 @@
           2. SPA has some logic at the Browser level and Run back end API. Front-end technology frameworks like Angular, React, Vue, and Microsoft Framework like Blazor.
           3. Blazor App allows you to write C# code for UI without any knowledge of front-end technologies 
        4. Multi-party computing
-           1. Especially used for Blockchain use cases when they are many organizations involved. (Need to explore more)     
+           1. Especially used for Blockchain use cases when they are many organizations involved. (Need to explore more)  
+    2. Choose Container Options
+       1. Azure App Service: Good for Web applications and Web APIs in a container or native code
+       2. Azure Container Instances: Good for scheduled operation with pay as go options
+       3. AKS and Service fabric: Microservices architecture
+         
     2. Choose Data Store
        1. https://docs.microsoft.com/en-us/azure/architecture/guide/technology-choices/data-store-overview
     3. Choose Messaging Service
