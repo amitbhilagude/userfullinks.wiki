@@ -49,6 +49,8 @@
          5. Analytics Data - Azure Data Lake Storage Gen V2
          6. Replacement of on-Prem file share with support of SMTP or Server Message Block(SMB) or Https Protocol or Network File System(NFS)- Azure Files(Gives similar functionalities like Files explorer). There is an additional option called Azure Net App Files which is used for SAP stores with a high workload.
          7. Hybrid Cloud Storage for high-performance and accessible in on-Prem: Avere vFXT for Azure
+         8. Syncing large data from the on-prem cloud with archiving mechanism - Azure Data Box Gateway along with Azure Stack edge.
+         9. Syncing of On-Prem files to Azure Files - Azure File Sync
     2. Choose Data Store
        1. https://docs.microsoft.com/en-us/azure/architecture/guide/technology-choices/data-store-overview
     3. Choose Messaging Service
