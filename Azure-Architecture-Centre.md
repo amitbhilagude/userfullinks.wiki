@@ -53,7 +53,33 @@
          8. Syncing large data from the on-prem cloud with archiving mechanism - Azure Data Box Gateway along with Azure Stack edge.
          9. Syncing of On-Prem files to Azure Files - Azure File Sync
     2. Choose Data Store
-       1. https://docs.microsoft.com/en-us/azure/architecture/guide/technology-choices/data-store-overview
+       1. Relational Database and normalized data
+          1. Azure SQL DB
+          2. Azure Database for MySQL
+          3. Azure Database for PostgreSQL
+          4. Azure Database for MariaDB
+       2. Key-Value Store
+          1. Azure Cosmos DB Table API
+          2. Azure Cache for Redis
+          3. Azure Table Storage
+       3. Document Store( Document is collection of fields like JSON)
+          1. Azure Cosmos DB Table API
+       4. Graph Database
+          1. Azure Cosmos DB Gremlin API
+          2. Azure SQL DB
+       5. Data Analytics
+          1. Data Lake Storage Gen V2
+          2. Azure Synapse SQL
+       6. Column-Family database (Denormilised data)
+          1. Azure Cosmos DB Cassandra API
+          2. HBase in HDInsight
+       7. Search Engine Database
+          1. Azure Cognitive Search
+       8. Time Series Database (Collect data real-time)
+          1. Azure Time Series Insights
+       9. Database scenarios:
+          1. https://docs.microsoft.com/en-us/azure/architecture/data-guide/relational-data/online-analytical-processing
+
     3. Choose Messaging Service
        1. https://docs.microsoft.com/en-us/azure/architecture/guide/technology-choices/messaging
 3. Design Architecture
