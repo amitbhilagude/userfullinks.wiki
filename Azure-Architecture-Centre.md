@@ -108,7 +108,7 @@
              4. Microsoft Azure Notebooks(Online Jupyter Notebook)
          3. Batch Processing Options
               1. All mentioned in point 1
-          4. Stream Processing
+         4. Stream Processing
               1. Azure Stream Analytics
               2. HDInsight with Spark Streaming
               3. Apache Spark in Azure Databricks
@@ -116,7 +116,8 @@
               5. Azure Function
               6. Azure App Service WebJobs
               7. Apache Kafka streams API
-             
+    4. Choose AI/ML Technologies
+       1. https://docs.microsoft.com/en-us/azure/architecture/data-guide/technology-choices/cognitive-services       
 
           
 
