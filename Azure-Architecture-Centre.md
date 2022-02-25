@@ -33,9 +33,14 @@
            2. Kubernetes on Azure Stack Edge: Azure stack edge devices support the computing, networks on edge location.
            3. AKS on HCI(in Preview): Support of AKS Azure Stack HCI. Azure Stack HCI is a new hyper-converged infrastructure (HCI) operating system delivered as an Azure service
      3. Choose Identity Services
-        1. Active Directory Domain Services (AD DS):  On-Prem AD to support Account login, Group policies, and Computer management E.g. OS settings disables 
-        2. Azure Active Directory: Support of Cloud and Mobile application. Sync with on-prem AD. Support of Open-Id and Oauth auth.
-        3. Azure Active Directory Domain Services (Azure AD DS): Full features of Azure AD and support of the cloud-based applications. It also supports the NTLM\Kerbores authentication.
+        1. Active Directory Services
+            1. Active Directory Domain Services (AD DS):  On-Prem AD to support Account login, Group policies, and Computer management E.g. OS settings disables 
+            2. Azure Active Directory: Support of Cloud and Mobile application. Sync with on-prem AD. Support of Open-Id and Oauth auth.
+            3. Azure Active Directory Domain Services (Azure AD DS): Full features of Azure AD and support of the cloud-based applications. It also supports the NTLM\Kerbores authentication.
+        2. Hybrid Identity Authentication Methods
+            1. Azure AD password hash synchronization: Hashed password synced to cloud and authentication happens in cloud-only.
+            2. Azure AD Passed through authentication: Request route to On-prem AD for authentication where there auth agent running on on-prem to validate it.
+            3. Federated Authentication system: External system which interacts with on-Prem for authentication. Azure AD route to the Federated auth system.
     2. Choose Data Store
        1. https://docs.microsoft.com/en-us/azure/architecture/guide/technology-choices/data-store-overview
     3. Choose Messaging Service
