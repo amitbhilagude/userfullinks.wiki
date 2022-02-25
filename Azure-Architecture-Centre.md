@@ -41,6 +41,14 @@
             1. Azure AD password hash synchronization: Hashed password synced to cloud and authentication happens in cloud-only.
             2. Azure AD Passed through authentication: Request route to On-prem AD for authentication where there auth agent running on on-prem to validate it.
             3. Federated Authentication system: External system which interacts with on-Prem for authentication. Azure AD route to the Federated auth system.
+     4. Choose Storage Options
+         1. Disks required for VMs - Azure Managed Disk
+         2. Store Images, Documents, and Other media files - Blob Storage
+         3. Store VM Logs, Application Logs, Azure Monitor Logs - Blob Storage. Then logs analytics or Azure Monitor can query these logs.
+         4. Backups of Databases like SQL - Blob Storage
+         5. Analytics Data - Azure Data Lake Storage Gen V2
+         6. Replacement of on-Prem file share with support of SMTP or Server Message Block(SMB) or Https Protocol or Network File System(NFS)- Azure Files(Gives similar functionalities like Files explorer). There is an additional option called Azure Net App Files which is used for SAP stores with a high workload.
+         7. Hybrid Cloud Storage for high-performance and accessible in on-Prem: Avere vFXT for Azure
     2. Choose Data Store
        1. https://docs.microsoft.com/en-us/azure/architecture/guide/technology-choices/data-store-overview
     3. Choose Messaging Service
