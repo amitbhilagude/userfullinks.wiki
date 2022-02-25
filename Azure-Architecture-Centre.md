@@ -23,10 +23,15 @@
        4. Multi-party computing
            1. Especially used for Blockchain use cases when they are many organizations involved. (Need to explore more)  
     2. Choose Container Options
-       1. Azure App Service: Good for Web applications and Web APIs in a container or native code
-       2. Azure Container Instances: Good for scheduled operation with pay as go options
-       3. AKS and Service fabric: Microservices architecture
-       4. Spring boot container: Good for Sprint Boot(Java-based Framework) for Microservices
+       1. Container Options
+           1. Azure App Service: Good for Web applications and Web APIs in a container or native code
+           2. Azure Container Instances: Good for scheduled operation with pay as go options
+           3. AKS and Service fabric: Microservices architecture
+           4. Spring boot container: Good for Sprint Boot(Java-based Framework) for Microservices
+       2. Kubernetes at Edge options
+           1. Baremetal Kubernetes: Setup Kubernetes on their own infrastructure
+           2. Kubernetes on Azure Stack Edge: Azure stack edge devices support the computing, networks on edge location.
+           3. AKS on HCI(in Preview): Support of AKS Azure Stack HCI. Azure Stack HCI is a new hyper-converged infrastructure (HCI) operating system delivered as an Azure service
          
     2. Choose Data Store
        1. https://docs.microsoft.com/en-us/azure/architecture/guide/technology-choices/data-store-overview
