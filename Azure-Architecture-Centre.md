@@ -91,7 +91,7 @@
              4. Adl copy: Blob to Data Lake
              5. Polybase: Copy to relation DB like SQL Server
     3. Choose Analytical Option
-        1. Analytics options
+        1. Analytical store and services options
              1. Azure Synapse Analytics: is upgraded version SQL DW + ML +Power BI that integrates with ADLS + Data Bricks.
              2. Azure Analysis Service: this is an upgraded version of the SQL Server Analysis Service on the cloud.
              2. Apache Spark in Azure Synapse Analytics: Support to Store spark data
@@ -100,6 +100,22 @@
              5. Azure SQL DB or other offerings managed instance or in VM
              6. Apache HBase in Azure HDInsight: Support of Apache HBase
              7. Interactive Query In Azure HDInsight: Apache query in HD insight
+             9. Cosmos DB
+         2. Reporting Options
+             1. Power BI
+             2. Jupyter Notebooks
+             3. Zeppelin Notebooks
+             4. Microsoft Azure Notebooks(Online Jupyter Notebook)
+         3. Batch Processing Options
+              1. All mentioned in point 1
+          4. Stream Processing
+              1. Azure Stream Analytics
+              2. HDInsight with Spark Streaming
+              3. Apache Spark in Azure Databricks
+              4. HDInsight with Storm
+              5. Azure Function
+              6. Azure App Service WebJobs
+              7. Apache Kafka streams API
              
 
           
