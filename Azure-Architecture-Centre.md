@@ -133,10 +133,14 @@
                6. Deliver static content close to the region - CDN
                7. Protect Azure Application using DDoS attack - Azure DDoS Protection
                8. Distribute traffic in Global Region - Azure Front Door and Azure Traffic Manager
-               9. Distribute traffic in Global Region with Microservices - Azure Front Doo
+               9. Distribute traffic in Global Region with Microservices - Azure Front Door
                9. Private connectivity from Azure to on-prem - Express route
                10. Separate firewall Service - Azure Firewall
                11. Connectivity between different business offices and locations: Azure Virtual WAN
+               12. HTTPS traffic with SSL Termination - Application Gateway
+               13. HTTPS traffic with Geo distributed - Azure Front Door
+               14. Non-Https traffic - Azure Standard Load balancer
+               15. Non-Https traffic with geo-distributed - Traffic Manager
             3. Networking Architecture scenarios:
                1. Only PaaS services - Networking is not required
                2. IaaS services without on-prem connectivity -  Cloud-native
@@ -144,6 +148,9 @@
                4. Cloud services with on-prem connectivity - Hybrid
                5. Cloud services with on-prem connectivity with complex networking - Hub and Spoke
                6. Connectivity between different business offices and locations: Azure Virtual WAN
+        2. Vnet peering vs VPN Gateway
+               1. Vnet peering: Virtual network peering connects two Azure virtual networks. Traffic between virtual machines in the peered virtual networks is routed through the Microsoft backbone infrastructure, through private IP addresses only.No public internet is involved. You can also peer virtual networks across Azure regions (global peering).
+               2. VPN Gateway: Used to send traffic between an Azure virtual network and an on-premises location over the public internet. you can also use a VPN gateway to send traffic between Azure virtual networks. Each virtual network can have at most one VPN gateway.
 
 
                
