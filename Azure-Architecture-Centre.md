@@ -149,11 +149,9 @@
                5. Cloud services with on-prem connectivity with complex networking - Hub and Spoke
                6. Connectivity between different business offices and locations: Azure Virtual WAN
         2. Vnet peering vs VPN Gateway
-               1. Vnet peering: Virtual network peering connects two Azure virtual networks. Traffic between virtual machines in the peered virtual networks is routed through the Microsoft backbone infrastructure, through private IP addresses only.No public internet is involved. You can also peer virtual networks across Azure regions (global peering).
-               2. VPN Gateway: Used to send traffic between an Azure virtual network and an on-premises location over the public internet. you can also use a VPN gateway to send traffic between Azure virtual networks. Each virtual network can have at most one VPN gateway.
-
-
-               
+            1. Vnet peering: Virtual network peering connects two Azure virtual networks. Traffic between virtual machines in the peered virtual networks is routed through the Microsoft backbone infrastructure, through private IP addresses only.No public internet is involved. You can also peer virtual networks across Azure regions (global peering).
+            2. VPN Gateway: Used to send traffic between an Azure virtual network and an on-premises location over the public internet. you can also use a VPN gateway to send traffic between Azure virtual networks without peering. Each virtual network can have at most one VPN gateway.
+            
 
           
 
