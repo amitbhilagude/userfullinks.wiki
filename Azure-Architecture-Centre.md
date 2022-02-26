@@ -169,7 +169,10 @@
        3.  Hybrid Platform Development
            1. Build an app to support mobile and web
            2. Programming options: Cordova
-3. Design Architecture
+3. Best Practices
+    1. Rest API Design
+       1. 
+4. Design Architecture
     1. Refer reference architecture
       1. https://docs.microsoft.com/en-us/azure/architecture/browse/?filter=reference-architecture
 4. Design Principles
