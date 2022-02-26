@@ -30,3 +30,24 @@
         4. Service Fabric Autoscaling : Virtual Machine Scale Set
         5. Azure App Service: has built-in autoscaling with rules.
         7. Azure Monitor Autoscale: provides a common set of autoscaling functionality for virtual machine scale sets, Azure App Service, and Azure Cloud Service. Scaling can be performed on a schedule, or based on a runtime metric, such as CPU or memory usage.
+     4. **_Background Jobs_**
+        1. Options to trigger Background Jobs
+           1. Event-Triggered
+           2. Scheduled
+           3. API to give input which will initiate another task.
+        2. Option to inform called that background job is done
+           1. Introduce storage which will keep the status and other information to return. Polling to check the status
+           2. Request-Response pattern in Service Bus
+           3. Callback to the UI using Push notification or Webhooks
+        3. Technology choice
+           1. Web job : 
+                1. Run continuously to receive event trigger from queue e.g. Service bus.  
+                2. Can run on Schedule
+                3. Can set as a single-ton
+                4. Recommended to choose separate app service and plan to avoid impact on existing app service.
+           2. Azure function
+                1. Trigger and schedule options for a short run.
+           3. Virtual Machine
+           4. Azure Batch
+                 1. Used for High-performance load
+           5. AKS
