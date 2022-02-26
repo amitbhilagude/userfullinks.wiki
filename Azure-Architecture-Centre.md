@@ -196,6 +196,14 @@
           2. Azure Signalr
           3. Azure Notification Hub
           4. Comet (Good for old browser, new browser has above option)
+     3. **_Autoscaling_**
+        1. Types: Horizontal and Vertical Autoscaling. 
+        2. Scale in and Scale-out: Decrease the instance and increase the instance.
+        3. VM Autoscaling : Virtual Machine Scale Set
+        4. Service Fabric Autoscaling : Virtual Machine Scale Set
+        5. Azure App Service: has built-in autoscaling with rules.
+        7. Azure Monitor Autoscale: provides a common set of autoscaling functionality for virtual machine scale sets, Azure App Service, and Azure Cloud Service. Scaling can be performed on a schedule, or based on a runtime metric, such as CPU or memory usage.
+ 
         
 4. Design Architecture
     1. Refer reference architecture
