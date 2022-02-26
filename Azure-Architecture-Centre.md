@@ -124,6 +124,28 @@
                1. PaaS requires reading a backend database that has networking and firewall enabled and access it through service endpoint, you may integrate it with vnet. E.g. App service will have outbound integration with vnet which has service endpoint enabled for DB.  
                2. PasS have integration with on-Premises which is going to used the express route. Express route always deployed in vnet.
                3. Paas have integration with IaaS(VM) which is deployed in vnet.
+           2. Scenarios
+               1. Setup networking infrastructure to connect VPN and VMs - Virtual Network
+               2. Managed inbound-Out bound connections and request to the Application - Azure Load Balancer
+               3. Increase application security with WAF - Azure Front door and Application Gateway
+               4. Securely access the internet within vnet and VPN - Azure VPN Gateway
+               5. Custom DNS mapping - Azure DNS
+               6. Deliver static content close to the region - CDN
+               7. Protect Azure Application using DDoS attack - Azure DDoS Protection
+               8. Distribute traffic in Global Region - Azure Front Door and Azure Traffic Manager
+               9. Distribute traffic in Global Region with Microservices - Azure Front Doo
+               9. Private connectivity from Azure to on-prem - Express route
+               10. Separate firewall Service - Azure Firewall
+               11. Connectivity between different business offices and locations: Azure Virtual WAN
+            3. Networking Architecture scenarios:
+               1. Only PaaS services - Networking is not required
+               2. IaaS services without on-prem connectivity -  Cloud-native
+               3. Cloud services with very less on-prem connectivity and considered azure traffic is untrusted - Cloud DMZ
+               4. Cloud services with on-prem connectivity - Hybrid
+               5. Cloud services with on-prem connectivity with complex networking - Hub and Spoke
+               6. Connectivity between different business offices and locations: Azure Virtual WAN
+
+
                
 
           
