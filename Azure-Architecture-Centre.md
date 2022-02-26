@@ -1,4 +1,4 @@
-1. Choose Architecture Style
+1. **Choose Architecture Style**
     1. N-Tier
     2. Microservices
     3. Event-driven 
@@ -9,8 +9,9 @@
        1. Used for data ingestion, Transformations, and Reporting. All analytics pipelines are parts of Big Data design pattern.
     6. Big Compute
        1. Big compute is to do a lot of parallel tasks which has lots of computations. Big data also uses big compute sometimes. 
-2. Technology Choices
-    1. Choose Compute Technology(Compute stands for Hosting models for applications)
+
+2. **Technology Choices**
+    1. **_Choose Compute Technology_**(Compute stands for Hosting models for applications)
        1. Comparision diagram to choose between all Azure Services https://docs.microsoft.com/en-us/azure/architecture/guide/technology-choices/compute-decision-tree
        2. Microservices Choice
           1. .Net based application with more integration or with or without container choose Service Fabric
@@ -22,7 +23,8 @@
           3. Blazor App allows you to write C# code for UI without any knowledge of front-end technologies 
        4. Multi-party computing
            1. Especially used for Blockchain use cases when they are many organizations involved. (Need to explore more)  
-    2. Choose Container Options
+
+    2. **_Choose Container Options_**
        1. Container Options
            1. Azure App Service: Good for Web applications and Web APIs in a container or native code
            2. Azure Container Instances: Good for scheduled operation with pay as go options
@@ -32,7 +34,7 @@
            1. Baremetal Kubernetes: Setup Kubernetes on their own infrastructure
            2. Kubernetes on Azure Stack Edge: Azure stack edge devices support the computing, networks on edge location.
            3. AKS on HCI(in Preview): Support of AKS Azure Stack HCI. Azure Stack HCI is a new hyper-converged infrastructure (HCI) operating system delivered as an Azure service
-     3. Choose Identity Services
+     3. _**Choose Identity Services**_
         1. Active Directory Services
             1. Active Directory Domain Services (AD DS):  On-Prem AD to support Account login, Group policies, and Computer management E.g. OS settings disables 
             2. Azure Active Directory: Support of Cloud and Mobile application. Sync with on-prem AD. Support of Open-Id and Oauth auth.
@@ -41,7 +43,7 @@
             1. Azure AD password hash synchronization: Hashed password synced to cloud and authentication happens in cloud-only.
             2. Azure AD Passed through authentication: Request route to On-prem AD for authentication where there auth agent running on on-prem to validate it.
             3. Federated Authentication system: External system which interacts with on-Prem for authentication. Azure AD route to the Federated auth system.
-     4. Choose Storage Options
+     4. **_Choose Storage Options_**
          1. Disks required for VMs - Azure Managed Disk
             1. Types of Disks and ordered with Max throughput and I\O operations to low: Ultra, Premium SSD(solid-state drives), Standard SSD, Standard HDD(hard disk drives)
          2. Store Images, Documents, and Other media files - Blob Storage
@@ -52,7 +54,7 @@
          7. Hybrid Cloud Storage for high-performance and accessible in on-Prem: Avere vFXT for Azure
          8. Syncing large data from the on-prem cloud with archiving mechanism - Azure Data Box Gateway along with Azure Stack edge.
          9. Syncing of On-Prem files to Azure Files - Azure File Sync
-    2. Choose Data Store
+    5. **_Choose Data Store_**
        1. Relational Database and normalized data
           1. Azure SQL DB
           2. Azure Database for MySQL
@@ -90,7 +92,7 @@
               3. Powershell
               4. Adl copy: Blob to Data Lake
               5. Polybase: Copy to relation DB like SQL Server
-    3. Choose Analytical Option
+    6. **_Choose Analytical Option_**
         1. Analytical store and services options
              1. Azure Synapse Analytics: is upgraded version SQL DW + ML +Power BI that integrates with ADLS + Data Bricks.
              2. Azure Analysis Service: this is an upgraded version of the SQL Server Analysis Service on the cloud.
@@ -116,9 +118,9 @@
               5. Azure Function
               6. Azure App Service WebJobs
               7. Apache Kafka streams API
-    4. Choose AI/ML Technologies
+    7. **_Choose AI/ML Technologies_**
        1. https://docs.microsoft.com/en-us/azure/architecture/data-guide/technology-choices/cognitive-services  
-    5. Choose Networking Services
+    8. **_Choose Networking Services_**
         1. Networking options
            1. PaaS-based service doesn't need virtual networking. Mostly we can use its advanced features like IP restriction. However, there could be below scenarios where you need to integrate virtual networking but PaaS most don't deployed in Virtual network 
                1. PaaS requires reading a backend database that has networking and firewall enabled and access it through service endpoint, you may integrate it with vnet. E.g. App service will have outbound integration with vnet which has service endpoint enabled for DB.  
@@ -151,13 +153,13 @@
         2. Vnet peering vs VPN Gateway
             1. Vnet peering: Virtual network peering connects two Azure virtual networks. Traffic between virtual machines in the peered virtual networks is routed through the Microsoft backbone infrastructure, through private IP addresses only.No public internet is involved. You can also peer virtual networks across Azure regions (global peering).
             2. VPN Gateway: Used to send traffic between an Azure virtual network and an on-premises location over the public internet. you can also use a VPN gateway to send traffic between Azure virtual networks without peering. Each virtual network can have at most one VPN gateway.
-    6. Choose Messaging Service
+    6. _**Choose Messaging Service**_
        1. Service Bus: Messaging
        2. Event Grid: Reactive messaging for some action happens
        3. Event Hub: Big Data events streaming can handle massive events
-    7. Choose IoT Solutions
+    7. _**Choose IoT Solutions**_
        1. https://docs.microsoft.com/en-us/azure/architecture/example-scenario/iot/iot-central-iot-hub-cheat-sheet
-    8. Choose Mobile Development Framework
+    8. _**Choose Mobile Development Framework**_
        1.  Native Platform development
            1. App built per OS like windows, ios and android
            2. Better performance
@@ -169,8 +171,8 @@
        3.  Hybrid Platform Development
            1. Build an app to support mobile and web
            2. Programming options: Cordova
-3. Best Practices
-    1. Rest API Design
+3. **Best Practices**
+    1. _**Rest API Design**_
        1. API naming conventions /orders/ or /orders/{id}. IT may have nested conventions e.g. /customers/{id}/orders 
        2. Each convention may have Post, Put, and PATCH except no post for {id}.
        3. Difference between PUT and PATCH. Put will be updating existing resources or creating new ones if not exist. PATCH is a partial update that can update existing.
@@ -179,7 +181,8 @@
           1. URI Versioning e.g. https://adventure-works.com/v2
           2. Query String versioning e.g. https://adventure-works.com/customers/3?version=2
           3. Header versioning e.g. API-version=1
-    2. Web API Implementation
+
+    2. _**Web API Implementation**_
        1. GET, PUT, DELETE, HEAD, and PATCH actions should be idempotent. That means we should be able to call this any number of types for the same resources. E.g. First DELETE will return as 204(No contents) and subsequent delete will return 404(Not found). Head is used for partial contents.
        2. Use appropriate HTTP Status code Response. More details are added [here](https://github.com/amitbhilagude/userfullinks/wiki/HTTP-Status-codes)
        3. Support content negotiation: Request for content-type with specific format, Make it default format if not explicitly mentioned,
