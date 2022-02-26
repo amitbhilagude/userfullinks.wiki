@@ -151,10 +151,24 @@
         2. Vnet peering vs VPN Gateway
             1. Vnet peering: Virtual network peering connects two Azure virtual networks. Traffic between virtual machines in the peered virtual networks is routed through the Microsoft backbone infrastructure, through private IP addresses only.No public internet is involved. You can also peer virtual networks across Azure regions (global peering).
             2. VPN Gateway: Used to send traffic between an Azure virtual network and an on-premises location over the public internet. you can also use a VPN gateway to send traffic between Azure virtual networks without peering. Each virtual network can have at most one VPN gateway.
-    3. Choose Messaging Service
+    6. Choose Messaging Service
        1. Service Bus: Messaging
        2. Event Grid: Reactive messaging for some action happens
        3. Event Hub: Big Data events streaming can handle massive events
+    7. Choose IoT Solutions
+       1. https://docs.microsoft.com/en-us/azure/architecture/example-scenario/iot/iot-central-iot-hub-cheat-sheet
+    8. Choose Mobile Development Framework
+       1.  Native Platform development
+           1. App built per OS like windows, ios and android
+           2. Better performance
+           3. Respective OS SDKs are used
+       2.  Cross-Platform development
+           1. App built to support multiple OS
+           2. Slightly lower Performance
+           3. Programming options: Xamarin, Mavi, React Native, Unity
+       3.  Hybrid Platform Development
+           1. Build an app to support mobile and web
+           2. Programming options: Cordova
 3. Design Architecture
     1. Refer reference architecture
       1. https://docs.microsoft.com/en-us/azure/architecture/browse/?filter=reference-architecture
