@@ -117,7 +117,14 @@
               6. Azure App Service WebJobs
               7. Apache Kafka streams API
     4. Choose AI/ML Technologies
-       1. https://docs.microsoft.com/en-us/azure/architecture/data-guide/technology-choices/cognitive-services       
+       1. https://docs.microsoft.com/en-us/azure/architecture/data-guide/technology-choices/cognitive-services  
+    5. Choose Networking Services
+        1. Networking options
+           1. PaaS-based service doesn't need virtual networking. Mostly we can use its advanced features like IP restriction. However, there could be below scenarios where you need to integrate virtual networking but PaaS most don't deployed in Virtual network 
+               1. PaaS requires reading a backend database that has networking and firewall enabled and access it through service endpoint, you may integrate it with vnet. E.g. App service will have outbound integration with vnet which has service endpoint enabled for DB.  
+               2. PasS have integration with on-Premises which is going to used the express route. Express route always deployed in vnet.
+               3. Paas have integration with IaaS(VM) which is deployed in vnet.
+               
 
           
 
