@@ -94,6 +94,6 @@
                2. Enable partitioning will help to use separate message stores and message brokers. By Default, each queue or topic uses a single message broker. The service bus takes care of managing fragments for each message and which store and broker to use. Service bus identifies it based on SessionId, PartitionKey, and MessageId. the same id is sent to the same fragment.
           8. Cosmos DB partitioning
                1. Based on Partition Key per collection
-               2. Fixed-sized container partition key has a max of 10 GB of data. If required max size, Create unlimited container.
+               2. Fixed-sized container partition key has a max of 20 GB of data. If required max size, Create unlimited container.
                   
        
