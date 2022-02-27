@@ -51,3 +51,13 @@
            4. Azure Batch
                  1. Used for High-performance load
            5. AKS
+     5. _**Caching**_
+           1. Private and Shared Cache: Private cache is the memory used of the same Application Server. A shared cache is an external Server that can be used by any other application. ASP.Net core supports the IMemoryCache interface to use a private cache. Redis cache is a shared cache.
+           2. Cache expiry will support Absolute expiry(Upper bound) and Sliding expiry. If sliding expiry is set cache gets expiry if it is not accessed in sliding expiry time. If it is accessed then it will expire in the absolute expiry time.
+           3. Cache uses fixed memory by plan choose, if it gets exceeded due to a lot of data, It follows Least Recently uses(LRU) policy to remove the key.
+           4. If Client-side caching is used e.g. Brower then there is no way to expire it. The option here is to Use URI or versioning so it will point to the new one.
+           5. Redis cache can be used to store ASP.Net core session or Html output.
+           6. Redis cache supports Batch update or get. The update doesn't impact the performance due to the async nature.
+           7. Redis cache support to fetch the recently accessed items. (Algo combination of LinkedList and HashSet)
+           8. Redis cache support sorting mechanism.
+           9. Redis cache supports pub-sub pattern.
