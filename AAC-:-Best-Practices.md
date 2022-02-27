@@ -61,3 +61,9 @@
            7. Redis cache support to fetch the recently accessed items. (Algo combination of LinkedList and HashSet)
            8. Redis cache support sorting mechanism.
            9. Redis cache supports pub-sub pattern.
+   
+     6. **_CDN_**
+           1. Versioning: New version of the release can be managed by adding a different folder in a container so that URI will be changed or set the TTL
+           2. Performance can be improved by additional caching features like compressions
+           3. Security can be managed by enabling CORS
+           4. CDN authentication to allow trusted web app can access to it using Token authentication system. Access token retrieves from web app is passed to CDN endpoint for every request.
