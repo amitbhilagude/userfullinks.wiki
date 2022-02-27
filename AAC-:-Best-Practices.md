@@ -67,3 +67,19 @@
            2. Performance can be improved by additional caching features like compressions
            3. Security can be managed by enabling CORS
            4. CDN authentication to allow trusted web app can access to it using Token authentication system. Access token retrieves from web app is passed to CDN endpoint for every request.
+
+     7. **_Data Partitioning_**
+           1. Designing Partition
+               1. Horizontal Partition: It is called sharding. Each partition is sub-data. E.g. SQL Server Sharding where Two tenants' data are single table but isolated with shard map and row-level security. 
+               2. Vertical Partition: Each partition is a subset of fields E.g. Tables is split into tables with frequent access data in one table
+               3. Functional Partition: Separate tables based on entities E.g. Customer and Order in two different tables if not required in a single query.
+           2. Benefits: Used to separate data can be stored in different stores if they don't in a single query. Easy to scale out if it grows.
+           3. SQL Server Partitioning
+               1. e.g. Multi tenanted architecture with sharding uses a single database for multiple tenants and with the help, Elastic database Client Library and ShardMap managed request is routed. Option to store small size tenant into single DB and Large tenant into dedicated DB with future migration support.The partition key is Tenant Id here
+           4. Azure Table Storage Paritioning
+               1. Partition key is PartitionKey and Row key which is unique within Partition.
+               2. To support the scalability by adding another Azure Table.
+           5. Azure Blob Storage Partitioning
+               1. Partition key is account name + container name + blob name
+               2. If your naming scheme uses timestamps or numerical identifiers, it can lead to excessive traffic going to one partition, limiting the system from effectively load balancing. Instead, consider prefixing the name with a three-digit hash
+       
