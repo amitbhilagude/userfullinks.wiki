@@ -99,6 +99,10 @@
                1. Azure Search can be divided into 1, 2, 3, 4, 6, or 12 partitions, and each partition can be replicated up to 6 times. The product of the number of partitions multiplied by the number of replicas is called the search unit (SU). A single instance of Azure Search can contain a maximum of 36 SUs (a database with 12 partitions only supports a maximum of 3 replicas). Search unit is used for cost unit calculations
           10. Redis cache partitions
                1. Partitioning a Redis data store involves splitting the data across instances of the Redis service. Each instance constitutes a single partition. Azure Cache for Redis abstracts the Redis services behind a façade and does not expose them directly. The simplest way to implement partitioning is to create multiple Azure Cache for Redis instances and spread the data across them.
+          11. Partitioning Service Fabric
+               1. Mostly used for the reliable collection data store.
+          12. Partitionong Azure Event Hub
+               1. It is used for massive events and can be partitioned per publisher. Each consumer only reads a specific partition of the message stream.
 
 
                   
