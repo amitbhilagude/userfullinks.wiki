@@ -83,8 +83,14 @@
                1. Partition key is account name + container name + blob name
                2. If your naming scheme uses timestamps or numerical identifiers, it can lead to excessive traffic going to one partition, limiting the system from effectively load balancing. Instead, consider prefixing the name with a three-digit hash
                3. Types of Blob
-                  1. Block Blob: Used for Large binary objects.Use block blobs in scenarios when you need to upload or download large volumes of data quickly
+                  1. Block Blob: Used for Large binary objects. Use block blobs in scenarios when you need to upload or download large volumes of data quickly
                   2. Page BLob: Used page blobs for applications that require random rather than serial access to parts of the data.
                   3. Append BLob: An append blob of the same size as Block blob is composed of blocks and is optimized for append operations. When you modify an append blob, blocks are added to the end of the blob only
+           6. Azure Storage Queue Partitioning
+               1. Azure Storage queue partitioning based on Queue name. 
+               2. An Azure storage queue can handle up to 2,000 messages per second. If you need to process messages at a greater rate than this, consider creating multiple queues
+           7. Azure Service Bus Partitioning
+               1. Azure Service partitioning can be enabled by EnablePartitioning property
+               2. Enable partitioning will help to use separate message stores and message brokers. By Default, each queue or topic uses a single message broker. The service bus takes care of managing fragments for each message and which store and broker to use. Service bus identifies it based on SessionId, PartitionKey, and MessageId. the same id is sent to the same fragment.
                   
        
