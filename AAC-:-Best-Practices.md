@@ -109,5 +109,16 @@
               2. Schema: Message models will be defined in sender and receiver or Shared schema will be stored in a shared place and Payload has the URL to fetch it.
           2. Required versioning mechanism for the schema to avoid breaking changes.
           3. Messaging format commonly used JSON, CSV, Apache Avro, and MessagePack.
-                  
+      9. **_Monitoring and diagnostics guidance_** 
+           1. Common scenarios
+              1. Ensuring that the system remains healthy
+              2. Tracking the availability of the system
+              3. Maintaining performance to ensure that the throughput of the system does not degrade
+              4. Guaranteeing that the system meets any service-level agreements (SLAs)
+              5. Protecting the privacy and security of the system, users, and their data.
+              6. Tracking the operations that are performed for auditing or regulatory purposes.
+              7. Monitoring the day-to-day usage of the system and spot trends.
+              8. Tracking issues that occur, from the initial report.
+              9. Tracing operations and debugging software releases.
+        
        
