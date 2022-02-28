@@ -103,7 +103,11 @@
                1. Mostly used for the reliable collection data store.
           12. Partitionong Azure Event Hub
                1. It is used for massive events and can be partitioned per publisher. Each consumer only reads a specific partition of the message stream.
-
-
+     8. **_Messaging Encoding Format_**
+          1. Message sends through service but supports the different formats. Type of message sent by Sender receives deserialize it with multiple options.
+              1. Metadata in Message: The message payload itself have details about the type of each field so that receiver can deserialize it based on it.
+              2. Schema: Message models will be defined in sender and receiver or Shared schema will be stored in a shared place and Payload has the URL to fetch it.
+          2. Required versioning mechanism for the schema to avoid breaking changes.
+          3. Messaging format commonly used JSON, CSV, Apache Avro, and MessagePack.
                   
        
