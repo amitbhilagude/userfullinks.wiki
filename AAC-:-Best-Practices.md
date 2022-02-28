@@ -120,5 +120,7 @@
               7. Monitoring the day-to-day usage of the system and spot trends.
               8. Tracking issues that occur, from the initial report.
               9. Tracing operations and debugging software releases.
+           2. Health monitoring
+              1. Alert: 
         
        
