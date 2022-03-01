@@ -146,7 +146,19 @@
            10. REST
               1. Use of Polly
               2. Decision-based on status code
-              
+
+      11. **_Transient fault handling Guidelines_** 
+            1. Retry mechanism with built-in SDK or external mechanism using status code or use Polly
+            2. Determine operation is suitable for retrying. Not all method needs to retry it may go endless
+            3. Determine the appropriate retry count and interval
+            4. Avoid antipatterns
+                1. Sequential services are getting called each will try the retry. it may not necessary so need to option which service can try to retry.
+                2. Never retry endless but use circuit breaker pattern
+            5. Test the retry strategy by injecting fault into Service
+            6. If you have retry based on Status codes then use the Fidler Core library to change the status runtime.
+            7. Log and track transient and nontransient faults.
+            8. Manage operations that continually fail using DR strategy.
+      
 
            
         
