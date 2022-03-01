@@ -123,6 +123,31 @@
       10. **_Retry Guidance for the Services_** 
            1. Azure Active Directory
               1. Azure Active Directory retrieves Status code with description in Authroise and Token Points to take action accordingly. 
+              2. Built-in Retry mechanism in MSAL library.
+           2. Cosmos DB
+              1. CosmosDBClient has a built-in retry mechanism which is passed as CosmosClientOptions. It option to how many times retry and time to retry after x seconds.
+              2. Cosmos DB retry attempt can be captured in logs by enabling TraceListener in Appsettings.json
+           3. EventHub
+              1. EventHubClient class has RetryPolicy property
+           4. Azure Cache for Redis
+              1. StackExchange.Redis has multiple retry options.
+           5. Azure Search
+              1. SearchServiceClient and SearchIndexClient has SetRetryPolicy.
+           6. Azure Service Bus
+              1. Azure service bus implements retry policy using RetryPolicy class.
+              2. It is supported by Microsoft.Azure.ServiceBus(client library for .NET Standard) and WindowsAzure.ServiceBus( client library for NET Framework 4.5.2)
+              3. Need to attach an event listener to view the retry attempts logs. 
+           7. SQL DB using ADO.Net
+              1. No built-in support but Polly library can be used.
+           8. SQL DB using EF Core
+              1. Support of IExecutionStrategy for retry mechanism.
+           9. Blob, Queue, and Files
+              1. ClientOptions Class for retry mechanism.
+           10. REST
+              1. Use of Polly
+              2. Decision-based on status code
+              
+
            
         
        
