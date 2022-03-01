@@ -120,7 +120,9 @@
               7. Monitoring the day-to-day usage of the system and spot trends.
               8. Tracking issues that occur, from the initial report.
               9. Tracing operations and debugging software releases.
-           2. Health monitoring
-              1. Alert: 
+      10. **_Retry Guidance for the Services_** 
+           1. Azure Active Directory
+              1. Azure Active Directory retrieves Status code with description in Authroise and Token Points to take action accordingly. 
+           
         
        
