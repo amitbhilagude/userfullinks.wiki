@@ -25,6 +25,7 @@
       4. Identify the skills gap and create a plan.
       5. Engage with Microsoft Partner
       6. Create Tasks and manage them through tools like Azure DevOps. Iterate them and do the T-shirt sizing.
+      7. Perform data audit to type of data and storage required.
    3. Choose your right first Project
       1. 1st Project is an exercise project which will help to learn and adapt to the plan.
       2. Consider end-to-end migration of this project including data and up and running in cloud dev environment.
@@ -56,13 +57,14 @@
          3. Rearchitect: Rearchitect some functionalities to support and improve it. 
          4. Rebuild: Build everything from scratch.
      2. Azure Migrate
-         1. Cloud offering which has a collection of migration tools to assess and help the migration.
+         1. Cloud offering which has a collection of migration tools to assess(Discovery phase) and help the migration.
          2. It will assess the existing on-prem resources and give the recommendation on cloud offering along with the calculated cost associated with it.
          3. Tools in Azure Migrate
-             1. Servers
-             2. Databases
+             1. Servers - importing on-prem server configuration in standard template and tool will analyze the existing resource and give the VMs recommendation along with the cost.
+             2. Databases - Available to in Azure Migrate is Azure Migrate Database assistance and Azure migration service
              3. WebApps
-             4. Databox
+             4. Databox - Azure offering with offline or online options.
+             5. VDI
          4. Create a project in Azure migrate in the above tool then it gives the option to asses or Perform migration
   
  
