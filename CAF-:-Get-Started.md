@@ -7,16 +7,24 @@
        3. Increased agility
        4. Improve technical Ability.
        5. Better integrations between systems and reduce Maintainance.
-   3. Exepcted Business Outcome after migrating into Cloud examples
+   3. Expected Business Outcome after migrating into Cloud examples
        1. Increase sales
        2. Improve Customer relationship
        3. Mobile access to customers
    3. Identify Stakeholders
-       1. It is important to identify stakeholders and team who needs involved
-       2. Input from team and adapt them is important.
+       1. It is important to identify stakeholders and team who needs to be involved
+       2. Input from the team and adapting them is important.
    4. Measure success
        1. Define metrics on this and validate it with expected and actual.
-
+3. Cloud Adaption Plan
+   1. Technical team needs to create a plan before its migration.
+   2. Review Digital Estate
+      1. Analyse all existing infrastructure like servers, storage, networking, OS, etc., and document it well.
+   3. Who is responsible for what, Create metrics and built a team.
+   4. Identify the skills gap and create a plan.
+   5. Engage with Microsoft Partner
+   6. Create Tasks and manage them through tools like Azure DevOps. Iterate them and do the T-shirt sizing.
+    
 Adoption Journey
    1. Choose your scenario
       1. Hybrid and Multi-Cloud scenario
