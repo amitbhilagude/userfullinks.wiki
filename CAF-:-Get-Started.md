@@ -43,6 +43,13 @@
          2. Budget and configure alerts
          3. Optimise resources using recommendations
          4. Invoice and planning
+      7. Monitoring
+         1. Azure monitor
+         2. Azure Service health
+         3. Azure Advisor: Provides recommendations on performance, security, etc.
+         4. Azure Security center
+         5. Application insight
+
                
 
 
