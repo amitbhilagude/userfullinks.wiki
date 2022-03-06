@@ -49,7 +49,8 @@
          3. Azure Advisor: Provides recommendations on performance, security, etc.
          4. Azure Security center
          5. Application insight
-
+4. Begining your Azure Migration
+ 
                
 
 
