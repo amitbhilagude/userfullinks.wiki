@@ -1,33 +1,34 @@
 1. Cloud Adaption Framework(CAF) is a guide for organizations to move into Cloud. https://docs.microsoft.com/en-us/azure/cloud-adoption-framework/get-started.
 2. Starting your cloud journey
    1. What objective do we want to achieve to migrate into clouds. Document them as this is the key to the cloud adaptions.
-   2. Example Motivations to move the cloud
-       1. Reduced the CAPex cost and operational overhead.
-       2. Business grows exponential and needed supported infrastructure setup 
-       3. Increased agility
-       4. Improve technical Ability.
-       5. Better integrations between systems and reduce Maintainance.
-   3. Expected Business Outcome after migrating into Cloud examples
-       1. Increase sales
-       2. Improve Customer relationship
-       3. Mobile access to customers
-   3. Identify Stakeholders
-       1. It is important to identify stakeholders and team who needs to be involved
-       2. Input from the team and adapting them is important.
-   4. Measure success
-       1. Define metrics on this and validate it with expected and actual.
-3. Cloud Adaption Plan
-   1. Technical team needs to create a plan before its migration.
-   2. Review Digital Estate
-      1. Analyse all existing infrastructure like servers, storage, networking, OS, etc., and document it well.
-   3. Who is responsible for what, Create metrics and built a team.
-   4. Identify the skills gap and create a plan.
-   5. Engage with Microsoft Partner
-   6. Create Tasks and manage them through tools like Azure DevOps. Iterate them and do the T-shirt sizing.
-   7. Choose your 1st Project
+   2. Motivations to migrating to Cloud
+       1. Examples
+          1. Reduced the CAPex cost and operational overhead.
+          2. Business grows exponential and needed supported infrastructure setup 
+          3. Increased agility
+          4. Improve technical Ability.
+          5. Better integrations between systems and reduce Maintainance.
+      2. Expected Business Outcome after migrating into Cloud examples
+          1. Increase sales
+          2. Improve Customer relationship
+          3. Mobile access to customers
+      3. Identify Stakeholders
+         1. It is important to identify stakeholders and team who needs to be involved
+         2. Input from the team and adapting them is important.
+      4. Measure success
+        1. Define metrics on this and validate it with expected and actual.
+   2. Defining Migration Strategy
+      1. Technical team needs to create a plan before its migration.
+      2. Review Digital Estate
+         1. Analyse all existing infrastructure like servers, storage, networking, OS, etc., and document it well.
+      3. Who is responsible for what, Create metrics and built a team.
+      4. Identify the skills gap and create a plan.
+      5. Engage with Microsoft Partner
+      6. Create Tasks and manage them through tools like Azure DevOps. Iterate them and do the T-shirt sizing.
+   3. Choose your right first Project
       1. 1st Project is an exercise project which will help to learn and adapt to the plan.
       2. Consider end-to-end migration of this project including data and up and running in cloud dev environment.
-      3. 
+      
     
 Adoption Journey
    1. Choose your scenario
