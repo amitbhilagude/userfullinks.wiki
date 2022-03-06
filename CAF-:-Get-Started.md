@@ -50,13 +50,28 @@
          4. Azure Security center
          5. Application insight
 4. Begining your Azure Migration
+     1. Migrations Patterns
+         1. Re-host: Lift and shift scenario where on-prem applications are hosted in Azure VMs.
+         2. Refactor: Minimal code changes e.g. Support cloud DB may require some development on DB connection
+         3. Rearchitect: Rearchitect some functionalities to support and improve it. 
+         4. Rebuild: Build everything from scratch.
+     2. Azure Migrate
+         1. Cloud offering which has a collection of migration tools to assess and help the migration.
+         2. It will assess the existing on-prem resources and give the recommendation on cloud offering along with the calculated cost associated with it.
+         3. Tools in Azure Migrate
+             1. Servers
+             2. Databases
+             3. WebApps
+             4. Databox
+         4. Create a project in Azure migrate in the above tool then it gives the option to asses or Perform migration
+  
  
                
 
 
 
     
-Adoption Journey
+5. Cloud Adaption Scenerios
    1. Choose your scenario
       1. Hybrid and Multi-Cloud scenario
          1. Hybrid(On-Prem or On-Prem Cloud) and Multi-Cloud(Solution is different cloud like Azure and AWS) with minimum vendor lock-in
@@ -76,13 +91,5 @@ Adoption Journey
       1. These guides help you align people and improve operations to develop your cloud operating model.
    6. Establish Team
       1. Setup different teams to establish the Cloud Adoption Framework
-3. Strategy
-4. Plan
-5. Ready
-6. Adopt
-7. Govern
-8. Manage
-9. Secure
-10. Organise
-11. Resources
+
 
