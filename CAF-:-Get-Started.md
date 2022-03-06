@@ -65,15 +65,13 @@
              3. WebApps
              4. Databox - Azure offering with offline or online options.
              5. VDI
-         4. Create a project in Azure migrate in the above tool then it gives the option to asses or Perform migration
-  
- 
-               
-
-
-
-    
-5. Cloud Adaption Scenerios
+         4. Create a project in Azure migrate in the above tool then it gives the option to asses or Performs migration
+4. Innovate
+5. Govern
+6. Organise
+7. Secure
+8. Manage          
+9. Cloud Adaption Scenerios
    1. Choose your scenario
       1. Hybrid and Multi-Cloud scenario
          1. Hybrid(On-Prem or On-Prem Cloud) and Multi-Cloud(Solution is different cloud like Azure and AWS) with minimum vendor lock-in
