@@ -1,7 +1,7 @@
 1. Cloud Adaption Framework(CAF) is a guide for organizations to move into Cloud. https://docs.microsoft.com/en-us/azure/cloud-adoption-framework/get-started.
-2. Motivations for Migrating into Cloud 
+2. Starting your cloud journey
    1. What objective do we want to achieve to migrate into clouds. Document them as this is the key to the cloud adaptions.
-   2. Example Motivations
+   2. Example Motivations to move the cloud
        1. Reduced the CAPex cost and operational overhead.
        2. Business grows exponential and needed supported infrastructure setup 
        3. Increased agility
@@ -24,6 +24,10 @@
    4. Identify the skills gap and create a plan.
    5. Engage with Microsoft Partner
    6. Create Tasks and manage them through tools like Azure DevOps. Iterate them and do the T-shirt sizing.
+   7. Choose your 1st Project
+      1. 1st Project is an exercise project which will help to learn and adapt to the plan.
+      2. Consider end-to-end migration of this project including data and up and running in cloud dev environment.
+      3. 
     
 Adoption Journey
    1. Choose your scenario
