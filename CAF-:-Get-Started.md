@@ -28,7 +28,25 @@
    3. Choose your right first Project
       1. 1st Project is an exercise project which will help to learn and adapt to the plan.
       2. Consider end-to-end migration of this project including data and up and running in cloud dev environment.
-      
+3. Becoming Azure Ready
+   1. Organising Resources
+      1. Create Resource Management Hierarchy in Azure 
+         1. Management Group
+         2. Subscriptions
+         3. Resource Group
+      2. Set the Naming standards for resources with ops and business naming conventions
+      3. Use of Resource tag to support query or billing details 
+      4. Adding policy to restrict creating some resources or location etc.
+      5. Use Role-based access control
+      6. Cost management
+         1. Analyse cost
+         2. Budget and configure alerts
+         3. Optimise resources using recommendations
+         4. Invoice and planning
+               
+
+
+
     
 Adoption Journey
    1. Choose your scenario
