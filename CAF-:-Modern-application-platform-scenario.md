@@ -10,3 +10,6 @@
    4. Azure Kubernetes Service (AKS)
    5. Azure Arc for Kubernetes
    6. Azure App Service on Kubernetes with Azure Arc
+3. Strategy
+   1. Use CAF Strategy Methodology. [Link](https://docs.microsoft.com/en-us/azure/cloud-adoption-framework/strategy/)
+   2. Use [strategy and plan template](https://raw.githubusercontent.com/microsoft/CloudAdoptionFramework/master/plan/cloud-adoption-framework-strategy-and-plan-template.docx) template
