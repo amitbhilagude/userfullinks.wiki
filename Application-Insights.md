@@ -7,4 +7,7 @@
       4. Usage Tracking
       5. Performance of APIs calls
    3. Supported multiple platforms like .net, java, node, and javascript.
-   4. Microsoft Github sample example repository is [here](https://github.com/microsoft/ApplicationInsights-dotnet)
+   4. Microsoft Github sample example repository is [dotnet](https://github.com/microsoft/ApplicationInsights-dotnet). Similarly you will find the sample for Angular.
+2. Configuration
+    1. Change the CloudRole before sending telemetry. By default app, insights application map gives each application name as Instance1, 2, 3 etc. Providing it to the CloudRole will rename the application name with the instance name. 
+    2. Telemetry corelation is done like [this](https://docs.microsoft.com/en-us/azure/azure-monitor/app/correlation).
