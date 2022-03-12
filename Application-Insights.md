@@ -12,3 +12,6 @@
     1. Change the CloudRole before sending telemetry. By default app, insights application map gives each application name as Instance1, 2, 3 etc. Providing it to the CloudRole will rename the application name with the instance name. 
     2. Telemetry corelation is done like [this](https://docs.microsoft.com/en-us/azure/azure-monitor/app/correlation).
     3. To capture the exceptions and traces, you need to use TelemetryClient instance and it has custom event and track trace methods
+3. Serilog
+    1. Serilog is another option to capture app insights telemetry. Where serilog will take care creating telemetry client instant.
+    2. More details are [here](https://github.com/serilog-contrib/serilog-sinks-applicationinsights)
