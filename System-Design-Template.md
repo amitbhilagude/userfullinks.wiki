@@ -59,11 +59,11 @@
       3. Monitoring
          1. App Insights
 5. API endpoints and Object-Oriented design
-     1. Top-down approach
-     2. Bottom-Up approach: Objective Oriented design follows up the bottom-up approach.
-     3. the First step is the find the Actors in the design.
+     1. API Endpoints
+     2. Database schema
+     3. Class diagram
      4. Define the Classes, Inheritance, Interfaces, and Design patterns
-7. Production readiness and Code Quality
+6. Production readiness and Code Quality
       1. Code review
       2. Unit Testing Automation
       3. Integration Testing Automation
