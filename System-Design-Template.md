@@ -53,10 +53,10 @@
      1. Storage Options
         1. Database: Structured DB: SQL, Non-Structured DB: Cosmos DB. 
      2. Hosting
-        2. Hosting Service: Paas Service like App service, Azure function, Service Fabric, AKS.
+        1. Hosting Service: Paas Service like App service, Azure function, Service Fabric, AKS.
         3. Load balancing: Application Gateway, Azure Front-door, Standard Load balancer, Traffic Manager.
         4. Security: WAF, Authentication\Authorisations(OpenIdConnect, OAuth 2.0).
-      3. Monitoring
+     3. Monitoring
          1. App Insights
 5. API endpoints and Object-Oriented design
      1. API Endpoints
