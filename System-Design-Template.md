@@ -1,6 +1,6 @@
 1. Question about the scope of system design.
-    1. Draw Architectural Diagram with Cloud offering
-    2. Object-Oriented Design with detailed component designs like Class Digram, Database Schema design, each API endoint
+    1. Draw Architectural Diagram with Very high-level modules and required cloud offering
+    2. Object-Oriented Design with detailed component designs like Class Digram, Database Schema design, each API endpoint
     3. Both
 2. Start Capturing Requirements.
     1. Functional
