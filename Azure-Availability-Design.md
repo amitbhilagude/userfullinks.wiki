@@ -23,6 +23,7 @@
 				2) Rules may not correct, need to monitor application and then decide.
 		b. App services autoscale 
 			i. Same UI as VM autoscale set.
+                        ii. It is billed per second basis so pricing will be calculated based on number on instances ran for specific hour.
 		c. Azure Function autoscale 
 			i. Hosting plan
 				1) Consumption plan
