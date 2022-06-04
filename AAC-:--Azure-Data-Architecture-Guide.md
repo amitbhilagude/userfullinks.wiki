@@ -2,6 +2,14 @@
 2. Data transformation Process
    1. ETL: Extract data into one place, Transform it there, and then load it into a destination.
    2. ELT: Extract data in Destination and Transform it into destination only.
+3. Data Types
+   1. Relational Data stored as records
+   2. JSON or csv
+   3. Key-value Pair
+   4. Graph
+   5. Indexing DB specially designed for the search query
+   6. Time series data which is mapped with Timestamp always
+
 3. Data Warehousing
    1. Centralised repository to ingest all data sources.
    2. When to choose data warehousing
