@@ -34,5 +34,5 @@
       3. Client Application uses OLTP systems like SQL to store transactions into DB. ADF is used to move these data into Datawarehouse if it is massive data and multiple sources and it is following ETL process.. OLAP systems like Azure Analytics Service perform the transformation and make data available for reporting like Power BI.
              
    2. Big Data solutions
-       1. Big data is a solution built for massive NOSQL data of any type e.g. Json, documents or transactions.
+       1. Big data is a solution built for massive NOSQL data of any type e.g. Json, documents, key values pairs, Graphs or sometimes transactions.
  
