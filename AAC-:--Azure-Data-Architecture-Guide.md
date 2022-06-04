@@ -8,9 +8,11 @@
       1. Massive data coming from different sources.
       2. Required some simplified schema compared with sources.
       3. Restrict access to the data for specific users and not query directly to sources.
-      4. Efficient repository for heavy read and OLTP system may designed for heavy writes.
+      4. Efficient repository for heavy reads and OLTP system may be designed for heavy writes.
     3. Azure Support Azure Synapse as a Data warehouse repository and it has Azure Synapse Analytics service to support the heavy read on a big scale.
-4. Data solutions categories
+4. Semantic Model
+    1. Data Model transformed for reporting is semantic model.
+5. Data solutions categories
    1. Traditional RDBMS have Online transaction Processing(OLTP) and it requires Online Analytics Processing(OLAP) Mechanisms for analysis.
        1. Online Transactional Processing(OLTP)
              1. Database system is designed for online transactions and records in an efficient way. Which needs to have consistency and a rollback mechanism.
