@@ -9,6 +9,7 @@
       2. Required some simplified schema compared with sources.
       3. Restrict access to the data for specific users and not query directly to sources.
       4. Efficient repository for heavy read and OLTP system may designed for heavy writes.
+    3. Azure Support Azure Synapse as a Data warehouse repository and it has Azure Synapse Analytics service to support the heavy read on a big scale.
 4. Data solutions categories
    1. Traditional RDBMS have Online transaction Processing(OLTP) and it requires Online Analytics Processing(OLAP) Mechanisms for analysis.
        1. Online Transactional Processing(OLTP)
