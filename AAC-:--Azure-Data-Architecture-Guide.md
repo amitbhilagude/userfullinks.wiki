@@ -1,5 +1,5 @@
 1. Modern data architecture follows a polyglot persistence pattern which means there is no single Database type is used. It is decided based on the requirements.
-2. Data transformation is done using ETL or ELT process.
+2. Data transformation is done using the ETL or ELT process.
    1. ETL: Extract data into one place, Transform it there, and then load it into a destination.
    2. ELT: Extract data in Destination and Transform it into destination only.
 2. Data solutions categories
