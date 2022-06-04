@@ -9,9 +9,21 @@
       2. Required some simplified schema compared with sources.
       3. Restrict access to the data for specific users and not query directly to sources.
       4. Efficient repository for heavy reads and OLTP system may be designed for heavy writes.
-    3. Azure Support Azure Synapse as a Data warehouse repository and it has Azure Synapse Analytics service to support the heavy read on a big scale.
+    3. Data warehousing offering in Azure 
+       1. Warehousing options finalized based on Two categories
+          1. Symmetric Multiprocessing(SMP)
+              1. Sequence steps and not parallel processing are required for tasks
+              2. Azure offering can be used as SQL DB or SQL in VM.
+          2.  Massively Parallel Processing(MPP)
+              1. Tasks need to be performed in parallel.
+              1. Azure offerings are Azure Synapse Analytics, Apache Hive on HDInsight, and Interactive Query on HD Insights.
+    3. Challenges
+         1. When to clean up data
+         2. How to copy data into Datawarehouse
+         3. Data consistency and accuracy.
+         4. Maintain relationship same as sources if required.
 4. Semantic Model
-    1. Data Model transformed for reporting is semantic model.
+    1. Data Model transformed for reporting is a semantic model.
 5. Data solutions categories
    1. Traditional RDBMS have Online transaction Processing(OLTP) and it requires Online Analytics Processing(OLAP) Mechanisms for analysis.
        1. Online Transactional Processing(OLTP)
