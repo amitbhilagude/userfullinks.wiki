@@ -1,8 +1,15 @@
 1. Modern data architecture follows a polyglot persistence pattern which means there is no single Database type is used. It is decided based on the requirements.
-2. Data transformation is done using the ETL or ELT process.
+2. Data transformation Process
    1. ETL: Extract data into one place, Transform it there, and then load it into a destination.
    2. ELT: Extract data in Destination and Transform it into destination only.
-2. Data solutions categories
+3. Data Warehousing
+   1. Centralised repository to ingest all data sources.
+   2. When to choose data warehousing
+      1. Massive data coming from different sources.
+      2. Required some simplified schema compared with sources.
+      3. Restrict access to the data for specific users and not query directly to sources.
+      4. Efficient repository for heavy read and OLTP system may designed for heavy writes.
+4. Data solutions categories
    1. Traditional RDBMS have Online transaction Processing(OLTP) and it requires Online Analytics Processing(OLAP) Mechanisms for analysis.
        1. Online Transactional Processing(OLTP)
              1. Database system is designed for online transactions and records in an efficient way. Which needs to have consistency and a rollback mechanism.
