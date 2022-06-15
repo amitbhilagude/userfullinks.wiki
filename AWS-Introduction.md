@@ -16,3 +16,5 @@
       2. Amazone Machine Image -> OS Image in Azure
    2. Elastic BeanStock ->Azure App Service
    3. AWS Lambda -> Azure Function
+4. CDN and Networking
+   1. Virtual Private Cloud -> Vnet in azure
