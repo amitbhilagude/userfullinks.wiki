@@ -7,3 +7,12 @@
 2. User Types
    1. Root user: First user which is creating while activating AWS subscription and selected the support plan during the activation process.
    2. IAM User:
+3. Compute Services
+   1. Amazon EC2(Elastic compute2) ->VMs into Azure
+      1. Instance Type
+         1. General Purpose  -> Same in Azure
+         2. Compute, Memory, and Storage Optimised  -> Same in Azure
+         3. Accelerated computing  -> GPU in Azure
+      2. Amazone Machine Image -> OS Image in Azure
+   2. Elastic BeanStock ->Azure App Service
+   3. AWS Lambda -> Azure Function
