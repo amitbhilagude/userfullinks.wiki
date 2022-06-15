@@ -18,3 +18,5 @@
    3. AWS Lambda -> Azure Function
 4. CDN and Networking
    1. Virtual Private Cloud -> Vnet in azure
+   2. Direct Connect -> Express Route
+   3. Route 53 -> Azure DNS and Traffic manager
