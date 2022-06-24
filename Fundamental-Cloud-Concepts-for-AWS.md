@@ -7,4 +7,6 @@
 3. AWS Support Tool
    1. Support Tool
    2. Personal Health Dashboard
+      1. Similar to Azure Health
    3. AWS Trust Advisor
+      3. Recommendation. Similar to Azure Advisor
