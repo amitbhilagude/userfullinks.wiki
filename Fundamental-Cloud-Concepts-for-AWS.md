@@ -4,3 +4,7 @@
 2. AWS Total Cost of Ownership (TCO) Calculator
    1. Pricing calculator https://calculator.aws/#/
    2. There is also a TCO calculator to calculate the similar costs in the cloud e.g. Azure has https://azure.microsoft.com/en-us/pricing/tco/calculator/
+3. AWS Support Tool
+   1. Support Tool
+   2. Personal Health Dashboard
+   3. AWS Trust Advisor
