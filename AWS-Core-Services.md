@@ -99,10 +99,13 @@
     6. Redshift -> Synapse Analytics
        1. Data warehouse solution
 5. App integration services 
-    1. Simple Notification Service  -> Service Bus Topic- Subscribe and Push notifications in azure
+    1. Simple Notification Service(SNS)  -> Service Bus Topic- Subscribe and Push notifications in azure
         1. Used for Pub-sub model
-        2. Support for SMS, email notification as well
-     2. 
+        2. Support for SMS, and email notifications as well
+     2. Simple Queue Service(SQS)  -> Service bus queue
+        1. Types
+           1. Standard -> Storage queue in Azure
+           2. FIFO -> Service bus queue. Guaranteed FIFO delivery
         
 
              
