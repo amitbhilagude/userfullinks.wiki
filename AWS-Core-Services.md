@@ -98,6 +98,11 @@
        1. Support In-memory and Redis cache both
     6. Redshift -> Synapse Analytics
        1. Data warehouse solution
+5. App integration services 
+    1. Simple Notification Service  -> Service Bus Topic- Subscribe and Push notifications in azure
+        1. Used for Pub-sub model
+        2. Support for SMS, email notification as well
+     2. 
         
 
              
