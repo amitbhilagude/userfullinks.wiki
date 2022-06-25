@@ -80,9 +80,9 @@
     1. Category
         1. IaaS - Run DB on EC2 instances
         2. PaaS -> Amazon RDS. Relational Database management Service
-        3. SaaS -> D
+        3. SaaS -> Dynamo DB No-SQL
     2. Amazon RDS
-       1. Supported DB
+        1. Supported DB
            1. SQL
            2. MySQL
            3. Oracle
@@ -92,6 +92,9 @@
     3. Database Management Service (DMS)
        1. Database migration service to migrate data one time or continuous sync
        2. Pay-as-go offering
+    4. Dynamo DB  -> Cosmos DB
+        1. No-SQL DB with highly scalable
+        
 
              
      
