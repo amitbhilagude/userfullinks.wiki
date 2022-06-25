@@ -23,4 +23,10 @@ AWS Software Development KIT(SDK)
       2. Purchase Option
          1. VMs configuration is based on vCore(CPU), Memory and OS Type(Linux or Windows) e.g. T, M, I and P series
          2. On-demand(Create when necessary charge based on hours running), Reserved(Reserve instance for 1-3 years), Saving plan(Similar to Reserved but applicable not on only VMs but other cloud offering like BeanStack and Lambda, Spot(Cheapest option with biding option) and dedicated options(Dedicated instances)
+   2. BeanStack
+      1. Advantages
+         1. PaaS offering
+         2. No operation overhead
+         3. Built-in deployment and monitoring capabilities
+
 
