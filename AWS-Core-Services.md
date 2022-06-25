@@ -65,11 +65,12 @@
                 2, Glacier - minimum 180 days of archival, can access per hour,  23 times less than expensive than standard            
        3. Object -> Blob in Azure
        4. Elastic Block Store -> Data disk in Azure Blob storage
-             1. Files can be uploaded in EBS and attached to an EC2 instance. It follows same HDD plans
+             1. Files can be uploaded in EBS and attached to an EC2 instance. It follows the same HDD plans
        5. Elastic File System(EFS)  -> Azure files
              1. Fully managed NFS file system
              2. Support TBs and PBs
              3. Designed for Linux workload
+             4. Advantages over EBS is it supports availability zones. One instance will be used in multiple zones.
              
      
 
