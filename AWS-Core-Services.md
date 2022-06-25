@@ -106,6 +106,8 @@
         1. Types
            1. Standard -> Storage queue in Azure
            2. FIFO -> Service bus queue. Guaranteed FIFO delivery
+     3. AWS Step Functions -> Logic app in Azure
+           1. Workflow service
         
 
              
