@@ -71,6 +71,7 @@
              2. Support TBs and PBs
              3. Designed for Linux workload
              4. Advantages over EBS is it supports availability zones. One instance will be used in multiple zones.
+             5. Amazon FSx : EFS system design for Windows work load with some built-in integration like AD
              
      
 
