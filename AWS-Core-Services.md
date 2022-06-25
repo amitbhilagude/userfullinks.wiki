@@ -76,6 +76,20 @@
              1. Both are used large scale data transfer in PBs and exabytes
              2. Snowball device will be sent to you where on-prem data will transfer into that and ship it into the courier
              3. Snowmobile similar to snowball but Shipping container transfer to you. Data transfer to the snowmobile and then to the S3.
+4. Database Management Service
+    1. Category
+        1. IaaS - Run DB on EC2 instances
+        2. PaaS -> Amazon RDS. Relatin Database management Service
+        3. SaaS -> D
+    2. Amazon RDS
+       1. Supported DB
+           1. SQL
+           2. MySQL
+           3. Oracle
+           4. Maria
+           5. PostgreSQL
+           6. Amazon Arora
+
              
      
 
