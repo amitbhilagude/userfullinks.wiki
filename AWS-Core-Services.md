@@ -76,7 +76,7 @@
              1. Both are used large scale data transfer in PBs and exabytes
              2. Snowball device will be sent to you where on-prem data will transfer into that and ship it into the courier
              3. Snowmobile similar to snowball but Shipping container transfer to you. Data transfer to the snowmobile and then to the S3.
-4. Database Management Service
+4. Database Service
     1. Category
         1. IaaS - Run DB on EC2 instances
         2. PaaS -> Amazon RDS. Relational Database management Service
