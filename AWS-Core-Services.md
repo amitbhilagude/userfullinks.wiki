@@ -94,6 +94,10 @@
        2. Pay-as-go offering
     4. Dynamo DB  -> Cosmos DB
         1. No-SQL DB with highly scalable
+    5. Elastic cache -> Azure cache for Redis
+       1. Support In-memory and Redis cache both
+    6. Redshift -> Synapse Analytics
+       1. Data warehouse solution
         
 
              
