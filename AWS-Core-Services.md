@@ -16,7 +16,10 @@ AWS Software Development KIT(SDK)
 3. Compute Services
    1. Amazon EC2(Elastic compute2) ->VMs into Azure
    2. Instance Type
-      1. General Purpose -> Same in Azure
+      1. General-Purpose -> Same in Azure
       2. Compute, Memory, and Storage Optimised -> Same in Azure
       3. Accelerated computing -> GPU in Azure
-      4. Amazone Machine Image -> OS Image in Azure
+      4. Amazone Machine Image(AMI) -> OS Image in Azure
+   3. Purchase Option
+      1. VMs configuration is based on vCore(CPU), Memory and OS Type(Linux or Windows) e.g. T, M, I and P series
+      2. On-demand(Create when necessary), Reserved(Reserve instance for 1-3 years), Saving plan(Similar to Reserved but applicable not on only VMs but another cloud offering like BeanStack and Lambda, Spot(Cheapest option with biding option) and dedicated options(Dedicated instances)
