@@ -79,7 +79,7 @@
 4. Database Management Service
     1. Category
         1. IaaS - Run DB on EC2 instances
-        2. PaaS -> Amazon RDS. Relatin Database management Service
+        2. PaaS -> Amazon RDS. Relational Database management Service
         3. SaaS -> D
     2. Amazon RDS
        1. Supported DB
@@ -88,7 +88,10 @@
            3. Oracle
            4. Maria
            5. PostgreSQL
-           6. Amazon Arora
+           6. Amazon Aurora  - Server-less offering
+    3. Database Management Service (DMS)
+       1. Database migration service to migrate data one time or continuous sync
+       2. Pay-as-go offering
 
              
      
