@@ -71,7 +71,11 @@
              2. Support TBs and PBs
              3. Designed for Linux workload
              4. Advantages over EBS is it supports availability zones. One instance will be used in multiple zones.
-             5. Amazon FSx : EFS system design for Windows work load with some built-in integration like AD
+             5. Amazon FSx: EFS system design for Windows workload with some built-in integration like AD
+        6. AWS Snowball and Snowmobile -> Azure Data box
+             1. Both are used large scale data transfer in PBs and exabytes
+             2. Snowball device will be sent to you where on-prem data will transfer into that and ship it into the courier
+             3. Snowmobile similar to snowball but Shipping container transfer to you. Data transfer to the snowmobile and then to the S3.
              
      
 
