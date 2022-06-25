@@ -51,6 +51,23 @@ AWS Software Development KIT(SDK)
         2.  AWS Shield for DDoS -> Azure DDos
         2.  AWS WAF -> Azure WAF
     5. API Gateway -> Azure API Management in Azure
+3. S3 -> Blob storage in Azure
+    1. Overview
+       1. Bucket -> Container in Azure
+       2. Storage class -> Account type in Azure(Hot, Cool, and Archive)
+          1. Types: Archival and Non-Archival
+             1. Non-Archival types
+                1. S3 Standard - Frequent access-> Hot
+                2. S3 Intelligent Tiering -> automatically chooses storage class based on usage. It is like moving data from Hot and cool automatically based on Access.
+                3. S3 Standard Infrequent Access(IA)-> Cool
+                4. S3 One zone IA -> Cool access with locally redundant
+              2. Archival Types (Glacier and Glacier Deep Storage)
+                1. Glacier - minimum 90 days of archival, can access per minutes and hours - 5 times less expensive than Standard plan
+                2, Glacier - minimum 180 days of archival, can access per hour,  23 times less than expensive than standard
+
+             
+       3. Object -> Blob in Azure
+     
 
              
             
