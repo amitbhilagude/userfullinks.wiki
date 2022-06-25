@@ -30,5 +30,29 @@ AWS Software Development KIT(SDK)
          3. Built-in deployment and monitoring capabilities
    3. Lambda -> Azure Function in Azure
       1. Serverless offering with pay-as-go.
+2. Networking
+    1. VPC -> vnet in Azure
+       1. Features
+          1. Peering
+          2. Subnet
+          3. Route Table
+          4. IP address range
+          5. Network gateways
+    2. Route 53  -> DNS and Traffic manager
+        1. Edge location service and highly available
+        2. DNS and global routing
+    3. Elastic Load Balancer
+        1. Types
+            1. Application Load Balancer(ALB - Level 7)  ->> App gateway in Azure
+            2. Network Load balancer(NLB - Level 4)  -> Standard Load Balancer
+            3. Classic Load Balancer
+    4. CloudFront  -> CDN in Azure
+        1.  Utilised edge locations
+        2.  AWS Shield for DDoS -> Azure DDos
+        2.  AWS WAF -> Azure WAF
+    5. API Gateway -> Azure API Management in Azure
+
+             
+            
 
 
