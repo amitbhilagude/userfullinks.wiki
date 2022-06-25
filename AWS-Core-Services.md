@@ -8,8 +8,7 @@
   7. Virtual Private Cloud -> Vnet in azure
   8. Direct Connect -> Express Route
   9. Route 53 -> Azure DNS and Traffic manager
-
-AWS Software Development KIT(SDK)
+  10. AWS Software Development KIT(SDK)
 2. User Types
    1. Root user: First user which is creating while activating AWS subscription and selected the support plan during the activation process.
    2. IAM User:
@@ -63,10 +62,15 @@ AWS Software Development KIT(SDK)
                 4. S3 One zone IA -> Cool access with locally redundant
               2. Archival Types (Glacier and Glacier Deep Storage)
                 1. Glacier - minimum 90 days of archival, can access per minutes and hours - 5 times less expensive than Standard plan
-                2, Glacier - minimum 180 days of archival, can access per hour,  23 times less than expensive than standard
-
-             
+                2, Glacier - minimum 180 days of archival, can access per hour,  23 times less than expensive than standard            
        3. Object -> Blob in Azure
+       4. Elastic Block Store -> Data disk in Azure Blob storage
+             1. Files can be uploaded in EBS and attached to an EC2 instance. It follows same HDD plans
+       5. Elastic File System(EFS)  -> Azure files
+             1. Fully managed NFS file system
+             2. Support TBs and PBs
+             3. Designed for Linux workload
+             
      
 
              
