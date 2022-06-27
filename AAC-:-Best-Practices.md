@@ -61,6 +61,8 @@
            7. Redis cache support to fetch the recently accessed items. (Algo combination of LinkedList and HashSet)
            8. Redis cache support sorting mechanism.
            9. Redis cache supports pub-sub pattern.
+           10. AWS Elastic cache supports Cache for Redis and in-memory cache
+           
    
      6. **_CDN_**
            1. Versioning: New version of the release can be managed by adding a different folder in a container so that URI will be changed or set the TTL
