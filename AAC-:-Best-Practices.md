@@ -78,10 +78,10 @@
            2. Benefits: Used to separate data can be stored in different stores if they don't in a single query. Easy to scale out if it grows.
            3. SQL Server Partitioning
                1. e.g. Multi tenanted architecture with sharding uses a single database for multiple tenants and with the help, Elastic database Client Library and ShardMap managed request is routed. Option to store small size tenant into single DB and Large tenant into dedicated DB with future migration support. The partition key is Tenant Id here
-           4. Azure Table Storage Partitioning
+           4. Azure Table Storage Partitioning -> Dynamodb in AWS
                1. Partition key is PartitionKey and Row key which is unique within Partition.
                2. To support the scalability by adding another Azure Table.
-           5. Azure Blob Storage Partitioning
+           5. Azure Blob Storage Partitioning  -> S3 in AWS
                1. Partition key is account name + container name + blob name
                2. If your naming scheme uses timestamps or numerical identifiers, it can lead to excessive traffic going to one partition, limiting the system from effectively load balancing. Instead, consider prefixing the name with a three-digit hash
                3. Types of Blob
