@@ -24,7 +24,7 @@
               2. Azure offering can be used as SQL DB or SQL in VM.
           2.  Massively Parallel Processing(MPP)
               1. Tasks need to be performed in parallel.
-              1. Azure offerings are Azure Synapse Analytics, Apache Hive on HDInsight, and Interactive Query on HD Insights.
+              1. Azure offerings are Azure Synapse Analytics(Redshift in AWS), Apache Hive on HDInsight, and Interactive Query on HD Insights.
     3. Challenges
          1. When to clean up data
          2. How to copy data into Datawarehouse
