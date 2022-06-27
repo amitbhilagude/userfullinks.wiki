@@ -88,13 +88,13 @@
                   1. Block Blob: Used for Large binary objects. Use block blobs in scenarios when you need to upload or download large volumes of data quickly
                   2. Page BLob: Used page blobs for applications that require random rather than serial access to parts of the data.
                   3. Append BLob: An append blob of the same size as Block blob is composed of blocks and is optimized for append operations. When you modify an append blob, blocks are added to the end of the blob only
-           6. Azure Storage Queue Partitioning
+           6. Azure Storage Queue Partitioning  -> Simple Queue Service(SQS)
                1. Azure Storage queue partitioning based on Queue name. 
                2. An Azure storage queue can handle up to 2,000 messages per second. If you need to process messages at a greater rate than this, consider creating multiple queues
-           7. Azure Service Bus Partitioning
+           7. Azure Service Bus Partitioning   -> Simple Notification Service(SNS)
                1. Azure Service partitioning can be enabled by EnablePartitioning property
                2. Enable partitioning will help to use separate message stores and message brokers. By Default, each queue or topic uses a single message broker. The service bus takes care of managing fragments for each message and which store and broker to use. Service bus identifies it based on SessionId, PartitionKey, and MessageId. the same id is sent to the same fragment.
-          8. Cosmos DB partitioning
+          8. Cosmos DB partitioning  -> DynamoDB
                1. Based on Partition Key per collection
                2. Fixed-sized container with same partition key data has a max of 20 GB of data. If required max size, Create unlimited container. But always define the correct partition key to exceed the limit.
           9. Azure Search Partition
