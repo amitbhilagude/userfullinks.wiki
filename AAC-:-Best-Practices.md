@@ -40,17 +40,17 @@
            2. Request-Response pattern in Service Bus
            3. Callback to the UI using Push notification or Webhooks
         3. Technology choice
-           1. Web job : 
+           1. Web job : -> Not available in AWS. Need to go alternate options
                 1. Run continuously to receive event trigger from queue e.g. Service bus.  
                 2. Can run on Schedule
                 3. Can set as a single-ton
                 4. Recommended to choose separate app service and plan to avoid impact on existing app service.
-           2. Azure function
+           2. Azure function  -> Lambda.
                 1. Trigger and schedule options for a short run.
-           3. Virtual Machine
-           4. Azure Batch
+           3. Virtual Machine  -> EC2
+           4. Azure Batch  -> AWS Batch
                  1. Used for High-performance load
-           5. AKS
+           5. AKS  -> EKS
      5. _**Caching**_
            1. Private and Shared Cache: Private cache is the memory used of the same Application Server. A shared cache is an external Server that can be used by any other application. ASP.Net core supports the IMemoryCache interface to use a private cache. Redis cache is a shared cache.
            2. Cache expiry will support Absolute expiry(Upper bound) and Sliding expiry. If sliding expiry is set cache gets expiry if it is not accessed in sliding expiry time. If it is accessed then it will expire in the absolute expiry time.
