@@ -1,4 +1,4 @@
-1. Azure Data Factory(ADF)
+1. Azure Data Factory(ADF) -> Data Pipeline in AWS
    1. Cost
        1. Cost is decided based on Data Unit Activity costs.
    2. Main componenets
