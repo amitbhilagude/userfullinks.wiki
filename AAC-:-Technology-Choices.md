@@ -142,9 +142,9 @@
             1. Vnet peering: Virtual network peering connects two Azure virtual networks. Traffic between virtual machines in the peered virtual networks is routed through the Microsoft backbone infrastructure, through private IP addresses only.No public internet is involved. You can also peer virtual networks across Azure regions (global peering).
             2. VPN Gateway: Used to send traffic between an Azure virtual network and an on-premises location over the public internet. you can also use a VPN gateway to send traffic between Azure virtual networks without peering. Each virtual network can have at most one VPN gateway.
     6. _**Choose Messaging Service**_
-       1. Service Bus: Messaging
-       2. Event Grid: Reactive messaging for some action happens
-       3. Event Hub: Big Data events streaming can handle massive events
+       1. Service Bus: Messaging  -> SNS or SQL in aws
+       2. Event Grid: Reactive messaging for some action happens   -> Event bridge in AWS
+       3. Event Hub: Big Data events streaming can handle massive events   -> Event Kinesis
     7. _**Choose IoT Solutions**_
        1. https://docs.microsoft.com/en-us/azure/architecture/example-scenario/iot/iot-central-iot-hub-cheat-sheet
     8. _**Choose Mobile Development Framework**_
