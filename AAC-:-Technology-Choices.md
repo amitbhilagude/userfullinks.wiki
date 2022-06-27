@@ -43,28 +43,28 @@
          8. Syncing large data from the on-prem cloud with archiving mechanism - Azure Data Box Gateway along with Azure Stack edge.  - AWS Snowball\Snowmobile
          9. Syncing of On-Prem files to Azure Files - Azure File Sync -> AWS Data sync
     5. **_Choose Data Store_**
-       1. Relational Database and normalized data
+       1. Relational Database and normalized data  -> RDs in AWS
           1. Azure SQL DB
           2. Azure Database for MySQL
           3. Azure Database for PostgreSQL
           4. Azure Database for MariaDB
-       2. Key-Value Store
+       2. Key-Value Store  -> Dynamo in AWS
           1. Azure Cosmos DB Table API
           2. Azure Cache for Redis
           3. Azure Table Storage
-       3. Document Store( Document is collection of fields like JSON)
+       3. Document Store( Document is collection of fields like JSON)  -> Daynamo in AWS
           1. Azure Cosmos DB Table API
        4. Graph Database
           1. Azure Cosmos DB Gremlin API
           2. Azure SQL DB
        5. Data Analytics
           1. Data Lake Storage Gen V2
-          2. Azure Synapse SQL
+          2. Azure Synapse SQL  -> Redshift in AWS
        6. Column-Family database (Denormilised data)
           1. Azure Cosmos DB Cassandra API
           2. HBase in HDInsight
        7. Search Engine Database
-          1. Azure Cognitive Search
+          1. Azure Cognitive Search  - Elastic Search
        8. Time Series Database (Collect data real-time)
           1. Azure Time Series Insights
           2. Azure Data Explorer
@@ -85,7 +85,7 @@
              1. Azure Synapse Analytics: is upgraded version SQL DW + ML +Power BI that integrates with ADLS + Data Bricks.
              2. Azure Analysis Service: this is an upgraded version of the SQL Server Analysis Service on the cloud.
              2. Apache Spark in Azure Synapse Analytics: Support to Store spark data
-             3. Azure Data Bricks
+             3. Azure Data Bricks  : AWS Data bricks
              4. Azure Data Explorer: Used for real-time analytics
              5. Azure SQL DB or other offerings managed instance or in VM
              6. Apache HBase in Azure HDInsight: Support of Apache HBase
