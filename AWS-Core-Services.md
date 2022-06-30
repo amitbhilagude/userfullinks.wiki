@@ -44,7 +44,7 @@
         1. Types
             1. Application Load Balancer(ALB - Level 7)  ->> App gateway in Azure
             2. Network Load balancer(NLB - Level 4)  -> Standard Load Balancer
-            3. Classic Load Balancer
+            3. Classic Load Balancer -> Old load balancer supports both levels 4 and 7. Only supported for Classic VMs now.
     4. CloudFront  -> CDN in Azure
         1.  Utilised edge locations
         2.  AWS Shield for DDoS -> Azure DDos
