@@ -19,7 +19,7 @@
        7. Handle Large binary object using Chunks or compressed data by passing Accept-Encoding: gzip request header.
        8. Large numbers of object to support the paginations.e.g. https://www.adventure-works.com/api/orders?limit=30&offset=50
        9. Sending response back to the Client from Server options
-          1. WebSocket
+          1. WebSocket/Server Sent Event/ Long Polling/gRPC
           2. Azure Signalr
           3. Azure Notification Hub
           4. Comet (Good for old browser, new browser has above option)
