@@ -54,10 +54,14 @@
    3. Issues and considerations
        1. Data consistency. How to do make sure data in the cache is consistent in DB and cache.
        2. MAS scenario in a project where a change in role doesn't reflect.
-7. Choreography Pattern
-   1. Having multiple services then central service to do all the tasks e.g. Microservices architecture will have container orchestrator to do all jobs like deployment, routing, etc.
-   2. In some of the scenarios, You may introduce many services in the future and the orchestrator needs to know all the services so the solution for this replaces the Orchestrator with Messaging architecture like service bus so received service will have a responsibility to do the job. 
-   3. Rear scenario to replace orchestrator in Microservices  
+7. SAGA Pattern
+    1. It is implemented using two types of Microservices
+       1. Choreography
+       2. Orchestrator
+    2. Choreography Pattern
+       1. This pattern raises event-based architecture. All Microservices communicated to each other using events raised in Messaging system like Service Bus.
+    3. Orchestrator Pattern
+       1. Single orchestrator service takes care of communicating to Microservices. Microservices raises command to Orchestrator service which communicates other Microservices.
 8. Circuit Breaker Pattern
    1. This pattern will make sure your system is highly available.
    2. One of the endpoints is not available for a specific time e.g. CPU usage is higher to a specific node in Microservice then the request can route to another node.
@@ -100,7 +104,6 @@
     1. This pattern is used to manage the concurrent requests and to avoid a single receiver which may create a bottleneck in pick load.
     2. This pattern is similar to the load balancer in front of Microservices in scenarios like AKS but it is good for Event-driven and monolith architecture
     3. You can have a service bus instead of the load balancer and install multiple receivers so that anyone will pick that message.
-14. SAGA Pattern
 15. Edge Workload Configurations Pattern
     1. This pattern is used to manage the configuration at edge locations assuming you will have multiple edge locations and it is hard to manage the consistency in the configurations.
     2. In this scenario, All configurations are maintained cloud and deployed using CI-CD pipelines.
