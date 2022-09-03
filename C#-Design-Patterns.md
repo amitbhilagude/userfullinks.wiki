@@ -75,6 +75,9 @@
 16. Builder Pattern
 17. Anti-Pattern
     1. These are opposite to the pattern where it gives information about how not to solve the problem. Or They are identified as more frequent use patterns which created the problem.
+18. Decorator Pattern
+    1. Used for extending existing classes functionality.
+    2. IDistributed redis cache get and set key requires multiple classes. This is possible with single IDistributecache implemented.
      
  
     
