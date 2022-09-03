@@ -28,7 +28,7 @@
    4. Polymorphism means that you can have multiple classes that can be used interchangeably, even though each class implements the same properties or methods in different ways. You used Polymorphism when you created virtual methods that derived classes could override to create specific behavior for that account type.
   5. https://github.com/amitbhilagude/userfullinks/wiki/OOPS-Concepts
 3. C# 9.0 Features
-   1. Record Type: Immutable type
+   1. Record Type: Immutable type. Internally it creates a class with all properties read-only. This is a good option if you don't want to change the value of an object. Another important feature is comparing two objects. Normal equal will compare reference however record type will compare each property
    2. Init only setters: Replacement of set in property if we wish make property as immutable type
    3. Top level setters: Reduce of line of code to one line
    4. Pattern matching enhancement
