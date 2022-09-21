@@ -49,3 +49,6 @@ Brewer contrasts ACID with BASE in the following way:
 An application works basically all the time (basically available), don’t have to be consistent all the time (soft-state) but will be in some known state eventually (eventual consistency) in contrast ACID properties provide strict consistency. Strict consistency means that all read operations must return the same data from the latest completed write operation. Such a strict consistency cannot be achieved together with availability and partition tolerance according to the CAP theorem.
 
 To conclude, since network partition failure is a possibility in a NOSQL database it is not possible to provide Consistency and Availability guarantees at the same time which is essential for a transactional processing system like an RDBMS.
+
+
+CAP Theorem
