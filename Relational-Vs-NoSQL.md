@@ -14,13 +14,9 @@
    1. CAP Theorem
       1. C stands for Consistency
       2. A stands for Availability
-
-P stands for Partition Tolerance
-
-The CAP theorem states that a network shared data system can either guarantee consistency or availability in case of a network partition failure.
-
-Note: It provides both consistency and availability if there is now network partition failure. Remember that I mentioned that RDBMs provide Consistency and Availability. This is because an RDBMS is not a network shared data system and hence there is no scope of partition tolerance.
-
+      3. P stands for Partition Tolerance
+  2. The CAP theorem states that a network shared data system can either guarantee consistency or availability in case of a network partition failure.
+    
 A network shared data system can divided into 02 types based on the guarantees they provide:
 
 CP - Consistent And Partition Tolerant
