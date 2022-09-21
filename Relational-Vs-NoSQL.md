@@ -23,9 +23,11 @@
          1. CP - Consistent And Partition Tolerant
             1. In case of a network partition failure, all nodes in the system will provide the most recent successfull write or will fail to provide any data. It implements the Strong Consistency model.
         2. AP - Available And Partition Tolerant
-           1. In case of a network partition, all nodes in the system will always provide the data but will not guarantee the data to be the most recent successfull write. It implements the Eventual Consistency model.
+           1. In case of a network partition, all nodes in the system will always provide the data but will not guarantee the data to be the most recent 
+successful write. It implements the Eventual Consistency model.
   3. CAP theorem has proposed BASE properties (instead of ACID properties) which describe the NOSQL database functioning:
      1. BA - Basically Available
      2. S - Soft-state
      3. E- Eventual consistency.
+  4. Relational databases typically provide consistency and availability. NoSQL databases typically support high availability and partition tolerance
 
