@@ -16,28 +16,13 @@
       2. A stands for Availability
       3. P stands for Partition Tolerance
   2. The CAP theorem states that a network shared data system can either guarantee consistency or availability in case of a network partition failure.
-    
-A network shared data system can divided into 02 types based on the guarantees they provide:
+      1. A network shared data system can divided into 02 types based on the guarantees they provide:
+         1. CP - Consistent And Partition Tolerant
+            1. In case of a network partition failure, all nodes in the system will provide the most recent successfull write or will fail to provide any data. It implements the Strong Consistency model.
+        2. AP - Available And Partition Tolerant
+           1. In case of a network partition, all nodes in the system will always provide the data but will not guarantee the data to be the most recent successfull write. It implements the Eventual Consistency model.
+  3. CAP theorem has proposed BASE properties (instead of ACID properties) which describe the NOSQL database functioning:
+     1. BA - Basically Available
+     2. S - Soft-state
+     3. E- Eventual consistency.
 
-CP - Consistent And Partition Tolerant
-In case of a network partition failure, all nodes in the system will provide the most recent successfull write or will fail to provide any data. It implements the Strong Consistency model.
-AP - Available And Partition Tolerant
-In case of a network partition, all nodes in the system will always provide the data but will not guarantee the data to be the most recent successfull write. It implements the Eventual Consistency model.
-NOSQL databases are also classified based on the above 02 types of gurantees they provide.
-
-Eric Brewer who came up the CAP theorem has proposed BASE properties (instead of ACID properties) which describe the NOSQL database functioning:
-
-BA - Basically Available,
-
-S - Soft-state,
-
-E- Eventual consistency.
-
-Brewer contrasts ACID with BASE in the following way:
-
-An application works basically all the time (basically available), don’t have to be consistent all the time (soft-state) but will be in some known state eventually (eventual consistency) in contrast ACID properties provide strict consistency. Strict consistency means that all read operations must return the same data from the latest completed write operation. Such a strict consistency cannot be achieved together with availability and partition tolerance according to the CAP theorem.
-
-To conclude, since network partition failure is a possibility in a NOSQL database it is not possible to provide Consistency and Availability guarantees at the same time which is essential for a transactional processing system like an RDBMS.
-
-
-CAP Theorem
