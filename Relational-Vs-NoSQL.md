@@ -3,16 +3,12 @@
    2. Consistency: Keep consistency always E.g. Money deducted from one account then it should also credit from another account
    3. Isolation: Each transaction is in isolation event there are running in shared memory and CPU.
    4. Durability: DB needs to be durable by taking backup so that we can't data loss. 
-2. Why No-SQL DB not a choice if you want to maintain ACID property
-Let us first understand and appreciate the features provided by RDBMS and NOSQL databases. This will help you understand things in the right perspective.
-
-RDBM (Relational Database Management System) supports transaction processing which is supported by ACID (Atomicity, Consistency, Isolation, Durability) properties. An RDBMS stores all its data over a single machine which makes the system Consistent and Available all the time. (We will revisit and contrast these 02 guarantees later when we discuss CAP theorem in context of NOSQL databases)
-
-Since an RDBMS can only be scaled vertically, there is a limit on the maximum volume of data it can store and process.
-
-This was a major limitation as the growth of internet and internet based businesses led to a generation of voluminous data systems which need to store and process volumes of data which cannot be handled by a single system. This is the time Big Data was born.
-
-A distributed database which stores the data across multiple nodes in a cluster in a distributed fashion was the solution as it was horizontally scalable. For example, if a table has 100 records and the database has 10 nodes then it may store 10 records on each node. This process of dividing the data across multiple nodes in a distributed fashion is called partitioning or sharding.
+2. Relational
+   1. An RDBMS stores all its data over a single machine\Data center which makes the system Consistent and Available all the time and it is choice of ACID Property (We will revisit and contrast these 02 guarantees later when we discuss the CAP theorem in the context of NoSQL databases)
+   2. RDBMS can only be scaled vertically, there is a limit on the maximum volume of data it can store and process.
+2. NoSQL
+   1. A distributed database that stores the data across multiple nodes in a cluster in a distributed fashion that is horizontally scalable. For example, if a table has 100 records and the database has 10 nodes then it may store 10 records on each node. This process of dividing the data across multiple nodes in a distributed fashion is called partitioning or sharding.
+  2. distributed system doesn't guarantee about ACID property
 
 A NOSQL database (or non-relational databases) is a distributed database which do not support transaction processing and hence ACID properties do not come into picture. It is also called a network shared data system.
 
