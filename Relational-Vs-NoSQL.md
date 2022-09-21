@@ -8,15 +8,12 @@
    2. RDBMS can only be scaled vertically, there is a limit on the maximum volume of data it can store and process.
 2. NoSQL
    1. A distributed database that stores the data across multiple nodes in a cluster in a distributed fashion that is horizontally scalable. For example, if a table has 100 records and the database has 10 nodes then it may store 10 records on each node. This process of dividing the data across multiple nodes in a distributed fashion is called partitioning or sharding.
-  2. distributed system doesn't guarantee about ACID property
-
-A NOSQL database (or non-relational databases) is a distributed database which do not support transaction processing and hence ACID properties do not come into picture. It is also called a network shared data system.
-
-In order to understand how a network shared data system is designed, we have to understand CAP theorem.
-
-C stands for Consistency
-
-A stands for Availability
+   2. Distributed system doesn't guarantee ACID property
+   3. This type of DB is called a Network Shared Data System.
+3. Network Shared Data System
+   1. CAP Theorem
+      1. C stands for Consistency
+      2. A stands for Availability
 
 P stands for Partition Tolerance
 
