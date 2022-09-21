@@ -1,4 +1,4 @@
-1. ACID Property Overview
+1. ACID Property Overview (It is called Data integrity Properties)
    1. Atomicity: Either All or None. Any transaction failure then will roll back to the original state. E.g. If transaction commit didn't succeed then can we rollback the transaction
    2. Consistency: Keep consistency always E.g. Money deducted from one account then it should also credit from another account
    3. Isolation: Each transaction is in isolation event there are running in shared memory and CPU.
@@ -6,10 +6,13 @@
 2. Relational
    1. An RDBMS stores all its data over a single machine\Data center which makes the system Consistent and Available all the time and it is choice of ACID Property (We will revisit and contrast these 02 guarantees later when we discuss the CAP theorem in the context of NoSQL databases)
    2. RDBMS can only be scaled vertically, there is a limit on the maximum volume of data it can store and process.
+   3. Used for fixed schema
+   5. Need to keep relations between schemas.
 2. NoSQL
    1. A distributed database that stores the data across multiple nodes in a cluster in a distributed fashion that is horizontally scalable. For example, if a table has 100 records and the database has 10 nodes then it may store 10 records on each node. This process of dividing the data across multiple nodes in a distributed fashion is called partitioning or sharding.
    2. Distributed system doesn't guarantee ACID property
    3. This type of DB is called a Network Shared Data System.
+   4. Used for unstructured data and you may not have same properties for each record.
 3. Network Shared Data System
    1. CAP Theorem
       1. C stands for Consistency
