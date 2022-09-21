@@ -29,5 +29,12 @@ successful write. It implements the Eventual Consistency model.
      1. BA - Basically Available
      2. S - Soft-state
      3. E- Eventual consistency.
-  4. Relational databases typically provide consistency and availability. NoSQL databases typically support high availability and partition tolerance
+  4. Comparision
+     1. NoSQL databases typically support high availability and partition tolerance. Relational databases typically provide consistency and availability.
+     2. NoSQL  : You have high volume workloads that require predictable latency at a large scale (e.g. latency measured in milliseconds while performing millions of transactions per second). SQL: Your workload volume generally fits within thousands of transactions per second
+     3. NoSQL: Your data is dynamic and frequently changes. Relational: Your data is highly structured and requires referential integrity
+     4. NoSQL: Relationships can be de-normalized data models.Relational: Relationships are expressed through table joins on normalized data models.
+     5. NoSQL: Data retrieval is simple and expressed without table joins. Relational: You work with complex queries and reports
+     6. NoSQL: Data is typically replicated across geographies and requires finer control over consistency, availability, and performance. Relational:	Data is typically centralized or can be replicated in regions asynchronously
+     7. NoSQL :Your application will be deployed to commodity hardware, such as with the public cloud. Relational: Your application will be deployed to large, high-end hardware
 
