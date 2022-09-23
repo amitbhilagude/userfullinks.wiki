@@ -46,9 +46,10 @@
       1. Resource Provider
          1. It is the parent of the ARM category which is used to provision resources. E.g. For VM, we need to use Microsoft.Compute/Virtual machine. This resource provider should have been registered in your subscription. E.g. For the container instance, I had to register it from subscription->Resource provider options.
       2. Resource Types
-         1. Resource type is actual resource definition
+         1. Resource type is the actual resource definition
       3. Resource Group
          1. Logical grouping of resources so that they can have the same properties e.g. RBAC
+   2. ARM incremental and Complete: Incremental will update the resource which are part of ARM template however complete remove resource from resource group if they are not part of ARM templates.
 6. Difference between Virtualisation and Container
       1. Virtualisation
           1. Virtualisation or VMs are sharing CPU, Memory, Storage and hardware from the host machine(Physical server).
