@@ -58,7 +58,8 @@
           1. Containers share the host operating system kernel.  
           2. Containers are isolated like VMs.
           3. Less time to provision compared with VM
-          4. Containers are lightweight and they can contain applications and dependencies with all required prerequisite to host the application.
+          4. Containers are lightweight and they can contain applications and dependencies with all required prerequisites to hosting the application.
+          5. Docker software all management features of containers. it has two executables.  The Docker Daemon and The Docker Client.
 
 
 
