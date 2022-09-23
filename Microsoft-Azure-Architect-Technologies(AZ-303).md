@@ -48,6 +48,7 @@ Python-based utility that can be downloaded from https://github.com/gbowerman/vm
           3. Autoscaling man and max limit.
           4. Use the async pattern always so that VM will not be blocked and available for updates
           5. Stateless application design
+          6. N+1 Design pattern. e.g. Keep additional Vms or storage ready always
    
     8. ARM templates: Deployment Automation
     9. Azure Automations: It used for automating some of tasks in Azure. Create the set of instructions of powershell in runbook and schedule it.
