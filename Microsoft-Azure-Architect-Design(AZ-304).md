@@ -41,6 +41,14 @@
          1. Service Endpoints: Enable access of Azure Resources within Virtual network e.g. Access of Microsoft.storage invent. Traffic flow for service endpoint over a public network.
          2. Private endpoint: Enable access of Azure PaaS through private endpoint e.g. Enable access of log analytics in On-Prem. Traffic flow over Microsoft network. This is specially used for on-prem connectivity.
 4. Design migration
+5. Azure Resource Manager(ARM)
+   1. Used for provisioning resources in a subscription. This is a wrapper on top of Azure. Earlier there was Azure Service Manager(ASM) but it has lot of limitations like always working on sequential provisioning.
+      1. Resource Provider
+         1. It is the parent of the ARM category which is used to provision resources. E.g. For VM, we need to use Microsoft.Compute/Virtual machine. This resource provider should have been registered in your subscription. E.g. For the container instance, I had to register it from subscription->Resource provider options.
+      2. Resource Types
+         1. Resource type is actual resource definition
+      3. Resource Group
+         1. Logical grouping of resources so that they can have the same properties e.g. RBAC
 
 
 
