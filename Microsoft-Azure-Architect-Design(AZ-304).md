@@ -49,6 +49,18 @@
          1. Resource type is actual resource definition
       3. Resource Group
          1. Logical grouping of resources so that they can have the same properties e.g. RBAC
+6. Difference between Virtualisation and Container
+      1. Virtualisation
+          1. Virtualisation or VMs are sharing CPU, Memory, Storage and hardware from the host machine(Physical server).
+          2. All VMs created on physical servers are isolated
+          3. They can have different Operating systems
+      2. Containerisation
+          1. Containers share the host operating system kernel.  
+          2. Containers are isolated like VMs.
+          3. Less time to provision compared with VM
+          4. Containers are lightweight and they can contain applications and dependencies with all required prerequisite to host the application.
+
+
 
 
 
