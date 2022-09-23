@@ -35,6 +35,13 @@
           1. Core monitoring: Azure Platform level monitoring e.g. Performance, Health of service, who changed what e.g. Azure Monitor, Dashboard, Advisor, Service Health, and Activity log
           2. Deep infrastructure monitoring: Diagnostics logs, Event logs, System logs Get logs from SQL or VM etc. Log Analytics, Network Monitoring, Service map, etc.
           3. Deep Application Monitoring:  Application logs. Usage, Application performance metric, etc.Applications Insight. App Insight is an Application Performance Management(APM) solution.
+       6. Log Analytics Workspace
+          1. Support search queries, reporting, etc. using KQL queries.
+       7. Alerts and Action Group
+           1. Send email
+           2. Push notifications
+           3. Webhook
+           4. Trigger with Azure function, Logic app, etc.
           
    5. Performance Efficiency
        1. Autoscaling and Load balancing. Autoscaling is done as Scaleup/scaledown or ScaleOut/scaleIn. The recommended option is scale-out and In some instances will be added or removed. ScaleIn or out is required to restart VMs and the user may see the impact if that user routed in that VM during that time.
