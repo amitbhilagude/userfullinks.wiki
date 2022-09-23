@@ -37,11 +37,19 @@
     5. Dedicated host: If there is requirement to dedicated infrastructure for VMs only for you and this is the options. If we don't use these options then infrastructure is always shared with VMs/Customers etc.
     6. Disks are encrypted by default so it can only decrypted using Keys
     7. VMSS: Good for autoscaling and load balancing. There is a utility provided by the Azure team to manage updates for VMSSes. It's a
-Python-based utility that can be downloaded from https://github.com/gbowerman/vmssdashboard. It makes REST API calls to Azure to manage scale sets. This utility can be used to start, stop, upgrade, and reimage VMs on in an FD or group of VMs. Three types of Updates requires on VMs. 
-       1. Application updates: Should be automated way. DSC is one tool. Need to explore more.
-       2. Guest OS Updates: Manual activity and Azure is not taking care of it. There is one preview when you can set automatic updates.
-       3. Image Updates: Changing the image url.
-    8. ARM templates: Deployment Automations
+Python-based utility that can be downloaded from https://github.com/gbowerman/vmssdashboard. It makes REST API calls to Azure to manage scale sets. This utility can be used to start, stop, upgrade, and reimage VMs on in an FD or group of VMs. 
+       1. Three types of Updates requires on VMs. 
+          1. Application updates: Should be automated way. DSC is one tool. Need to explore more.
+          2. Guest OS Updates: Manual activity and Azure is not taking care of it. There is one preview when you can set automatic updates.
+          3. Image Updates: Changing the image URL.
+       2. Best practices
+          1. Choose scale out
+          2. Choose dormant instances vs new instances. Dormant instances will image with all apps setup
+          3. Autoscaling man and max limit.
+          4. Use the async pattern always so that VM will not be blocked and available for updates
+          5. Stateless application design
+   
+    8. ARM templates: Deployment Automation
     9. Azure Automations: It used for automating some of tasks in Azure. Create the set of instructions of powershell in runbook and schedule it.
 4. Active Directory
     1. Authorisation and Authentication
