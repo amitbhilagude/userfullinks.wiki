@@ -52,13 +52,15 @@
     2. DB Migration Assistance: Assistance of DB migration
     3. Storage Migration Assistance with Azure Data box:  External device provided by Microsoft where you can copy all data and send over to Microsoft and they will take care of restoring into Cloud
 7. Load Balancing
-    1. Load Balancer vs Application gateway
-    2. Traffic Manager vs Azure Front door: Azure Front door is new service which has similar feature like Traffic Manager for multi regions.with Additional features like WAF, CDN
+    1. Standard Load Balancer vs Application gateway
+       1. Application Gateway is an L7 load balancer that can route traffic based on HTTP/HTTPS, session affinity, Cookie, SSL offloading, URL-based routing, etc. The Standard load balancer(Internal\Public) is an L4 load balancer that can route traffic based on TCP protocol, IPs or Port.
+    2. Traffic Manager vs Azure Front door
+       1. Azure Front door is a new service that has similar features to Traffic Manager for multi regions.with Additional features like WAF, and CDN. The traffic manager works on DNS-based routing and takes a decision based on the health endpoint. It routing options based on priority, weightage, Geographic, and Subnet(Based on IP range configuration). Azure Front door does all things as an application gateway but it is a global load balancer and supports routing methods like Priority, Weightage, Session affinity, and latency.
 8. Azure Firewall
 9. Azure Basten Service
     1. Helps to avoid exposing RDP ports for VMs. We can use this service. Login to this service and then access networks directly.
 10. Azure Policies
-    1. Out of the box policies available and can be created at the multiple level like at subscription, resource group etc level
+    1. Out-of-the-box policies available and can be created at the multiple level like at subscription, resource group etc level
     2. You can create custom policies as well
 11. App Services and Azure Functions
 12. Logic Apps
