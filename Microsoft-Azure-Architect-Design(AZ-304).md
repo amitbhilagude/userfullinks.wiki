@@ -60,6 +60,11 @@
           3. Less time to provision compared with VM
           4. Containers are lightweight and they can contain applications and dependencies with all required prerequisites to hosting the application.
           5. Docker software all management features of containers. it has two executables.  The Docker Daemon and The Docker Client.
+7. Interacting with Azure Options
+     1. Azure Portal
+     2. Rest API
+     3. Powershell
+     4. Azure CLI: The difference between Powershell and Azure CLI, Azure CLI is cross-platform however Powershell is built on top .Net framework so only supported on the windows platform. Both call internal Rest API only.
 
 
 
