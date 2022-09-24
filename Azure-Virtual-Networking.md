@@ -25,59 +25,62 @@
          2. /25-  128
          3. /26-   58
          4./29-     8 
-  2. A subnet is segment of vnet
-3. Connectivity
-		a. Full connecivity in subnet of same vnet
-		b. Vnet within region require vnet peering (Allowed upto 500)
-		c. vnet cross region require backbone setup called Global Vnet Peering
-		d. Spoke to spoke communication. each vnet should connect to all other Vnet. it is not best practice however it is possible using Global vNet peering, Site to Site VPn, express route or Network Virtual Appliance(NVA)
-	4. Network Security Group
-		a. Allow traffice between Vnets
-		b. Options to allow traffice
-			i. IP address
-			ii. Protocal type
-			iii. NSG tags
-	5. Application Gateway 
-		a. Redirect traffic to specific listener 
-		b. Front End Tab:  Front end IP address. Option set WAF here.
-		c. Backend Tab : App service, VM etc.
-		d. Configuration: Create to rules to mapping between Front end and backend e.g Add HTTP setting and app service
-		e. Required separate subnet for application gateway
-	6. Load balancer
-		a. Internal
-		b. External
-	7. Traffic Manager
-		a. Configuration
-		b. Endpoints
-		c. Types
-			i. Geographical
-				1) It can have nested endpoints, as it will be only one end points in one region can be redirected with another traffic manager to redirect another cities in same region
-			ii. Weightage
-			iii. Round Robin
-	8. Azure Front door
-		a. Good for without DNS and alternative for http
+  2. A subnet is a segment of vnet
+3. Connectivity in Azure
+   1. Full connectivity in the subnet of the same vnet
+   2. Vnet within the region in the same subscription or different subscription requires VNet peering (Allowed up to 500). I 
+Another option is to use VPN Gateway as a connection point for both VNets.This option will be used when there requirement for high bandwidth and low latency. It will result in more cost due to VPN Gateway pricing. 
+   3. Vnet in cross-region requires a backbone setup called Global Vnet Peering. It will also support VPN Gateway same as Point 2.
+   4. There are many network topology types. One type spoke to spoke communication where each vnet should connect to all other Vnet. it is not best practice.
+4. Network Security Group
+   1. Allows filtering traffic between Vents
+   2. Options to allow traffic
+      1. IP address
+      2. Protocol type
+      3. Service tags
+5. On-Prem Connectivity
+   1. Point to Point
+      1. Connection between App service and on-prem machine using Hybrid Connection Manager
+      2. Traffic goes over the internet but in an encrypted format
+   2. Site to Site VPN
+      2. Need to purchase an on-prem VPN gateway device
+      3. Azure VPN gateway configured on Cloud
+      4. Traffic goes over the internet but in an encrypted format
+   3. Point to Site VPN
+      1. Single server/machine is used on On-Prem to connect to Azure. The on-Prem machine will communicate through that server only to Azure
+      2. On-Prem VPN Gateway device is not required
+      3. Good option when only a few on-prem servers required to communicate to Azure 
+      4. Traffic goes over the internet but in an encrypted format
+   4. Express Route
+      1. Traffic never goes over the internet.
+      2. High Speed and bandwidth connectivity.
+   5. Azure WAN
+      1. Multiple on-prem(office in different locations) connect to Azure
+6. Application Gateway 
+   1. Redirect traffic to specific listener 
+   2. Front End Tab:  Front end IP address. Option set WAF here.
+   3. Backend Tab: App service, VM etc.
+   4. Configuration: Create to rules to mapping between Front end and backend e.g Add HTTP setting and app service
+   5. Required separate subnet for application gateway
+   7. L7 load balancer good for HTTP, session, cookie-based traffic
+7. Load balancer
+   1. Internal
+   2. External
+8. Traffic Manager
+   1. Configuration. DNS-based load balancer. checks the health endpoint of the backend service.
+   2. Endpoints
+      1. Types
+	 1. Geographical
+	    1. It can have nested endpoints, as will be only one endpoints in one region that can be redirected with another traffic manager to redirect other cities in the same region
+	 2. Weightage
+	 3. Round Robin
+         4. Priority
+9. Azure Front door
+		a. Good for without DNS and alternative for HTTP. Global load balancer
 	9. Service Endpoint
 	10. Layer 7  Concept
 	11. Azure CDN
-	12. Site to Site VPN
-		a. On-prem to azure connection
-		b. Need to purchase on-prem VPN gateway device
-		c. Azure VPN gateway configured
-		d. Traffice goas over internet but encrypted format
-		e. Forced Tunniling
-	13. Azure WAN
-		a. Multiple on-prem(office in different locations) connect to Azure
-	14. Express Route
-		a. Point to Point ethernet with exchange provider
-		b. Any to Any
-		c. Forced Tunneling
-		d. Cost involved
-			i. Expressroute
-			ii. Express route gateway
-			iii. Egress
-			iv. Service provider
-		e. Route filter
-               https://azure.microsoft.com/en-in/blog/expressroute-or-virtual-network-vpn-whats-right-for-me/
+	12. 
 	15. Network monitoring
 		a. Azure Monitor
 		b. Azure Network watcher
