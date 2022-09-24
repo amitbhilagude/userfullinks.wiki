@@ -24,7 +24,7 @@
          1. /24-  255 
          2. /25-  128
          3. /26-   58
-         4./29-     8 
+         4. /29-     8 
   2. A subnet is a segment of vnet
 3. Connectivity in Azure
    1. Full connectivity in the subnet of the same vnet
