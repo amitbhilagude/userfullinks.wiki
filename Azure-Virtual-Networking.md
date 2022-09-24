@@ -76,15 +76,16 @@ Another option is to use VPN Gateway as a connection point for both VNets.This o
 	 3. Round Robin
          4. Priority
 9. Azure Front door
-		a. Good for without DNS and alternative for HTTP. Global load balancer
-	9. Service Endpoint
-	10. Layer 7  Concept
-	11. Azure CDN
-	12. 
-	15. Network monitoring
-		a. Azure Monitor
-		b. Azure Network watcher
-			i. Enable region specific
-			ii. Add as extension for service
-			iii. Good Option to validate connection, allow specific ip etc.
-Topology
+	 1. Good for without DNS and alternative for HTTP. Global load balancer
+9. Service Endpoint vs Private endpoint
+10. Layer 7  Concept
+11. Azure CDN
+15. Network monitoring
+    1. Azure Monitor
+    2. Azure Network watcher
+       1. Enable region specific
+       2. Add as an extension for service
+       3. Good Option to validate the connection, allow specific ip etc.
+16. Network Topology
+    1. Spoke to Spoke
+    2. Hub and Spoke
