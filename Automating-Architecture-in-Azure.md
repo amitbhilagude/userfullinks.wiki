@@ -14,4 +14,17 @@
    1. Used to create a connection with another service e.g. Any other Azure resource will have a connection created using a Service Principal
 6. Webhooks
    1. Can be triggered based on HTTP endpoint. 
-   2. you can also trigger runbook using Webhook by configuring it in certain alert conditions.
+   2. you can also trigger a runbook using Webhook by configuring it in certain alert conditions.
+7. Desired State Configuration(DSC)
+   1. Script can be hosted here which will pull by cloud or on-prem. The server will have The DSC needs a local agent, also known as a local configuration manager (LCM).
+8. Pricing
+   1. There is no cost for Azure Automation if no runbooks are executed on it. The cost of
+Azure Automation is charged per minute for execution of runbook jobs. This means
+that if the total number of runbook execution minutes is 10,000, the cost of Azure
+Automation would be $0.002 per minute multiplied by 9,500, as the first 500 minutes
+are free.
+    2. There are other costs involved in Azure Automation depending on features consumed.
+For example, a DSC pull server does not cost anything within Azure Automation; neither
+does onboarding Azure VMs on to the pull server. However, if non-Azure servers are
+onboarded, typically from other clouds or on-premises, then the first five servers are
+free and anything on top of that costs $6 per server per month in the West US region
