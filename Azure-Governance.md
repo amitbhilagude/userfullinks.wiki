@@ -32,3 +32,16 @@ APIs, or ARM templates
        1. All production and pre-production environments, apart from the development and testing environments, would be locked for deletion.
        2. All development and testing environments that have single instances would also be locked for deletion
        3. All shared resources would be locked for deletion irrespective of the environment
+8. Best Practices
+   1. Naming conventions for resource groups and resources and set the policy to adhere to this.
+   2. Enable tagging for each resource.
+   3. Use Azure Blueprints instead of ARM templates directly. This will ensure that the deployment of new environments, resources, and resource groups can be standardized according to corporate standards, including naming conventions and the use of tags
+   4. Leverage Azure Advisor recommendation to get the recommendation on cost etc.
+   5. Reserve VMs for 1 year to 3 years for potential savings.
+   6. Azure Hybrid Benefits(AHUB) means the use of an on-prem license of SQL or Windows etc. which save the cost.
+   7. Choose a region that has all the required resources for use cases. which will save the cost of ingress traffic
+   8. Schedule machine shut down if there are not more used on off hours
+   9. Deallocate machine instead of shut down if they are not more used to save the entire cost.
+   10. Choose Basic tier app gateway if WAF is not needed
+   11. Reduce network traffic between Azure regions
+   12. 
