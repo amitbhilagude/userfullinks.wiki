@@ -18,13 +18,19 @@
           1. Budget alert: Alert when Budget value is exceeded.
           2. Credit Alert: Used for enterprise agreement when expected credit is reached to the threshold.
           3. Department Spending quota alert: Quota is reached for a specific department.
+          4. Advisor Recommendation: Advice to make potential savings
+          5. Cloudyn: Tool for CSP partner to analyse to cost
+          6. Connector to AWS: Connector for AWS consumption data so that one place to see multi-cloud usage.
        5. Choose a pay-as-go service, auto-scaling so that you can pay the cost when it is needed
        6. Azure Subscription options
           1. Pay-as-go model
           2. Enterprise Agreement: Gets benefits due to long-term commitment. Included other services line Microsoft 365.
+          3. Azure in Cloud Solution Provider(CSP): Customer reaches CSP
        7. Organisation resource by limiting permission or option to choose the plan using Azure Policy.
        8. Reserve the resources for the year to 3 years will have a discount.
-       9. Spot Instances: Spot VM will allow to used of unused capacity. Good for batch processing.
+       9. Spot Instances: Spot VM will allow to use of unused capacity. Good for batch processing.
+       10: Usage and Quata
+           1. Each subscription has resource limits. This section will show the usage and option to increase the quota using the request increase form.
        
    4. Operational Excellence
        1. DevOps is key and automated as much as possible. Continuous Integration(CI) and Continous Delivery(CD) are commonly used practices.The infrastructure of Code(IaC). Post-deployment use Azure automation Runbook to run the script. 
