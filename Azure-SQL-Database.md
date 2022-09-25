@@ -5,8 +5,8 @@
    1. Select SQL Server on VM option which provides options to select SQL Server Version and VM size.
 3. Azure SQL Database
    1. Purchasing Model
-       1. Database Transaction Unit(DTU) Based: Fixed resources(CPU, Memory and Hardwares) get assigned. Need clear understanding of how much DTU is needed for your requirement. There is also DTU calculator.
-       2. vCore Based: Option to choose Hardware, Memory and CPU. This will be straight forward model for on-prem shifting as we can choose same CPU and Memory as on-prem. This is recommended option from Microsoft. Azure SQL Managed instance will only support this model.
+       1. Database Transaction Unit(DTU) Based: Fixed resources(CPU, Memory and Hardware) get assigned. Need clear understanding of how much DTU is needed for your requirement. There is also a DTU calculator. It is a linear increase of CPU and Memory.
+       2. vCore Based: Option to choose Hardware, Memory and CPU. This will be a straight forward model for on-prem shifting as we can choose same CPU and Memory as on-prem. This is recommended option from Microsoft. Azure SQL Managed instance will only support this model.
    2. Service Tier
       1. General Purpose \ Standard
       2. Business critical \ Premium
@@ -19,7 +19,7 @@
        1. Single DB: Single DB Instance
        2. Elastic Pool: Collection of single DB Instance with shared memory and CPU
    5. Security
-       1. Encrypted in transit
+       1. Encrypted in transit and Rest. If you have a customer-managed key for Rest then the key will store in the key vault.
        2. TLS
        3. Encrypted disk
        4. Firewall rules to allow IP or Vnet
@@ -60,7 +60,12 @@
          2. Sync On-prem DB with Azure DB
          3. Sync data into multiple Regions
      2. This is not recommended option for below requirements
-         1. DR: We should use Geo redundancy feature
+         1. DR: We should use the Geo Replication feature. It replicates data into a selected region. The primary endpoint has read-write and secondary has Read only.
          2. Read only: we should use replica feature
          3. Migration of on-prem to Azure DBs:  Azure Migration Service
+10. Application-Specific Feature
+     1. Columnar Store: allow store data in columns instead of row
+     2. In Memory: Data store in memory to avoid round trip with DB
+11. Dynamic data Masking
+     1. Mask sensitive data so that only privileged uses can access it.
  
