@@ -210,6 +210,6 @@ Upgrade Kubernates cluster
     3. Dockerfile will have two base images. One with asp.net core runtime and another with asp.net SDK. There is option to use anyone for them. SDK basically has a .net core dependency and used for building solutions. That means during development it will use this image but publish will take lightweight asp.net core image.
 22. Managed vs Un-Managed cluster
     1. Un-managed cluster: Setting up Kubernetes on VMs and required to manage IaaS to update the VM matches etc. Need to work on High availability and lots of configurations
-    2. Managed cluster is managed by the cloud provider. E.g. AKS where all patches will be taken care of by Microsoft. the master component will not be visible as it is managed by Azure. However, the worker nodes (minions) will be visible and will be deployed to a separate resource group, so you can access the nodes if needed.
+    2. Managed cluster is managed by the cloud provider. It is PaaS Service. E.g. AKS where all patches will be taken care of by Microsoft. the master component will not be visible as it is managed by Azure. However, the worker nodes (minions) will be visible and will be deployed to a separate resource group, so you can access the nodes if needed.
    
 
