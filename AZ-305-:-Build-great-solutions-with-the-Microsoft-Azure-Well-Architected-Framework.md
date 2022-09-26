@@ -129,11 +129,17 @@
                5. Use of key vaults
                6. Backups: Transferred as Encrypted, HTTPS, and TLS 1.2. Stored as encrypted. Secure in Transit and Rest.
           4. Network security
-               1. Internet Protection using WAF
+               1. Internet Protection using WAF. Azure Firewall is a highly available and scalable service that can protect not only
+HTTP-based requests but any kind of request coming into and going out from a virtual
+network, including FTP, SSH, and RDP.
                2. Communication between resources is vNet
                3. Filter Traffic from the Internet or within vNet using NSG.
                4. Secure traffic from on-prem to Azure using Express route
                5. Service endpoint and Private endpoint.
+               6. It is recommended to enable the Firewall protection setting at VM Level. It should match the same rules with externally applied in NSG to avoid any mismatch and traffic is not passed. VM Firewall settings are part of Windows Firewall with Advanced Settings options.
+               7. Sometimes Traffic needs to be filtered at the VM level instead Subnet level when multiple VMs are part of the same subnet. Application Security Group can be used for it. An application security group can apply to VM-level Network Interface Cards(NIC).
+               8. More security can be added in VMs by removing it's internet access and accessing them through the Jump server. Jump server is new server setup specifically for RDP access to other VMs which doesn't have an internet-enabled.
+               9. Azure Baston is Microsoft offering like Jump server.
           5. Application Security
                1. TLS 1.2 and Https
                2. Key vaults 
