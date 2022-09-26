@@ -147,6 +147,10 @@ network, including FTP, SSH, and RDP.
           5. Application Security
                1. TLS 1.2 and HTTPS. Browser request for SSL certificate to Server. The server sends a certificate with a Private Key. Browser validates this certificate against domain authority and then uses this key and encrypts a message to create trust. The server validates the message and decrypts the message. The server creates a session with the browser then. It uses symmetric key concepts.
                2. Key vaults 
+          6. Azure Sentinel
+               1. Collects information logs from Log Analytics and Azure Security Center, find pattern\trend related to the Security issues.
+               2. It is the same as Azure Security center with additional features of different connectors to collect logs.
+
 
           
       
