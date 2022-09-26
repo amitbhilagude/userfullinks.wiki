@@ -66,6 +66,7 @@
 			i. ASEv1
 			ii. ASev2
                         iii. ASEV3(Public preview)
+                d. This also provides additional security by allowing you to deploy Azure Firewall, Application Security Groups, NSGs, Application Gateway, Web Application Firewall, and Azure Front Door
 	9. Deployment Options (deployment center options in ASE)
 		a. Directly from Visual studio with contribute access
 		b. Publish profile 
