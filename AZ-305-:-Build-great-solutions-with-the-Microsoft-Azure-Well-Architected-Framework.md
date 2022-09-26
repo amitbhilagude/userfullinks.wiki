@@ -138,10 +138,10 @@ network, including FTP, SSH, and RDP.
                5. Service endpoint and Private endpoint.
                6. It is recommended to enable the Firewall protection setting at VM Level. It should match the same rules with externally applied in NSG to avoid any mismatch and traffic is not passed. VM Firewall settings are part of Windows Firewall with Advanced Settings options.
                7. Sometimes Traffic needs to be filtered at the VM level instead Subnet level when multiple VMs are part of the same subnet. Application Security Group can be used for it. An application security group can apply to VM-level Network Interface Cards(NIC).
-               8. More security can be added in VMs by removing it's internet access and accessing them through the Jump server. Jump server is new server setup specifically for RDP access to other VMs which doesn't have an internet-enabled.
-               9. Azure Baston is Microsoft offering like Jump server.
+               8. More security can be added to VMs by removing their internet access and accessing them through the Jump server. A jump server is a new server setup specifically for RDP access to other VMs which doesn't have an internet-enabled.
+               9. Azure Baston is a Microsoft offering like Jump server.
           5. Application Security
-               1. TLS 1.2 and Https
+               1. TLS 1.2 and HTTPS. Browser request for SSL certificate to Server. The server sends a certificate with a Private Key. Browser validates this certificate against domain authority and then uses this key and encrypts a message to create trust. The server validates the message and decrypts the message. The server creates a session with the browser then. It uses symmetric key concepts.
                2. Key vaults 
 
           
