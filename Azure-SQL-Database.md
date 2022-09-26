@@ -68,4 +68,8 @@
      2. In Memory: Data store in memory to avoid round trip with DB
 11. Dynamic data Masking
      1. Mask sensitive data so that only privileged uses can access it.
+13. Security Feature
+     1. Firewall settings 
+     2. Data encryption in Rest is called Transparent Data Encryption(TDE). Option available in the blade.
+     3. Auditing and Threat Detection Service: Option available in the Blade. In this option, you can choose the type of service that should be considered e.g. SQL Injection, anomalous login, etc.
  
