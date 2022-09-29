@@ -86,9 +86,9 @@
                1. Partition key is account name + container name + blob name
                2. If your naming scheme uses timestamps or numerical identifiers, it can lead to excessive traffic going to one partition, limiting the system from effectively load balancing. Instead, consider prefixing the name with a three-digit hash
                3. Types of Blob
-                  1. Block Blob: Used for Large binary objects. Use block blobs in scenarios when you need to upload or download large volumes of data quickly
-                  2. Page BLob: Used page blobs for applications that require random rather than serial access to parts of the data.
-                  3. Append BLob: An append blob of the same size as Block blob is composed of blocks and is optimized for append operations. When you modify an append blob, blocks are added to the end of the blob only
+                  1. Block Blob: Used for Large binary objects. Use block blobs in scenarios when you need to upload or download large volumes of data quickly. Block blob can have any block of size from 64 KB to 100 MB. It will also allow in GBs
+                  2. Page BLob: Used page blobs for applications that require random rather than serial access to parts of the data. Blob size will be 4 MB only.
+                  3. Append BLob: An append blob of the same size as Block blob is composed of blocks and is optimized for append operations. When you modify an append blob, blocks are added to the end of the blob only.e.g add logs will have only spend this is best.. Blob Size from 64 KB to  4 MB.
            6. Azure Storage Queue Partitioning  -> Simple Queue Service(SQS)
                1. Azure Storage queue partitioning based on Queue name. 
                2. An Azure storage queue can handle up to 2,000 messages per second. If you need to process messages at a greater rate than this, consider creating multiple queues
