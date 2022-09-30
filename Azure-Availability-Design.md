@@ -36,7 +36,9 @@
 			ii. ZRS
 			iii. Read only GRS
 				1) New connection string   for secondary region.
-				2) Consider scenarios in application to link secondary region storage as read only.
+				2) Consider scenarios in application to link secondary region storage as read only without failover.
+                        iv. GRS
+                              1. Read and write in secondary region only when failover scenerio.
 	8. VM disc recovery 
 		a. Snapshot
 		b. Incremental backup schedule 
