@@ -3,7 +3,7 @@
    2. Each story added into a rounded circle. If there is dependency then both are connected with a dotted arrow.
    3. Arrow point to the next sequence of dependency. <<requires>> to be added on the dotted arrow to explain dependency.
 
-2. Activity Digrams
+2. Activity Digrams (Looks similar to flow chart)
    1. All activities need to be captured
    2. Start the flow with a full-filled circle dot.
    3. Add the activity into round circle
