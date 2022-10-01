@@ -1,79 +1,79 @@
-	1. Options for Server less computing
-		a. AKS
-			i. Support container
-			ii. Supports open source framework
-		b. Azure Service Fabric
-			i. Support containers
-			ii. Good for Micro services or hosting .net application
-		c. Azure Functions
-			i. Good for event driven
-			ii. Options for schedulling
-       
-	2. Installations
-		a. Cloud
-		b. On-Prem
-		c. Dev workstations
-			i. VS 2019 /17 service fabric feature
-			ii. Service fabric SDK ( Through Web platform Installer)
-			iii. Service fabric setup is done using OneBox. OneBox is docker image in ACR
-	3. Stateful and Stateless service
-		a. Stateful need to have state so that It will not authenticate for same user again  
-		b. Recommended to use state less 
-			i. Ease for autos caling
-	4. Service lifecycle in Azure service fabric
-		a. ASF runtime create instance of service
-		b. Create listeners
-		c. Open port to listen
-		d. Wait for cancellation token 
-	5. DB for Service fabric
-		a. Additional DB is not required as service fabric stores data in own disc. Can get or update using state manager
-		b. It also have two more replicas for high availabilities (also called Quorum)
-	6. Pluralsight examples
-		a. Create web Api and call two micro services created in service fabric.
-	7. Actor
-		a. Isolated with state management. Three options for state management
-			i. Persisted (Highly reliable but low performance)
-			ii. Volatile
-			iii. Not Persisted (Highest performance but low reliable)
-		b. Optimising performance of state management
-			i. State management is dictionary and you may need to de serialize entire dictionary. Deciding key is important
-				1) See Pluralsight video for example 
-		c. Good for one actor for one user
-		d. No multi-threading is required as we can create actor for each user  and request will send in queue.
-	8. Service fabric explorer in workstations
-		a. Create nodes 
-		b. Set replicas
-		c. Explore partitions
-		d. Create required partition key in base 64 format( to be explored)
-	9. Test disaster recovery
-		a. Restart one of node in Service fabric explorer
-		b. Use of Chaos tool kithttps://docs.microsoft.com/en-us/azure/service-fabric/service-fabric-testability-scenarios
-	10. Reliable connection data structure
-		a. Store data in to disc
-		b. Available data structures
+1. Options for Server less computing
+    1. AKS
+       1. Support container
+       2. Supports open source framework
+    2. Azure Service Fabric
+       1. Support containers
+       2. Good for Micro services or hosting .net application
+    3. Azure Functions
+       1. Good for event driven
+       2. Options for schedulling
+2. Installations
+    1. Cloud
+    2. On-Prem
+    3. Dev workstations
+        1. VS 2019 /17 service fabric feature
+	2. Service fabric SDK ( Through Web platform Installer)
+	3. Service fabric setup is done using OneBox. OneBox is docker image in ACR
+
+    3. Stateful and Stateless service
+	1. Stateful need to have state so that It will not authenticate for same user again  
+	2. Recommended to use state less 
+	   1. Ease for autos calling 
+    4. Service lifecycle in Azure service fabric
+	1. ASF runtime create instance of service
+	2. Create listeners
+	3. Open port to listen
+	4. Wait for cancellation token 
+    5. DB for Service fabric
+	1. Additional DB is not required as service fabric stores data in own disc. Can get or update using state manager
+	2. It also have two more replicas for high availabilities (also called Quorum)
+    6. Pluralsight examples
+	1. Create web Api and call two micro services created in service fabric.
+    7. Actor
+	1. Isolated with state management. Three options for state management
+	   1. Persisted (Highly reliable but low performance)
+	   2. Volatile
+	   3. Not Persisted (Highest performance but low reliable)
+	2. Optimising performance of state management
+	    1. State management is dictionary and you may need to de serialize entire dictionary. Deciding key is important
+		 1. See Pluralsight video for example 
+	    3. Good for one actor for one user
+	    4. No multi-threading is required as we can create actor for each user  and request will send in queue.
+    8. Service fabric explorer in workstations
+	1. Create nodes 
+	2. Set replicas
+	3. Explore partitions
+	4. Create required partition key in base 64 format( to be explored)
+    9. Test disaster recovery
+		1. Restart one of node in Service fabric explorer
+		2. Use of Chaos tool kithttps://docs.microsoft.com/en-us/azure/service-fabric/service-fabric-testability-scenarios
+    10. Reliable connection data structure
+		1. Store data in to disc
+		2. Available data structures
 			i. Dictionary
 			ii. Queue
-	11. Best practices
-		a. Keep transaction short
-		b. Dictionary with more keys than single key with big values
-		c. Timeout exception handeling
-	12. Service fabric deployment
-		a. Visual Studio to dev workstation
-		b. Powershell to dev workstation
-		c. CI-CD Pipeline to azure Service fabric cuslter
-	13. Service Fabric native micro services vs Containerised Deployment
-		a. Container required addition storage
-		b. Need to manage using docker image
-	14. Hyper V containers
-	15. Service Fabric with container
-		a. Steps for Container
-			i. Create package
-			ii. Upload into image store
-			iii. Create\ upgrade instance
-			iv. Initiate Instance
-		b. Azure File share enable for state management with storage account
-			i. With Powershell
-			ii. Storing state
+    11. Best practices
+		1. Keep transaction short
+		2. Dictionary with more keys than single key with big values
+		3. Timeout exception handling
+    12. Service fabric deployment
+		1. Visual Studio to dev workstation
+		2. Powershell to dev workstation
+		3. CI-CD Pipeline to azure Service fabric cuslter
+    13. Service Fabric native micro services vs Containerised Deployment
+		1. Container required addition storage
+		2. Need to manage using docker image
+   14. Hyper V containers
+   15. Service Fabric with container
+		1. Steps for Container
+			1. Create package
+			2. Upload into image store
+			3. Create\ upgrade instance
+			4. Initiate Instance
+		2. Azure File share enable for state management with storage account
+			1. With Powershell
+			2. Storing state
 Resource Governance
 1. Orchestrations: Takes card deploying, upgrading applications\containers in nodes without human interaction. Takes cares of failover mechanims.
 2. Service Fabric Programming Models
@@ -195,4 +195,93 @@ Resource Governance
      6. Load balancer
      7. Storage account
      8. Create Service Fabric cluster: Update Certificate thumbprint, Management Endpoint, Cluster Reliability and Durability level
+5. Service Fabric Security
+     1. Cluster and server certificate (required)
+     1. This is required to communicate nodes securely.
+     2. It uses Primary and Secondary(Optional) certificate.
+     3. Authentication with management endpoint or Service fabric explorer same certificate will be used.
+     4. Subject field used in certificate cluster must be common name or Certificate's Subject Alternative Name(SAN)
+     5. The certificate must contain a private key. These certificates typically have extensions .pfx or .pem
+     6. The certificate must be created for key exchange, which is exportable to a Personal Information Exchange (.pfx) file.
+     7. Certificate's subject name must match the domain that you use to access the Service Fabric cluster.
+     2. Application certificates (optional)
+        1. Encryption and decryption of application configuration values
+        2. Encryption of data across nodes during replication.
+    3. Client authentication certificates (optional)
+       1. Any number of additional certificates can be specified for admin or user client operations. The client can use this certificate when mutual authentication is required. Client certificates typically are not issued by a third-party CA. Instead, the Personal store of the current user location typically contains client certificates placed there by a root authority. The certificate should have an Intended Purposes value of Client Authentication.
+       2. By default the cluster certificate has admin client privileges. These additional client certificates should not be installed into the cluster, but are specified as being allowed in the cluster configuration. However, the client certificates need to be installed on the client machines to connect to the cluster and perform any operations
+6. Cluster security
+    1. Node-to-Node Security
+        1. Use of x.509 Certificate and needs to install on every node. Use Azure Key Vaults.
+        2. Recommended option is RBAC.
+    2. Node-to-Client Security
+        1.  Recommended option is RBAC.
+    3. Network Security
+        1. Create Isolated environment and use reverse proxy for public network communication
+    4. Application Security
+2. Recommendation
+    1. Not to use azure portal for Cluster creation but ARM Template
+    2. Create new resource group
+    3. Use Azure Key Vault for certificate
+    4. Separate vNet
+    5. Use of ARM templates. Use powershell if not possible with ARM templates.
+3. Steps
+    1. Scripts download https://github.com/aloneguid/pluralsight-using-azureservicefabric-in-production
+    2. Install Microsoft Service fabric SDK, PowerShell, Visual Studio code with Azure Resource Manager Tool
+        (display ARM template as Tree) and Powershell extensions.
+    3. Run Powershell Scripts from M2 folder. m2.ps1  
+         1. Checks if azure account is already logged in. If not, Run Azure-rm-account to login.
+         2. Checks if Resource group is already exist, If not, It create new resource group. Update resource group name.
+         3. Checks if Key vault is already created, if not new Key vault will be created.
+         4. Create self-signed certificate and upload in Key-vaults (Only recommended for Dev and Test).
+            Need to purchase from certificate authority for Prod. It will upload certificate in Key vaults.
+         5. Invokes ARM Templates minimal.json to create resources. (Use only for Single node)
+              1. Creates Virtual Machine Set
+               2. Creates storage accounts for logging and dignosis.
+               3. Creates Virtual network for cluster.
+               4. Creates load balancer
+              5. Creates Public IP address.
+              6. Create cluster with single node.
+         6. Validate Cluster is created. Manual check and Run script to check. 
+     4. Plan Cluster Capacity
+         1. Durability and Reliability types
+             1. Need to decide during cluster creation.  It has types Silver, Bronze, Gold and Platinum. 
+                 It has predefined nodes count.
+             2. Decide based on basic testing and keep 20% more.
+            3. Decide node types and Number of Nodes.. Recommended to have multiple node types in Prod.
+                 Node types: identical machine with similar CPU, hardware and memory.
+     5. Run Powershell and Minimal.json from M3 folder for Silver Durability and Reliability plan.  (5 nodes)
+     6. Test application
+             1. Download Test application from 
+                         https://github.com/aloneguid/pluralsight-using-azureservicefabric-in- 
+                   production/tree/master/TestApp/Pluralsight.SfProd 
+              2. Run testapp.ps1 to deploy application in cluster.
+      7. Create reverseproxy to enable external access.
+              1.  Use Traefik Router to enable. It is another application needs to host in Service Fabric.
+                      Download Traefic router package (officially supported by microsoft.
+              2.  Update latest package under 
+                        https://github.com/aloneguid/pluralsight-using-azureservicefabric-in- 
+                      production/tree/master/Traefik/TraefikPkg
+               3. Run traefik.ps1 from root path and it will deploy application in service fabric. 
+                     Application can open using ports mentioned Service fabric.
+                4. Update load balancer rule in mimimal.jsonto allow this application.
+                5. Update servicemenifest.xml in test application. It allows to create entry in Traefic application.
+                6. Run application to check if it works.
+
+8. RBAC
+   1. Download latest AAD tool and copy it https://github.com/aloneguid/pluralsight-using-azureservicefabric-in-production/tree/master/M4
+   2. Run prepare app script from M4 to register apps in Azure AD. prepareapps.ps1
+   3. Add users in Admin and users roles for cluster app.
+   4. Update ARM template under M4. refer onenode.json for single node. 
+                     Refer Production.json which has everything configured for PROD.
+       
+4. Cluster Monitoring
+           1. Cluster Monitoring using log analytics
+             Update existing ARM template for deploying log analytics. Refer onenode.oms.json from M6 folder.
+           2. Update Windows update monitoring in log analytics.
+           3. Check service fabric performance and open log analytics for further query drill down
+5. Application Monitoring using Application Insights
+6. Scaling
+    1. Manual Scaling of Virtual Machine Scale Sets
+    2. Auto scaling of Virtual machine scale sets.
      
