@@ -76,3 +76,15 @@
 Application proxy
 
 https://docs.microsoft.com/en-us/azure/security/fundamentals/overview
+
+1. Web Application Security Flaws
+   1. Injection
+   3. Broken authentication and session management
+   4. Cross-site scripting
+   5. Insecure direct object references
+   6. Security misconfiguration
+   7. Sensitive data exposure
+   8. Missing function-level access control
+   9. Cross-site request forgery
+   10. Using components with known vulnerabilities
+   12. Unvalidated redirects and forwards
