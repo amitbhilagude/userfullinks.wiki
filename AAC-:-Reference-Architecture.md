@@ -1,5 +1,5 @@
 1. Multi-region load balancing with Traffic Manager and Application Gateway
-   1. Scenario: Web Application contains Web Tier, Business Tier, and Data Tier hosted in VMs with the requirement of high availability.
+   1. [Scenerio](https://learn.microsoft.com/en-us/azure/architecture/high-availability/reference-architecture-traffic-manager-application-gateway): Web Application contains Web Tier, Business Tier, and Data Tier hosted in VMs with the requirement of high availability.
    2. Solution deployment into 2 regions with Active-Active or Active-Passive Strategy.
    3. Traffic manager routes traffic between two regions based on Backend Service Health. The traffic manager does the routing based on DNS queries. Actual traffic never routes through the traffic manager like another load balancer. Once the client gets DNS it creates a connection directly with that service. Azure Front Door is an alternate option here as it HTTP traffic.
    4. Application gateway is deployed in all 3 zones. Note: Each region has VMs deployed in all 3 zones. WAF is enabled for the app gateway. 
