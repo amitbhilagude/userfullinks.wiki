@@ -5,5 +5,13 @@
    4. Application gateway is deployed in all 3 zones. Note: Each region has VMs deployed in all 3 zones. WAF is enabled for the app gateway. 
    5. VMs are created using VMSS one for each tier and deployed in a separate subnet.
    6. Application Gateway load balances traffic for Web Tier VMs. Then it reaches the Internal L4 Standard Load balancer, which load balances traffic to the Business Layers. Then it again reaches Internal L4 Standard Load balancers which load balances Traffic to the Data layer.
-   7. SQL on VMs is deployed in the Data layer. They are in an availability group and use a distributed network name (DNN) to route traffic to the [availability group listener](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/availability-group-overview) for load balancing. This is particularly used for SQL on VMs,
+   7. SQL on VMs is deployed in the Data layer. They are in an availability group and use a distributed network name (DNN) to route traffic to the [availability group listener](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/availability-group-overview) for load balancing. This is particularly used for SQL on VMs.
+2. Build secured, high-performance, and dedicated Tenant Web Application and deploy it securely.
+   1. [Scenrio: ](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/apps/fully-managed-secure-apps)
+   2. ASE is used which is a dedicated tenant hosted in virtual networking and ILB.
+   3. Traffic coming from the internet will route to the App gateway with WAF and then route the internal load balancer.
+   4. You can have subnets in one vnet with app gateway in one subnet, ASE in another, etc.
+   5. To deploy an application that is part of Vnet, Azure DevOps Agents needs be installed on one VM, which is part of the same subnet.
+   6. You can extend on-prem connectivity using Express route or Site to Site with Azure Gateway and VPN gateway for the same vnet.
+
      
