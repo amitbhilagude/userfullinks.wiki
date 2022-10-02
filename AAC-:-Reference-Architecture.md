@@ -1,3 +1,5 @@
+1. Reference Architectures
+   1. [Web](https://learn.microsoft.com/en-us/azure/architecture/browse/?azure_categories=web)
 1. Multi-region load balancing with Traffic Manager and Application Gateway
    1. [Scenerio](https://learn.microsoft.com/en-us/azure/architecture/high-availability/reference-architecture-traffic-manager-application-gateway): Web Application contains Web Tier, Business Tier, and Data Tier hosted in VMs with the requirement of high availability.
    2. Solution deployment into 2 regions with Active-Active or Active-Passive Strategy.
