@@ -37,11 +37,12 @@
     1. [Scenerio](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/private-web-app/private-web-app) Access SQL DB securely by App Services.
     2. Azure App Service Virtual Networking Features
        1. App Service endpoint is publicly available and you can use IP restriction here.
-       2. App Service Virtual networking feature is used only to make outbound calls from your app into your virtual network.The virtual network integration feature has two variations:
+       2. App Service Virtual networking feature is used only to make outbound calls from your app into your virtual network. The virtual network integration feature has two variations:
           1. Regional virtual network integration
               1. When you connect to virtual networks in the same region, you must have a dedicated subnet in the virtual network you're integrating with.
           2. Gateway-required virtual network integration
               1. When you connect directly to virtual networks in other regions or to a classic virtual network in the same region, you need an Azure Virtual Network gateway created in the target virtual network.
+    3. Access DB by App Service you can use a private endpoint or service endpoint by choosing one of the above variations. Please note SQL by default has a firewall enabled and will not have access to DB so choosing a private endpoint or service endpoint will give access to DB from the app service.
 
  
      
