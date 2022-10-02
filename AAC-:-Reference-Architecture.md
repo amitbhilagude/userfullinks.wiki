@@ -11,7 +11,8 @@
    2. ASE is used which is a dedicated tenant hosted in virtual networking and ILB.
    3. Traffic coming from the internet will route to the App gateway with WAF and then route the internal load balancer.
    4. You can have subnets in one vnet with app gateway in one subnet, ASE in another, etc.
-   5. To deploy an application that is part of Vnet, Azure DevOps Agents needs be installed on one VM, which is part of the same subnet.
+   5. To deploy an application that is part of Vnet, Azure DevOps Agents needs to be installed on one VM, which is part of the same subnet.
    6. You can extend on-prem connectivity using Express route or Site to Site with Azure Gateway and VPN gateway for the same vnet.
+   7. Managing the certificate of ILB of ASE is challenging, you need to follow the recommendation mentioned in the above link.
 
      
