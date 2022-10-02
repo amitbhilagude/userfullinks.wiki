@@ -31,8 +31,17 @@
        3. A query string in the URL, such as https://contoso.com/app?tenant=tailwindtraders.
        4. A custom HTTP request header, such as X-Tenant-Id: tailwindtraders.
     3. Performance issue
-       1. Custom domain approach will have less performance issue as the option Azure Front door or Application gateway can route request using Host.
-       2. Other options required a Tenant mapping database. Which will impact performance if every request needs to be validated.Option could be use of Highly scaled DB like cosmos, Introducing redis cache or Session affinity functionality where request will be validated only once.
+       1. Custom domain approach will have a performance issue as the options Azure Front door or Application gateway can route requests using Host.
+       2. Other options required a Tenant mapping database. Which will impact performance if every request needs to be validated. An option could be the use of Highly scaled DB like cosmos, Introducing Redis cache, or Session affinity functionality where requests will be validated only once.
+5. Connectivity SQL DB
+    1. [Scenerio](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/private-web-app/private-web-app) Access SQL DB securely by App Services.
+    2. Azure App Service Virtual Networking Features
+       1. App Service endpoint is publicly available and you can use IP restriction here.
+       2. App Service Virtual networking feature is used only to make outbound calls from your app into your virtual network.The virtual network integration feature has two variations:
+          1. Regional virtual network integration
+              1. When you connect to virtual networks in the same region, you must have a dedicated subnet in the virtual network you're integrating with.
+          2. Gateway-required virtual network integration
+              1. When you connect directly to virtual networks in other regions or to a classic virtual network in the same region, you need an Azure Virtual Network gateway created in the target virtual network.
 
  
      
