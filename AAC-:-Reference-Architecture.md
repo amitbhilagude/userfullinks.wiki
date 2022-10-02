@@ -23,6 +23,16 @@
        2. Multiple app services (one for each tenant) and shared plan. 
        3. Multiple app services and dedicated plan per app service.
    3. This will require a wildcard certificate to be used in the Azure front door or application gateway and the request will route to the backend services. For example, Azure Front Door can be configured to modify the request's Host header. The original Host header sent by the client is propagated through the X-Forwarded-Host header, and your application code can use this header to map the request to the correct tenant.
+4. Multi-tenant options
+    1. [Scenerio](https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/considerations/map-requests) Approach to map multi-tenant applications.
+    2. Possible options are
+       1. Custom domain
+       2. The URL path structure, such as https://app.contoso.com/tailwindtraders/.
+       3. A query string in the URL, such as https://contoso.com/app?tenant=tailwindtraders.
+       4. A custom HTTP request header, such as X-Tenant-Id: tailwindtraders.
+    3. Performance issue
+       1. Custom domain approach will have less performance issue as the option Azure Front door or Application gateway can route request using Host.
+       2. Other options required a Tenant mapping database. Which will impact performance if every request needs to be validated.Option could be use of Highly scaled DB like cosmos, Introducing redis cache or Session affinity functionality where request will be validated only once.
 
  
      
