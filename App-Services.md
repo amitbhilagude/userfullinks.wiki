@@ -95,4 +95,11 @@
              3. Azure Front Door with WAF
              4. Azure CDN
              5. IP restrictions
+         14. Azure App Service Virtual Networking Features
+             1. App Service endpoint is publicly available and you can use IP restriction here.
+             2. App Service Virtual networking feature is used only to make outbound calls from your app into your virtual network. The virtual network integration feature has two variations:
+                 1. Regional virtual network integration
+                    1. When you connect to virtual networks in the same region, you must have a dedicated subnet in the virtual network you're integrating with.
+                 2. Gateway-required virtual network integration
+                    1. When you connect directly to virtual networks in other regions or to a classic virtual network in the same region, you need an Azure Virtual Network gateway created in the target virtual network.
 		
