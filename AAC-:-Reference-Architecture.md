@@ -42,7 +42,7 @@
               1. When you connect to virtual networks in the same region, you must have a dedicated subnet in the virtual network you're integrating with.
           2. Gateway-required virtual network integration
               1. When you connect directly to virtual networks in other regions or to a classic virtual network in the same region, you need an Azure Virtual Network gateway created in the target virtual network.
-    3. Access DB by App Service you can use a private endpoint or service endpoint by choosing one of the above variations. Please note SQL by default has a firewall enabled and will not have access to DB so choosing a private endpoint or service endpoint will give access to DB from the app service.
+    3. Access of DB by App Service you can use a private endpoint or service endpoint by choosing one of the above variations. Please note SQL by default has a firewall enabled and will not have access to DB so choosing a private endpoint or service endpoint will give access to DB from the app service.
 
  
      
