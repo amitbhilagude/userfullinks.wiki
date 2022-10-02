@@ -16,4 +16,11 @@
    7. Managing the certificate of ILB of ASE is challenging, you need to follow the recommendation mentioned in the above link.
 3. Azure App Service and Azure Functions considerations for multitenancy
    1. [Scenerio:](https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/service/app-service). Support of multi tenancy i.e. Different subdomains per tenant.
+   2. This requires a decision about how tenants are getting hosted in App services. Possible options are
+       1. Single App services and single code and decide route requests based on domain to identify the tenant.
+       2. Multiple app services (one for each tenant) and shared plan. 
+       3. Multiple app services and dedicated plan per app service.
+   3. This will require a wildcard certificate to be used in the Azure front door or application gateway and the request will route to the backend services. For example, Azure Front Door can be configured to modify the request's Host header. The original Host header sent by the client is propagated through the X-Forwarded-Host header, and your application code can use this header to map the request to the correct tenant.
+
+ 
      
