@@ -75,6 +75,7 @@ Another option is to use VPN Gateway as a connection point for both VNets.This o
 	 2. Weightage
 	 3. Round Robin
          4. Priority
+   3. Traffic monitoring can be done using the Traffic View feature. It shows how traffic flows geo graphically.
 9. Azure Front door
 	 1. Good for without DNS and alternative for HTTP. Global load balancer
 9. Service Endpoint vs Private endpoint
