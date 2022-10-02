@@ -30,7 +30,7 @@
    1. Full connectivity in the subnet of the same vnet
    2. Vnet within the region in the same subscription or different subscription requires VNet peering (Allowed up to 500). I 
 Another option is to use VPN Gateway as a connection point for both VNets.This option will be used when there requirement for high bandwidth and low latency. It will result in more cost due to VPN Gateway pricing. 
-   3. Vnet in cross-region requires a backbone setup called Global Vnet Peering. It will also support VPN Gateway same as Point 2.
+   3. Vnet in cross-region requires a backbone setup called Global Vnet Peering. It will also support VPN Gateway same as Point 2. Note: Sometimes VPN Gateway is cheaper than Global VNet Peering for scenarios like you want to geo-replication in 2 regions and it is on schedule, Global VNet Peering cost is based on inbound and outbound traffic however VPN Gateway cost is based on hour and only for outbound traffic.
    4. There are many network topology types. One type spoke to spoke communication where each vnet should connect to all other Vnet. it is not best practice.
 4. Network Security Group
    1. Allows filtering traffic between Vents
