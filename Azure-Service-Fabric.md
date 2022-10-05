@@ -20,22 +20,20 @@
         1. VS 2019 /17 service fabric feature
 	2. Service fabric SDK ( Through Web Platform Installer)
 	3. Service fabric setup is done using OneBox. OneBox is docker image in ACR
-
-    3. Stateful and Stateless service
-	1. Stateful need to have state so that It will not authenticate for same user again  
+3. Reliable Stateful and Stateless service
+	1. Reliable Service is like Windows service which can manage state or not
+        1. Stateful need to have state so that It will not authenticate for same user again  
 	2. Recommended to use state less 
 	   1. Ease for autos calling 
-    4. Service lifecycle in Azure service fabric
+4. Service lifecycle in Azure service fabric
 	1. ASF runtime create instance of service
 	2. Create listeners
 	3. Open port to listen
 	4. Wait for cancellation token 
-    5. DB for Service fabric
+5. DB for Service fabric
 	1. Additional DB is not required as service fabric stores data in own disc. Can get or update using state manager
 	2. It also have two more replicas for high availabilities (also called Quorum)
-    6. Pluralsight examples
-	1. Create web Api and call two micro services created in service fabric.
-    7. Actor
+7. Actor
 	1. Isolated with state management. Three options for state management
 	   1. Persisted (Highly reliable but low performance)
 	   2. Volatile
@@ -45,38 +43,38 @@
 		 1. See Pluralsight video for example 
 	    3. Good for one actor for one user
 	    4. No multi-threading is required as we can create actor for each user  and request will send in queue.
-    8. Service fabric explorer in workstations
+8. Service fabric explorer in workstations
 	1. Create nodes 
 	2. Set replicas
 	3. Explore partitions
 	4. Create required partition key in base 64 format( to be explored)
-    9. Test disaster recovery
-		1. Restart one of node in Service fabric explorer
-		2. Use of Chaos tool kithttps://docs.microsoft.com/en-us/azure/service-fabric/service-fabric-testability-scenarios
-    10. Reliable connection data structure
-		1. Store data in to disc
-		2. Available data structures
-			i. Dictionary
-			ii. Queue
-    11. Best practices
-		1. Keep transaction short
-		2. Dictionary with more keys than single key with big values
-		3. Timeout exception handling
-    12. Service fabric deployment
-		1. Visual Studio to dev workstation
-		2. Powershell to dev workstation
-		3. CI-CD Pipeline to azure Service fabric cuslter
-    13. Service Fabric native micro services vs Containerised Deployment
-		1. Container required addition storage
-		2. Need to manage using docker image
-   14. Hyper V containers
-   15. Service Fabric with container
-		1. Steps for Container
-			1. Create package
-			2. Upload into image store
-			3. Create\ upgrade instance
-			4. Initiate Instance
-		2. Azure File share enable for state management with storage account
+9. Test disaster recovery
+	1. Restart one of node in Service fabric explorer
+	2. Use of Chaos tool kithttps://docs.microsoft.com/en-us/azure/service-fabric/service-fabric-testability-scenarios
+10. Reliable connection data structure
+	1. Store data in to disc
+	2. Available data structures
+	   1. Dictionary
+	   2. Queue
+11. Best practices
+	1. Keep transaction short
+	2. Dictionary with more keys than single key with big values
+	3. Timeout exception handling
+12. Service fabric deployment
+	1. Visual Studio to dev workstation
+	2. Powershell to dev workstation
+	3. CI-CD Pipeline to azure Service fabric cuslter
+13. Service Fabric native micro services vs Containerised Deployment
+	1. Container required addition storage
+	2. Need to manage using docker image
+14. Hyper V containers
+15. Service Fabric with container
+	1. Steps for Container
+	   1. Create package
+	   2. Upload into image store
+	   3. Create\ upgrade instance
+	4. Initiate Instance
+	   2. Azure File share enable for state management with storage account
 			1. With Powershell
 			2. Storing state
 Resource Governance
