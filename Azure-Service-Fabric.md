@@ -53,6 +53,19 @@
        1. State management is a dictionary and you may need to de-serialize the entire dictionary. Deciding the key is important
        2. Good for one actor for one user
 	  1. No multi-threading is required as we can create actors for each user and requests will send in the queue.
+8. Scenario and its mapping with SF programming model
+    1. Building an e-commerce site that has a couple of APIs.
+        1. ProductCatalog API: CRUD operation of ProductCatalog.
+        2. BucketAPI: Allow users to add products to their shopping carts.
+        3. CheckouAPI: Check out the shopping card and proceed with the order.
+    2. This requirement has a couple of storage requirements.
+        1. Storage for product catalog
+        2. Storage for shopping cart per user.
+    3. Implementation
+       1. Build a stateless reliable service to expose APIs to the front end. There is no difference between normal API service and this service except this service will be inherited from a stateless service class.
+       2. Build a stateful reliable service called Product Catalog. With this stateful service, you will have a reliable dictionary and queue to store product catalogs. This service will have CRUD operation with a reliable dictionary to add, remove products, etc. it will expose the port and listener so that the API service can call it.
+       3. Build a stateful Actor service called User Service. With this stateful service, you will have a reliable dictionary to store the user's shopping cart. it accepts Actor Id as User Id so that it will create one actor per user and store its own state.
+
 8. Service fabric explorer in workstations
 	1. Create nodes 
 	2. Set replicas
