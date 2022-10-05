@@ -145,11 +145,18 @@
     2. Replicas vs Instances
        1. Replica terminology used stateful services and Instances are used for stateless service. The replica is more toward DB and stateful had DB
        2. Both will set the replica\instances in different nodes for high availability.
+       1. An instance of a stateless service is a copy of the service logic that runs on one of the nodes of the cluster. An instance within a partition is uniquely identified by its InstanceId
+       2. A replica of a stateful service is a copy of the service logic running on one of the nodes of the cluster. In addition, the replica maintains a copy of the state of that service. 
     3. Service Fabric Project
        1. Service Fabric has another project which keeps the configuration for Service Fabric.
        2. It has information about how many replica sets, and partitions for different nodes e.g. Local with 1 or 5 nodes and also the cloud.
        3. It also has information about which service is stateful and which is stateless.  
-    4. Reliable Collect
+12. Service Fabric deployment steps using Powershell
+    1. Create SF package
+    2. Connect to SF cluster. 
+    3. Deploy package
+    4. Register App
+    5. Create an instance
 13. Service Fabric native micro services vs Containerised Deployment
 	1. Container required addition storage
 	2. Need to manage using docker image
@@ -198,9 +205,7 @@ Resource Governance
       14. Turn off automatic updates on Prod and turn on Dev and Stage and test
       15. CI-CD pipeline for deployment
 
-5. Instance and Replicas
-      1. An instance of a stateless service is a copy of the service logic that runs on one of the nodes of the cluster. An instance within a partition is uniquely identified by its InstanceId
-      2. A replica of a stateful service is a copy of the service logic running on one of the nodes of the cluster. In addition, the replica maintains a copy of the state of that service.       
+      
 --------------------------------------------------------------------------------------------------------
 **Production Readiness checklist**
 1. Dev Setup and Build Application
