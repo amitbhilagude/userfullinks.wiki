@@ -24,7 +24,8 @@
 	1. Reliable Service is like Windows service which can manage state or not
         1. Stateful need to have state so that It will not authenticate for same user again  
 	2. Recommended to use state less 
-	   1. Ease for autos calling 
+	   1. Ease for autos calling
+           2. Web APIs are built as stateless service
 4. Actor
     1. Build using Actor pattern
     2. Build on top of Stateful Reliable services
