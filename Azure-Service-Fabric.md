@@ -161,6 +161,7 @@
 	1. Container required addition storage
 	2. Need to manage using docker image
 14. Hyper V containers
+    1. This offering from Microsoft is for more security compared with others. Containers share the host OS kernel and if there is any security compromised in one container it may have a high impact on others. Hyper V container has a dedicated OK kernel per container.
 15. Service Fabric with container
 	1. Steps for Container
 	   1. Create package
