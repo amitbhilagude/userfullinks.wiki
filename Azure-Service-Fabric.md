@@ -26,7 +26,9 @@
        1. Ease for autos calling
        2. Web APIs are built as stateless service
    4. This service will be inherited from Statefulservice and you will have state manager object to interact with reliable collections.
-   
+   5. Visual Studio has multiple templates for this type. 
+      1. They are grouped based on.Net Framework and .Net Core.
+      2. They are stateful service or ASP.Net Stateful service. ASP.Net stateful service has additional packages related to the asp.net to build web applications.
 4. Service Fabric Life cycle.
    1. All services within Service Fabric are managed by Service Fabric Runtime. It takes care of creating instances or deleting them.
    2. Every service fabric has Two Main methods and constructors in Program.cs
