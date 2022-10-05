@@ -7,7 +7,10 @@
        2. Good for Micro services or hosting .net application
     3. Azure Functions
        1. Good for event driven
-       2. Options for schedulling
+       2. Options for scheduling
+2. Choose Between AKS vs SF
+    1. AKS will support Containers only. SF will support containers, Native applications, and guest executables.
+    2. AKS will support all languages. SF will support .Net and Java-based applications with deep integrations.
 2. Installations
     1. Cloud
     2. On-Prem
