@@ -21,7 +21,7 @@
        2. Service fabric SDK ( Through Web Platform Installer)
 3. Reliable Services
    1. Reliable Services are stateful or Stateless. Reliable Service is like a console application that can manage state or stateless.
-   1. Stateful reliable service is used when you would like to store information in Service Fabric instead of external DB.
+   1. Stateful reliable service is used when you would like to store information in Service Fabric instead of external DB. It will reduce the latency.
    2. Recommended to use state less 
        1. Ease for autos calling
        2. Web APIs are built as stateless service
