@@ -28,14 +28,14 @@
    4. This service will be inherited from Statefulservice and you will have state manager object to interact with reliable collections.
    
 4. Service Fabric Life cycle.
-	1. All services within Service Fabric are managed by Service Fabric Runtime. It takes care of creating instances or deleting them.
-        2. Every service fabric has Two Main methods and constructors in Program.cs
-           1. Constructor to register this instance in Service Fabric Runtime.
-           2. Listener method, this will help you to expose this service with port and namespace so that other can communicate.
-	   3. RunAsync is a method that will have your logic which gets executed when a request is received. This method has a cancellationToken parameter, this parameter will help you to cancel the execution and SF runtime can understand the status.         	
+   1. All services within Service Fabric are managed by Service Fabric Runtime. It takes care of creating instances or deleting them.
+   2. Every service fabric has Two Main methods and constructors in Program.cs
+       1. Constructor to register this instance in Service Fabric Runtime.
+       2. Listener method, this will help you to expose this service with port and namespace so that other can communicate.
+       3. RunAsync is a method that will have your logic which gets executed when a request is received. This method has a cancellationToken parameter, this parameter will help you to cancel the execution and SF runtime can understand the status.         	
 5. How storage works for stateful reliable services or Actors.
-	1. Additional DB is not required as service fabric stores data in its own disc. It has a state manager instance that exposes Reliable dictionary and Queue to interact with this Data.
-	2. Service Fabric creates replicas of this Data and stores it in multiple nodes to make it reliable. In that node one Primary store is active and the rest replicas are in passive mode and SF will decide which one will become based on health.
+   1. Additional DB is not required as service fabric stores data in its own disc. It has a state manager instance that exposes Reliable dictionary and Queue to interact with this Data.
+   2. Service Fabric creates replicas of this Data and stores it in multiple nodes to make it reliable. In that node one Primary store is active and the rest replicas are in passive mode and SF will decide which one will become based on health.
 7. Actor
     1. Built using Actor pattern
     2. Build on top of Stateful Reliable services.
@@ -44,14 +44,13 @@
     5. Every actor will have a single thread which will have its own storage and reliable collection.
     6. This service will be inherited from Actor Service.
     7. In terms of managing the state(Reliable collection), It supports 3 options. This option is set as an attribute to the class. Three options for state management
-	 1. Persisted (Highly reliable but low performance). Similar to Strong consistency in Cosmos. it will update all replicas and then respond.
-	 2. Volatile: It will update active only and respond. Async it will update the replicas
-	 3. Not Persisted (Highest performance but low reliability). It will not data into the disc but in-memory only.
-    2. Optimising performance of state management
-	  1. State management is a dictionary and you may need to de-serialize the entire dictionary. Deciding the key is important
-		
-	  3. Good for one actor for one user
-	    . No multi-threading is required as we can create actors for each user and requests will send in the queue.
+       1. Persisted (Highly reliable but low performance). Similar to Strong consistency in Cosmos. it will update all replicas and then respond.
+       2. Volatile: It will update active only and respond. Async it will update the replicas
+       3. Not Persisted (Highest performance but low reliability). It will not data into the disc but in-memory only.
+    8. Optimising performance of state management
+       1. State management is a dictionary and you may need to de-serialize the entire dictionary. Deciding the key is important
+       2. Good for one actor for one user
+	  1. No multi-threading is required as we can create actors for each user and requests will send in the queue.
 8. Service fabric explorer in workstations
 	1. Create nodes 
 	2. Set replicas
