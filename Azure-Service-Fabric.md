@@ -25,6 +25,9 @@
         1. Stateful need to have state so that It will not authenticate for same user again  
 	2. Recommended to use state less 
 	   1. Ease for autos calling 
+4. Actor
+    1. Build using Actor pattern
+    2. Build on top of Stateful Reliable services
 4. Service lifecycle in Azure service fabric
 	1. ASF runtime create instance of service
 	2. Create listeners
