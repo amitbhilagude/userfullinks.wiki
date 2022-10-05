@@ -137,12 +137,17 @@
 9. Test disaster recovery
 	1. Restart one of node in Service fabric explorer
 	2. Use of [service fabric controlled chaos](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-controlled-chaos) to simulate the failure and test
-
-
-12. Service fabric deployment
-	1. Visual Studio to dev workstation
-	2. Powershell to dev workstation
-	3. CI-CD Pipeline to azure Service fabric cuslter
+12. Partition, Replicas, and Instances
+    1. Service Fabric Explorer
+       1. Allow you to test this with one node or 5 nodes.
+       2. Allow you to see applications, services, partitions, replicas, etc and restart it.
+    2. Replicas vs Instances
+       1. Replica terminology used stateful services and Instances are used for stateless service. The replica is more toward DB and stateful had DB
+       2. Both will set the replica\instances in different nodes for high availability.
+    3. Service Fabric Project
+       1. Service Fabric has another project which keeps the configuration for Service Fabric.
+       2. It has information about how many replica sets, and partitions for different nodes e.g. Local with 1 or 5 nodes and also the cloud.
+       3. It also has information about which service is stateful and which is stateless.  
 13. Service Fabric native micro services vs Containerised Deployment
 	1. Container required addition storage
 	2. Need to manage using docker image
