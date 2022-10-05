@@ -136,7 +136,7 @@
 	4. Create required partition key in base 64 format( to be explored)
 9. Test disaster recovery
 	1. Restart one of node in Service fabric explorer
-	2. Use of Chaos tool kithttps://docs.microsoft.com/en-us/azure/service-fabric/service-fabric-testability-scenarios
+	2. Use of [service fabric controlled chaos](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-controlled-chaos) to simulate the failure and test
 
 
 12. Service fabric deployment
