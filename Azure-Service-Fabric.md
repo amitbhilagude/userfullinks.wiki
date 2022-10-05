@@ -195,6 +195,7 @@ Resource Governance
       1. An instance of a stateless service is a copy of the service logic that runs on one of the nodes of the cluster. An instance within a partition is uniquely identified by its InstanceId
       2. A replica of a stateful service is a copy of the service logic running on one of the nodes of the cluster. In addition, the replica maintains a copy of the state of that service.       
 --------------------------------------------------------------------------------------------------------
+**Production Readiness checklist**
 1. Dev Setup and Build Application
      https://docs.microsoft.com/en-us/azure/service-fabric/service-fabric-quickstart-dotnet
     1. Dev Software prequisites
