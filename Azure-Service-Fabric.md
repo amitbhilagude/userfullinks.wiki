@@ -10,7 +10,7 @@
        2. Options for scheduling
 2. Choose Between AKS vs SF
     1. AKS will support Containers only. SF will support containers, Native applications, and guest executables.
-    2. AKS will support all languages. SF will support .Net and Java-based applications with deep integrations. E.g. programmatically control scaling, configurations, states, etc.
+    2. AKS will support all languages. SF will support all languages but .Net and Java-based applications with deep integrations. E.g. programmatically control scaling, configurations, states, etc.
     3. SF Support of built-in programming model e.g Stateful Actor 
     5. SF Support of Stateful application with no external dependency.
 2. Installations
