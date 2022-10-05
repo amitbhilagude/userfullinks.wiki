@@ -164,9 +164,10 @@
     1. This offering from Microsoft is for more security compared with others. Containers share the host OS kernel and if there is any security compromised in one container it may have a high impact on others. Hyper V container has a dedicated OK kernel per container.
 15. Service Fabric with container
 	1. Steps for Container
-	   1. Create package
-	   2. Upload into image store
+	   1. Create a package
+	   2. Upload into the image store
 	   3. Create\ upgrade instance
+           4. Note that the service fabric manifest will have a container host tag with an image to restore from the registry. SF will get to know it doesn't have binary.
 	4. Initiate Instance
 	   2. Azure File share enable for state management with storage account
 			1. With Powershell
