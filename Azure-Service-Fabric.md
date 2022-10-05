@@ -10,13 +10,15 @@
        2. Options for scheduling
 2. Choose Between AKS vs SF
     1. AKS will support Containers only. SF will support containers, Native applications, and guest executables.
-    2. AKS will support all languages. SF will support .Net and Java-based applications with deep integrations.
+    2. AKS will support all languages. SF will support .Net and Java-based applications with deep integrations. E.g. programmatically control scaling, configurations, states, etc.
+    3. SF Support of built-in programming model e.g Actor 
+    5. SF Support of Stateful application with no external dependency.
 2. Installations
     1. Cloud
     2. On-Prem
     3. Dev workstations
         1. VS 2019 /17 service fabric feature
-	2. Service fabric SDK ( Through Web platform Installer)
+	2. Service fabric SDK ( Through Web Platform Installer)
 	3. Service fabric setup is done using OneBox. OneBox is docker image in ACR
 
     3. Stateful and Stateless service
