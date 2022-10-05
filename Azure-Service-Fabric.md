@@ -87,6 +87,7 @@
              4. HasPersistedState is true for Volatile Reliable persistent. That means state will be not stored in disc and improve latency.
              5. Reliable queue can be used if there are multiple producers and consumers.Simmilar to dictionary it also have Enqueueasync and Dequeueasync then commitAsync.
              6. Serialisation and Deseriliastion will be done using IStatemanager serialise object(IStateSerialise). Custom serialisation will be done using by inheriting it.   
+             7. Reliable collection is specially designed to store data into disc and read it. it is advanced version system.collection and system.concurrentCollections.
           4. Stateless
              1. Similar like any other Application where state managed by external application like DB.
             
@@ -148,6 +149,7 @@
        1. Service Fabric has another project which keeps the configuration for Service Fabric.
        2. It has information about how many replica sets, and partitions for different nodes e.g. Local with 1 or 5 nodes and also the cloud.
        3. It also has information about which service is stateful and which is stateless.  
+    4. Reliable Collect
 13. Service Fabric native micro services vs Containerised Deployment
 	1. Container required addition storage
 	2. Need to manage using docker image
