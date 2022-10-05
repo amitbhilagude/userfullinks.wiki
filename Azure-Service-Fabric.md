@@ -29,15 +29,6 @@
    5. Visual Studio has multiple templates for this type. 
       1. They are grouped based on.Net Framework and .Net Core.
       2. They are stateful service or ASP.Net Stateful service. ASP.Net stateful service has additional packages related to the asp.net to build web applications.
-4. Service Fabric Life cycle.
-   1. All services within Service Fabric are managed by Service Fabric Runtime. It takes care of creating instances or deleting them.
-   2. Every service fabric has Two Main methods and constructors in Program.cs
-       1. Constructor to register this instance in Service Fabric Runtime.
-       2. Listener method, this will help you to expose this service with port and namespace so that other can communicate.
-       3. RunAsync is a method that will have your logic which gets executed when a request is received. This method has a cancellationToken parameter, this parameter will help you to cancel the execution and SF runtime can understand the status.         	
-5. How storage works for stateful reliable services or Actors.
-   1. Additional DB is not required as service fabric stores data in its own disc. It has a state manager instance that exposes Reliable dictionary and Queue to interact with this Data.
-   2. Service Fabric creates replicas of this Data and stores it in multiple nodes to make it reliable. In that node one Primary store is active and the rest replicas are in passive mode and SF will decide which one will become based on health.
 7. Actor
     1. Built using Actor pattern
     2. Build on top of Stateful Reliable services.
@@ -53,55 +44,6 @@
        1. State management is a dictionary and you may need to de-serialize the entire dictionary. Deciding the key is important
        2. Good for one actor for one user
 	  1. No multi-threading is required as we can create actors for each user and requests will send in the queue.
-8. Scenario and its mapping with SF programming model
-    1. Building an e-commerce site that has a couple of APIs.
-        1. ProductCatalog API: CRUD operation of ProductCatalog.
-        2. BucketAPI: Allow users to add products to their shopping carts.
-        3. CheckouAPI: Check out the shopping card and proceed with the order.
-    2. This requirement has a couple of storage requirements.
-        1. Storage for product catalog
-        2. Storage for shopping cart per user.
-    3. Implementation
-       1. Build a reliable stateless service called API Service to expose APIs to the front end. There is no difference between normal API service and this service except this service will be inherited from a stateless service class.
-       2. Build a stateful reliable service called Product Catalog. With this stateful service, you will have a reliable dictionary and queue to store product catalogs. This service will have CRUD operation with a reliable dictionary to add, remove products, etc. it will expose the port and listener so that the API service can call it. It will expose the interface inherited from IService.
-       3. Build a stateful Actor service called User Service. With this stateful service, you will have a reliable dictionary to store the user's shopping cart. it accepts Actor Id as User Id so that it will create one actor per user and store its own state. One-click uses this implementation per user to store the payment information. 
-       4. API Service will use the interfaces exposed to these services and use service fabric proxy to communicate. Note that to communicate between these services, SF provides multiple options like WCF, HTTP, and service remoting. Service remoting is the default option where you can only use service namespace e.g. servicefabric:/service name where SF can take care of routing requests.
-8. Service fabric explorer in workstations
-	1. Create nodes 
-	2. Set replicas
-	3. Explore partitions
-	4. Create required partition key in base 64 format( to be explored)
-9. Test disaster recovery
-	1. Restart one of node in Service fabric explorer
-	2. Use of Chaos tool kithttps://docs.microsoft.com/en-us/azure/service-fabric/service-fabric-testability-scenarios
-10. Reliable connection data structure
-	1. Store data in to disc
-	2. Available data structures
-	   1. Dictionary
-	   2. Queue
-11. Best practices
-	1. Keep transaction short
-	2. Dictionary with more keys than single key with big values
-	3. Timeout exception handling
-12. Service fabric deployment
-	1. Visual Studio to dev workstation
-	2. Powershell to dev workstation
-	3. CI-CD Pipeline to azure Service fabric cuslter
-13. Service Fabric native micro services vs Containerised Deployment
-	1. Container required addition storage
-	2. Need to manage using docker image
-14. Hyper V containers
-15. Service Fabric with container
-	1. Steps for Container
-	   1. Create package
-	   2. Upload into image store
-	   3. Create\ upgrade instance
-	4. Initiate Instance
-	   2. Azure File share enable for state management with storage account
-			1. With Powershell
-			2. Storing state
-Resource Governance
-1. Orchestrations: Takes card deploying, upgrading applications\containers in nodes without human interaction. Takes cares of failover mechanims.
 2. Service Fabric Programming Models. Below types are available in Visual studio for creating project
      1. Guest Executable Application:
         1. Runs as exe in Service Fabric
@@ -155,6 +97,66 @@ Resource Governance
         3. It uses [Actor Model](https://en.wikipedia.org/wiki/Actor_model). In response to a message it receives, an actor can: make local decisions, create more actors, send more messages, and determine how to respond to the next message received. Actors may modify their own private state, but can only affect each other indirectly through messaging
        4. The Reliable Actor framework provides built-in communication for actors and pre-set state persistence and scale-out configurations.
        5. Create class by inheriting Actor Class and expose that class by IActorInterface
+4. Service Fabric Life cycle.
+   1. All services within Service Fabric are managed by Service Fabric Runtime. It takes care of creating instances or deleting them.
+   2. Every service fabric has Two Main methods and constructors in Program.cs
+       1. Constructor to register this instance in Service Fabric Runtime.
+       2. Listener method, this will help you to expose this service with port and namespace so that other can communicate.
+       3. RunAsync is a method that will have your logic which gets executed when a request is received. This method has a cancellationToken parameter, this parameter will help you to cancel the execution and SF runtime can understand the status.         	
+5. How storage works for stateful reliable services or Actors.
+   1. Additional DB is not required as service fabric stores data in its own disc. It has a state manager instance that exposes Reliable dictionary and Queue to interact with this Data.
+   2. Service Fabric creates replicas of this Data and stores it in multiple nodes to make it reliable. In that node one Primary store is active and the rest replicas are in passive mode and SF will decide which one will become based on health.
+
+8. Scenario and its mapping with SF programming model
+    1. Building an e-commerce site that has a couple of APIs.
+        1. ProductCatalog API: CRUD operation of ProductCatalog.
+        2. BucketAPI: Allow users to add products to their shopping carts.
+        3. CheckouAPI: Check out the shopping card and proceed with the order.
+    2. This requirement has a couple of storage requirements.
+        1. Storage for product catalog
+        2. Storage for shopping cart per user.
+    3. Implementation
+       1. Build a reliable stateless service called API Service to expose APIs to the front end. There is no difference between normal API service and this service except this service will be inherited from a stateless service class.
+       2. Build a stateful reliable service called Product Catalog. With this stateful service, you will have a reliable dictionary and queue to store product catalogs. This service will have CRUD operation with a reliable dictionary to add, remove products, etc. it will expose the port and listener so that the API service can call it. It will expose the interface inherited from IService.
+       3. Build a stateful Actor service called User Service. With this stateful service, you will have a reliable dictionary to store the user's shopping cart. it accepts Actor Id as User Id so that it will create one actor per user and store its own state. One-click uses this implementation per user to store the payment information. 
+       4. API Service will use the interfaces exposed to these services and use service fabric proxy to communicate. Note that to communicate between these services, SF provides multiple options like WCF, HTTP, and service remoting. Service remoting is the default option where you can only use service namespace e.g. servicefabric:/service name where SF can take care of routing requests.
+8. Service fabric explorer in workstations
+	1. Create nodes 
+	2. Set replicas
+	3. Explore partitions
+	4. Create required partition key in base 64 format( to be explored)
+9. Test disaster recovery
+	1. Restart one of node in Service fabric explorer
+	2. Use of Chaos tool kithttps://docs.microsoft.com/en-us/azure/service-fabric/service-fabric-testability-scenarios
+10. Reliable connection data structure
+	1. Store data in to disc
+	2. Available data structures
+	   1. Dictionary
+	   2. Queue
+11. Best practices
+	1. Keep transaction short
+	2. Dictionary with more keys than single key with big values
+	3. Timeout exception handling
+12. Service fabric deployment
+	1. Visual Studio to dev workstation
+	2. Powershell to dev workstation
+	3. CI-CD Pipeline to azure Service fabric cuslter
+13. Service Fabric native micro services vs Containerised Deployment
+	1. Container required addition storage
+	2. Need to manage using docker image
+14. Hyper V containers
+15. Service Fabric with container
+	1. Steps for Container
+	   1. Create package
+	   2. Upload into image store
+	   3. Create\ upgrade instance
+	4. Initiate Instance
+	   2. Azure File share enable for state management with storage account
+			1. With Powershell
+			2. Storing state
+Resource Governance
+1. Orchestrations: Takes card deploying, upgrading applications\containers in nodes without human interaction. Takes cares of failover mechanims.
+
 3. Service Fabric Application Life Cycle
     1.  Follows same deployment life cycle like earlier application. Design, develop, Testing, Maintainance etc.
     2.  Different roles are defined to manage application e.g. Service Developer(service.menifest), Application Developer(application.menifest), Application Adminstrator(Packaging, override changes from applcation tempates), Operator(Deployment)
