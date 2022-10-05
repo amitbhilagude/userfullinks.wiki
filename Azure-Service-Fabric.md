@@ -17,9 +17,9 @@
     1. Cloud
     2. On-Prem
     3. Dev workstations
-        1. VS 2019 /17 service fabric feature
-	2. Service fabric SDK ( Through Web Platform Installer)
-	3. Service fabric setup is done using OneBox. OneBox is docker image in ACR
+       1. VS 2019 /17 service fabric Tooling feature. This will add Service Fabric Project type for creating new project
+       2. Service fabric SDK ( Through Web Platform Installer)
+       3. Service fabric setup is done using OneBox. OneBox is docker image in ACR
 3. Reliable Stateful and Stateless service
 	1. Reliable Service is like Windows service which can manage state or not
         1. Stateful need to have state so that It will not authenticate for same user again  
