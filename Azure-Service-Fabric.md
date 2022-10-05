@@ -83,7 +83,7 @@
 			2. Storing state
 Resource Governance
 1. Orchestrations: Takes card deploying, upgrading applications\containers in nodes without human interaction. Takes cares of failover mechanims.
-2. Service Fabric Programming Models
+2. Service Fabric Programming Models. Below types are available in Visual studio for creating project
      1. Guest Executable Application:
         1. Runs as exe in Service Fabric
      2. Containers
