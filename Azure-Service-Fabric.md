@@ -29,6 +29,11 @@
    5. Visual Studio has multiple templates for this type. 
       1. They are grouped based on.Net Framework and .Net Core.
       2. They are stateful service or ASP.Net Stateful service. ASP.Net stateful service has additional packages related to the asp.net to build web applications.
+  10. Reliable connection data structure
+      1. Store data in to disc
+      2. Available data structures
+	 1. Dictionary
+	 2. Queue
 7. Actor
     1. Built using Actor pattern
     2. Build on top of Stateful Reliable services.
@@ -128,11 +133,7 @@
 9. Test disaster recovery
 	1. Restart one of node in Service fabric explorer
 	2. Use of Chaos tool kithttps://docs.microsoft.com/en-us/azure/service-fabric/service-fabric-testability-scenarios
-10. Reliable connection data structure
-	1. Store data in to disc
-	2. Available data structures
-	   1. Dictionary
-	   2. Queue
+
 11. Best practices
 	1. Keep transaction short
 	2. Dictionary with more keys than single key with big values
