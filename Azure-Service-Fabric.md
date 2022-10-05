@@ -34,6 +34,10 @@
       2. Available data structures
 	 1. Dictionary
 	 2. Queue
+      3. Best practices
+	 1. Keep transaction short
+	 2. Dictionary with more keys than single key with big values
+	 3. Timeout exception handling
 7. Actor
     1. Built using Actor pattern
     2. Build on top of Stateful Reliable services.
@@ -134,10 +138,7 @@
 	1. Restart one of node in Service fabric explorer
 	2. Use of Chaos tool kithttps://docs.microsoft.com/en-us/azure/service-fabric/service-fabric-testability-scenarios
 
-11. Best practices
-	1. Keep transaction short
-	2. Dictionary with more keys than single key with big values
-	3. Timeout exception handling
+
 12. Service fabric deployment
 	1. Visual Studio to dev workstation
 	2. Powershell to dev workstation
