@@ -153,7 +153,7 @@
        3. It also has information about which service is stateful and which is stateless.  
 12. Service Fabric deployment steps using Powershell
     1. Create SF package
-    2. Connect to SF cluster. 
+    2. Connect to SF cluster. Note: It is easy connect to local cluster. however if you need to connect cluster created in Azure then certificate is used. This certificate was created and also used while creating cluster and same certificate is needed on locally to connect it. This is also applicable when you create a connection with Azure DevOps.
     3. Deploy package
     4. Register App
     5. Create an instance
