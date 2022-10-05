@@ -62,10 +62,10 @@
         1. Storage for product catalog
         2. Storage for shopping cart per user.
     3. Implementation
-       1. Build a stateless reliable service to expose APIs to the front end. There is no difference between normal API service and this service except this service will be inherited from a stateless service class.
-       2. Build a stateful reliable service called Product Catalog. With this stateful service, you will have a reliable dictionary and queue to store product catalogs. This service will have CRUD operation with a reliable dictionary to add, remove products, etc. it will expose the port and listener so that the API service can call it.
-       3. Build a stateful Actor service called User Service. With this stateful service, you will have a reliable dictionary to store the user's shopping cart. it accepts Actor Id as User Id so that it will create one actor per user and store its own state.
-
+       1. Build a reliable stateless service called API Service to expose APIs to the front end. There is no difference between normal API service and this service except this service will be inherited from a stateless service class.
+       2. Build a stateful reliable service called Product Catalog. With this stateful service, you will have a reliable dictionary and queue to store product catalogs. This service will have CRUD operation with a reliable dictionary to add, remove products, etc. it will expose the port and listener so that the API service can call it. It will expose the interface inherited from IService.
+       3. Build a stateful Actor service called User Service. With this stateful service, you will have a reliable dictionary to store the user's shopping cart. it accepts Actor Id as User Id so that it will create one actor per user and store its own state. One-click uses this implementation per user to store the payment information. 
+       4. API Service will use the interfaces exposed to these services and use service fabric proxy to communicate. Note that to communicate between these services, SF provides multiple options like WCF, HTTP, and service remoting. Service remoting is the default option where you can only use service namespace e.g. servicefabric:/service name where SF can take care of routing requests.
 8. Service fabric explorer in workstations
 	1. Create nodes 
 	2. Set replicas
