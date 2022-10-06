@@ -302,8 +302,14 @@ Resource Governance
          6. Validate Cluster is created. Manual check and Run script to check. 
          7. Two ports are opened in the load balancer. 19000 and 19080. The first port is the management endpoint port exposed for deploying applications in Service Fabric. The second port is the SF explorer port to open Service Fabric explorer.
      4. Plan Cluster Capacity
+         1. Minimum 3 nodes in Prod scenerio.
+         2. Durability vs Reliability
+             1. You can set both as Bronze, Silver, and Gold. Platinum is only available for Reliability.
+             2. Durability level will give flexibility of infrastructure integration e.g. It will support autoscaling, maintenance updates etc. Reliability is basically how many instances/replicas will be created.
+             3. Durability Bronze is a basic setup that will not support autoscaling and maintenance updates. Silver will support autoscaling. Gold will support both and it is the highest level.
+             4. Reliability bronze will support 3 nodes, Silver 5 nodes, Gold 7 and platinum supports 9 nodes,
          1. Durability and Reliability types
-             1. Need to decide during cluster creation.  It has types Silver, Bronze, Gold and Platinum. 
+             1. Need to decide during cluster creation.  It has types of Silver, Bronze, Gold, and Platinum. 
                  It has predefined nodes count.
              2. Decide based on basic testing and keep 20% more.
             3. Decide node types and Number of Nodes.. Recommended to have multiple node types in Prod.
