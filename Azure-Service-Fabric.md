@@ -321,10 +321,9 @@ Resource Governance
    4. Update the ARM template under M4. refer onenode.json for single node. 
                      Refer to Production.json which has everything configured for PROD.      
 4. Cluster Monitoring
-           1. Cluster Monitoring using log analytics
-              Update the existing ARM template for deploying log analytics. Refer to onenode.oms.json from M6 folder.
-           2. Update Windows update monitoring in log analytics.
-           3. Check service fabric performance and open log analytics for further query drill down
+   1. Cluster monitoring is done using log analytics. All custom logs of Service fabric are stored in Windows events. These event needs to be ingested in log analytics. It is done by installing a Monitoring agent on each node.
+   2. create a log analytics 
+   3. Add Service Fabric log analytics solutions. This plug will help you monitor in a better way.
 5. Application Monitoring using Application Insights
 6. Scaling
     1. Manual Scaling of Virtual Machine Scale Sets
