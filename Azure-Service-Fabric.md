@@ -261,19 +261,21 @@ Resource Governance
         1. Encryption and decryption of application configuration values
         2. Encryption of data across nodes during replication.
     3. Client authentication certificates (optional)
-       1. Any number of additional certificates can be specified for admin or user client operations. The client can use this certificate when mutual authentication is required. Client certificates typically are not issued by a third-party CA. Instead, the Personal store of the current user location typically contains client certificates placed there by a root authority. The certificate should have an Intended Purposes value of Client Authentication.
+       1. Any number of additional certificates can be specified for admin or user-client operations. The client can use this certificate when mutual authentication is required. Client certificates typically are not issued by a third-party CA. Instead, the Personal store of the current user location typically contains client certificates placed there by a root authority. The certificate should have an Intended Purposes value of Client Authentication.
        2. By default the cluster certificate has admin client privileges. These additional client certificates should not be installed into the cluster, but are specified as being allowed in the cluster configuration. However, the client certificates need to be installed on the client machines to connect to the cluster and perform any operations
 6. Cluster security
+    1. Cluster consists of nodes and they are connected to each other so that they can communicate with each other. Security is important here so that any malicious activity like Someone will add a new risk node in the cluster or try to hack communication. To avoid this. Node to Node security is important. When a client tries to access the Cluster e.g., Open service explorer, it also needs to be secured. So it will also require Node-Client-Security. You also need the granular permission of the cluster e.g. Admin may have full privileges but some one only need read access to the cluster. The below types of security need to be considered.
     1. Node-to-Node Security
-        1. Use of x.509 Certificate and needs to install on every node. Use Azure Key Vaults.
-        2. Recommended option is RBAC.
+        1. Use of x.509 Certificate and needs to install it on every node. Use Azure Key Vaults.
+        2. This certificate needs to be installed on every node and it uses an asymmetric key concept. The public key can be retrieved from Domain Authority. 
     2. Node-to-Client Security
-        1.  Recommended option is RBAC.
+        1.  Use of X.509 certificate.
     3. Network Security
-        1. Create Isolated environment and use reverse proxy for public network communication
+        1. Create an Isolated environment and use a reverse proxy for public network communication
     4. Application Security
-2. Recommendation
-    1. Not to use azure portal for Cluster creation but ARM Template
+         1. Authentication and authorisation.
+2. Recommendation for Cluster Deployment
+    1. Not to use azure portal for Cluster creation but ARM Template(IaaC)
     2. Create new resource group
     3. Use Azure Key Vault for certificate
     4. Separate vNet
