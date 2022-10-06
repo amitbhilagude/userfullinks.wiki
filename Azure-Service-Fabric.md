@@ -274,6 +274,8 @@ Resource Governance
         1. Create an Isolated environment and use a reverse proxy for public network communication
     4. Application Security
          1. Authentication and authorisation.
+    5. RBAC
+         1. Read only user or Admin user to access cluster.
 2. Recommendation for Cluster Deployment
     1. Not to use azure portal for Cluster creation but ARM Template(IaaC)
     2. Create new resource group
