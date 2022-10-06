@@ -324,7 +324,7 @@ Resource Governance
    1. Cluster monitoring is done using log analytics. All custom logs of Service fabric are stored in Windows events. These event needs to be ingested in log analytics. It is done by installing a Monitoring agent on each node.
    2. create a log analytics 
    3. Add Service Fabric log analytics solutions. This plug will help you monitor in a better way.
-   4. Once it is created. Go to advanced settings in log analytics solution and select windows performance counter. i.e. list of metric data can be ingested.
+   4. Once it is created. Go to advanced settings in log analytics and select windows performance counter. i.e. list of metric data can be ingested.
 5. Application Monitoring using Application Insights
 6. Scaling
     1. Manual Scaling of Virtual Machine Scale Sets
