@@ -313,7 +313,8 @@ Resource Governance
                 5. Update servicemenifest.xml in the test application. It allows to creation entry in Traffic application.
                 6. Run the application to check if it works.
 
-8. RBAC
+8. RBAC: This is used to provide read-only and admin access to the service fabric cluster.
+   1. Below script with register azure ad apps in AD. you can add users in a group to provide access.
    1. Download the latest AAD tool and copy it https://github.com/aloneguid/pluralsight-using-azureservicefabric-in-production/tree/master/M4
    2. Run prepare app script from M4 to register apps in Azure AD. prepareapps.ps1
    3. Add users in Admin and user roles for the cluster app.
