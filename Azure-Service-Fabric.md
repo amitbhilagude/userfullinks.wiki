@@ -8,11 +8,19 @@
     3. Azure Functions
        1. Good for event driven
        2. Options for scheduling
+    4. Easy to complex-> Azure Functions -> Azure SF -> AKS
 2. Choose Between AKS vs SF
     1. AKS will support Containers only. SF will support containers, Native applications, and guest executables.
     2. AKS will support all languages. SF will support all languages but .Net and Java-based applications with deep integrations. E.g. programmatically control scaling, configurations, states, etc.
     3. SF Support of built-in programming model e.g Stateful Actor 
     5. SF Support of Stateful application with no external dependency.
+    6. SF supports docker only. AKS supports multiple.
+3. SF is very powerful and almost Microsoft infra like Azure, DevOps, and O365 are hosted on SF but why is it not popular?
+    1. Perception is that it doesn't support the other cloud than Azure.
+    2. Perception is that vendor lock-in. But SF is open source now like AKS.
+    3. Perception is that it only works on the Windows platform. But it supports Linux as well.
+    4. Perception is that it is built for .Net. Yes, Net has deep integration but it supports other languages like Java, Python, etc.
+    5. Perception is that it required VIsual Studio IDE. But it supports other IDEs as well.
 2. Installations
     1. Cloud
     2. On-Prem
