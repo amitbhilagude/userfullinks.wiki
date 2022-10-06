@@ -307,7 +307,7 @@ Resource Governance
              1. You can set both as Bronze, Silver, and Gold. Platinum is only available for Reliability.
              2. Durability level will give flexibility of infrastructure integration e.g. It will support autoscaling, maintenance updates etc. Reliability is basically how many instances/replicas will be created.
              3. Durability Bronze is a basic setup that will not support autoscaling and maintenance updates. Silver will support autoscaling. Gold will support both and it is the highest level.
-             4. Reliability bronze will support 3 nodes, Silver 5 nodes, Gold 7 and platinum supports 9 nodes,
+             4. Reliability bronze will support 3 nodes, Silver 5 nodes, Gold 7 and platinum supports 9 nodes. VMSS instance count should match to this.
          1. Durability and Reliability types
              1. Need to decide during cluster creation.  It has types of Silver, Bronze, Gold, and Platinum. 
                  It has predefined nodes count.
