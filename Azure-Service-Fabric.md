@@ -300,6 +300,7 @@ Resource Governance
               5. Creates Public IP address.
               6. Create cluster with single node.
          6. Validate Cluster is created. Manual check and Run script to check. 
+         7. Two ports are opened in the load balancer. 19000 and 19080. The first port is the management endpoint port exposed for deploying applications in Service Fabric. The second port is the SF explorer port to open Service Fabric explorer.
      4. Plan Cluster Capacity
          1. Durability and Reliability types
              1. Need to decide during cluster creation.  It has types Silver, Bronze, Gold and Platinum. 
@@ -313,7 +314,7 @@ Resource Governance
                          https://github.com/aloneguid/pluralsight-using-azureservicefabric-in- 
                    production/tree/master/TestApp/Pluralsight.SfProd 
               2. Run testapp.ps1 to deploy application in cluster.
-      7. Create reverseproxy to enable external access.
+      7. Create reverseproxy to enable external access. It is needed because application deployed in SF, need to open one port per app in ILB. To avoid this you can user reverse proxy like Traefik or Ngnix which can router request based on the Url.
               1.  Use Traefik Router to enable. It is another application needs to host in Service Fabric.
                       Download Traefic router package (officially supported by microsoft.
               2.  Update latest package under 
