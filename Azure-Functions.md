@@ -23,7 +23,13 @@
    4. Additional charges will be required for http trigger as it internally uses another function which is called Proxy function. This function will be used to keep httpconnection live and it will be charged from the time it requested and until we got complete response.
    5. Execution time varies based on Plan. e.g. Consumption has default 5 mins and can be increased to 10 mins. Premium and app services has default 30 and can be increased to unlimited.
 4. Durable functions
-   1. Extension of Azure functions which is stateful functions. It is good for some of the pattern. It has OrchestrationTrigger attributes which comes under Azure.WebJob.Extensions.Durable nuget package which gives IDurableOrchestrationContext object.It uses Durable Tasks Open source framework. It gives benefits for scenarios like workflow, state management, Multiple exception handling.
+      1. Durable functions are stateful function it is used to solve problem.
+         1. Function has default timeout but durable function is used for long running queue.
+         2. Function is stateles but it can used to maintain states between activity. This can be used for workflow scenarios.
+      2. Durable function Visual Studio Template creates 3 functions
+         1. Starter function: The entry function is used to be called HTTP endpoint or trigger etc, which calls the Orchestrator function.
+         2. Orchestrator function: Which calls durable functions. It can maintain the state. It goes in sleep mode until durable function doesn't reply which also saves the cost.
+      1. Extension of Azure functions which is stateful functions. It is good for some of the pattern. It has OrchestrationTrigger attributes which comes under Azure.WebJob.Extensions.Durable nuget package which gives IDurableOrchestrationContext object.It uses Durable Tasks Open source framework. It gives benefits for scenarios like workflow, state management, Multiple exception handling.
       1. Function chaining Pattern: We can call one function get the result and call another function in sequential way. Await here will make main function on sleep and we don't have charge for sleep time.
       2. Fan-in and Fan-Out pattern: This pattern basically we do by call function, put data into queue and use of http trigger. This will be managed by durable function in few lines of code.Where we add these into Task object and complete using Task.WhenAll.
       3. Async http call where we have orchestrator start and it return endpoint for status. which we can run to check the status. Function orchestrator is An orchestration is a collection of functions or steps, called actions in Logic Apps, that are executed to accomplish a complex task
