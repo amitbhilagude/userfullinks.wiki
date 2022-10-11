@@ -84,7 +84,13 @@
       3. Do not assume the consistent performance of external services
       4. Consider how to achieve a graceful shut down of services in unexpected circumstances
       5. Always verify key functionality with test coverage
-
+6. Secure Coding Development
+   1. Every pull request goes to the Blackduck, CheckMarx, and Sonarqube scans.
+   2. Corporate security mandatory training create based on your roles from developer to Architect which needs to be completed yearly basis.
+   3. Every team has a Security champion who allocates his main task to validate the backlog and add input from a security perspective.
+   5. Developer needs to follow are standards of OWASP attack guidelines
+   6. Mandatory pen testing needs to be performed for every product.
+   7. Infrastructure level security will be considered for every layer.
           
       
  
