@@ -130,9 +130,9 @@
        7. Regresssin Testing
           1. Run overnight where it tests the end-to-end flow. 
        8. Performance \ Load Testing
-          1. Another team performs it.
+          1. Another team performs it. Load Runner tool
        9. Security / Pen Testing
-          1. Load Runner tool
+          1. OWASP ZAP (Zed Attack Proxy) 
   
           
       
