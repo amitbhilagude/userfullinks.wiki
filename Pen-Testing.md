@@ -5,4 +5,5 @@
 5. Own pen testing 
 	a. Submit pen testing form and notify Microsoft 
 	b. Acknowledgement from Azure team
-Test completion aftet following penetration testing rules of enggagement
+Test completion aftet following penetration testing rules of engagement
+6. OWASP standards also provides the list of tool.   https://owasp.org/www-project-web-security-testing-guide/v41/6-Appendix/A-Testing_Tools_Resource
