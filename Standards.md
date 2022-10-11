@@ -82,15 +82,35 @@
       1. Never trust user input
       2. Do not assume that external services will be available – even between different calls
       3. Do not assume the consistent performance of external services
-      4. Consider how to achieve a graceful shut down of services in unexpected circumstances
+      4. Consider how to achieve a graceful shutdown of services in unexpected circumstances
       5. Always verify key functionality with test coverage
 6. Secure Coding Development
    1. Every pull request goes to the Blackduck, CheckMarx, and Sonarqube scans.
-   2. Corporate security mandatory training create based on your roles from developer to Architect which needs to be completed yearly basis.
+   2. Corporate security mandatory training is created based on your roles from developer to Architect, which needs to be completed yearly.
    3. Every team has a Security champion who allocates his main task to validate the backlog and add input from a security perspective.
    5. Developer needs to follow are standards of OWASP attack guidelines
    6. Mandatory pen testing needs to be performed for every product.
-   7. Infrastructure level security will be considered for every layer.
+   7. Infrastructure-level security will be considered for every layer.
+7. ADO Agile Process
+   1. State: New, Approved, Committed, Done
+   2. Definition of Ready(DoR)
+      1. User Story is clear
+      2. User Story is testable
+      3. Is the User Story is feasible
+      4. User Story Acceptance Criteria defined
+      5. User Story dependencies identified
+      6. User Story sized by Development Team
+      7. User Story is mapped with Well architected pillars
+      8. A person who will accept the User Story is identified
+      9. Team has a good idea of what it will mean to Demo the User Story
+   3. Definition of Done(DoD)
+      1. Code committed
+      2. Quality gates passed
+      3. Test cases passed
+      4. Review done
+      5. Passed in Dev, Test and UAT environment
+      6. Relevant document is produced
+      7. Story has no pending tasks.
           
       
  
