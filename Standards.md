@@ -73,6 +73,7 @@
       2. [Abstract Classes](https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/abstract-class)
       3. [Static Classes](https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/static-class)
       4. [Enumarations](https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/enum)
+   4. Common tool used for .Net code: ReSharper, StyleCop, Sonarqube
 
           
       
