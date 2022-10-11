@@ -73,7 +73,17 @@
       2. [Abstract Classes](https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/abstract-class)
       3. [Static Classes](https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/static-class)
       4. [Enumarations](https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/enum)
-   4. Common tool used for .Net code: ReSharper, StyleCop, Sonarqube
+   4. Common tools used for .Net code: ReSharper, StyleCop, Sonarqube
+5. Development Principles
+   1. Follows SOLID Principal
+   2. OOPS principal Encapsulations, inheritance, Polymorphism, and Abstractions
+   3. Unit Test case automation
+   4. Defensive Programming
+      1. Never trust user input
+      2. Do not assume that external services will be available – even between different calls
+      3. Do not assume the consistent performance of external services
+      4. Consider how to achieve a graceful shut down of services in unexpected circumstances
+      5. Always verify key functionality with test coverage
 
           
       
