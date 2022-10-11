@@ -26,13 +26,15 @@
       3. Vulnerability: Code that may cause security Vulnerability.
          1. "HttpOnly" should be set on cookies. The HttpOnly cookie attribute tells the browser to prevent client-side scripts from reading cookies with the attribute, and its use can go a long way to defending against Cross-Site Scripting (XSS) attacks. Thus, as a precaution, the attribute should be set by default on all cookies set server-side, such as session-id cookies.
       4. Security hotspot: Code that is sensitive from a security perspective as it may introduce vulnerabilities depending on the context and usage. 
-         1. E.g. Username and password hard coded in a code
+         1. E.g. Username and password hard-coded in a code
    4. Azure DevOps Integration
       1. Service Connection
       2. Use of DevOps Tasks in Build Pipeline
-         1. Prapare Analysis for Sonarqube : Create Project if not exist
+         1. Prepare Analysis for Sonarqube: Create Project if not exist
          2. Run Code Analysis
          3. Publish Quality gates
+    5. Code Analysis during Development
+      1. Sonarlint
           
       
  
