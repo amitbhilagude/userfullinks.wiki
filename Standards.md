@@ -1,4 +1,4 @@
-1. Architectural Principal: Set some team-level architectural principal while designing any solution e.g. as below.
+1. Architectural Principles: Set some team-level architectural principal while designing any solution e.g. as below.
    1. Design for Simplicity
       1. Simple solutions avoid lot much complexity for better maintainable solutions e.g. Polling mechanism over Signal R
    2. Build for Flexibility
