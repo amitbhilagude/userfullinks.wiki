@@ -108,9 +108,32 @@
       2. Quality gates passed
       3. Test cases passed
       4. Review done
-      5. Passed in Dev, Test and UAT environment
+      5. Passed in Dev, Test, and UAT environment
       6. Relevant document is produced
       7. Story has no pending tasks.
+9. Testing Strategy
+   1. Types
+       1. Unit Testing automation
+          1. xUnit and Jasmin\Karma
+       2. Profiling in Visual Studio with some benchmarks about response time
+          2. Visual Studio Diagnostic Tool
+       3. Build Verification Testing
+          3. Build with Quality gates
+          4. Some API endpoint health status
+       4. Smoke Testing
+          1. Some basic test cases are automated using Codeseptjs UI Testing framework.
+          2. API Automation is done using Postman and Newman. 
+       5. Functional Testing
+          1. All functionality is automated using cosespetjs and Newman.
+       6. Integration Test
+          1. Involved in multiple systems with multiple teams. so this is done when other teams release the feature
+       7. Regresssin Testing
+          1. Run overnight where it tests the end-to-end flow. 
+       8. Performance \ Load Testing
+          1. Another team performs it.
+       9. Security / Pen Testing
+          1. Load Runner tool
+  
           
       
  
