@@ -54,11 +54,25 @@
    6. Classes
        1. Avoid big classes as well as small tiny classes e.g. Try split into multiple classed if lines of code > 500
        2. Avoid Utility class
-       3. Dispose unmanaged classes well. e.g. If you have used IDisposable then dispose it with dispose or using.
+       3. Dispose unmanaged classes well. e.g. If you have used IDisposable then dispose it with dispose or using
+       4. Method should not be more than 30 lines
+       5. Avoid using Regions else create separate class or method required.
    7. Exception Handelling
        1. Use exception handling base practices as per [https://learn.microsoft.com/en-us/previous-versions/dotnet/netframework-4.0/ms229005(v=vs.100)](Document)
    8. Unit testing
        1. mandate Unit testing code
+4. C# Coding Standards
+   1. Assembly
+      1. Code should split into multiple Assemblies only when these assemblies need to be deployed separately.
+   2. Namespaces
+      1. Namespace should follow ProductName\CountryName.ServiceName.FeatureName
+      2. Don't use Generic namespace like Helpers, Generata, Data, or Utilities
+      3. Don't create a namespace that contains only a few classes.
+   3. Use the following standards published by Microsoft
+      1. [Interface](https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/interface)
+      2. [Abstract Classes](https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/abstract-class)
+      3. [Static Classes](https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/static-class)
+      4. [Enumarations](https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/enum)
 
           
       
