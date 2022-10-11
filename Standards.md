@@ -35,6 +35,31 @@
          3. Publish Quality gates
     5. Code Analysis during Development
       1. Sonarlint
+3. Code Review Guidelines
+   1. Pull Request Process
+       1. Create a Feature branch from the master/main branch which is a short-lived branch.
+       2. Push all changes in the feature branch and create a pull request.
+       3. Pull Requests should review by at least 2 individuals and pass all quality gates.
+       4. Comments should be resolved and let the reviewer close them and approve the pull request.
+   2. Design guidelines
+       1. Design Guidelines should follow [Microsoft Framework Design Guidelines](https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/)
+   3. Quality Standards
+       1. Should pass all quality gates
+   4. Assemblies
+       1. Create a different assembly only if it is getting deployed separately.
+   5. Namespace
+       1. Namespace should follow CompanayName.ServiceName.FeatureName
+       2. Do not use generic names for namespaces such as “General”, “Helpers” or “Core”. This implies poorly-organised code with ill-defined responsibilities.
+       3. Avoid namespaces that only have one or two classes.
+   6. Classes
+       1. Avoid big classes as well as small tiny classes e.g. Try split into multiple classed if lines of code > 500
+       2. Avoid Utility class
+       3. Dispose unmanaged classes well. e.g. If you have used IDisposable then dispose it with dispose or using.
+   7. Exception Handelling
+       1. Use exception handling base practices as per [https://learn.microsoft.com/en-us/previous-versions/dotnet/netframework-4.0/ms229005(v=vs.100)](Document)
+   8. Unit testing
+       1. mandate Unit testing code
+
           
       
  
