@@ -1,6 +1,7 @@
 1. Concepts
     1. AKS vs AKS Engine
-        1. AKS engine is core part of AKS who takes care of creation, operation and scaling of cluster
+        1. AKS is managed instance from Azure whereas Kubernetes master is a PaaS offering and full managed by the cloud provider.
+        2. AKS Engine is an unmanaged instance where you need to manage Kubernetes cluster. It is open source with support on issues on Github.
     2. Cluster, Kubernates Master, Node and Pods
     3. Containers e.g. Docker
     4. ACR
@@ -104,6 +105,8 @@ termination, and name-based virtual hosting.
               2. Each subnet containes one node.
               3. Traffic between subnets are managed through NSG and User defined routes.
               4. Pods in node are isolated and not exposed outside of network.
+              5. Routing is managed my AKS Master node and it uses Kubenet networking technology.
+              6. This is also called basic networking as it is completely managed by AKS Master controller.
           2. Container Networking Interface: (Advanced level)
                1. one Vnet with Mutliple subnets
                2. Each subnet contains one node
@@ -115,11 +118,12 @@ termination, and name-based virtual hosting.
                8. Planning consideration
                      1. Always allow outbound traffic.
                      2. Only one AKS cluster per subnet.
-                     3. IP addresse isreserved for node.
+                     3. IP address is reserved for the node.
                      4. Upto 250 pods. Default is 30
+               9. Routing is managed using ACI networking technology and it gives benefits of accessing external services using a private network. it can also support VNet peering as you have control of Virtual network over here.
                        
           3. Choose your network
-               1. Do you need PODs IPs from Subnet and exposed outside for intergation with other services? Use CNI
+               1. Do you need PODs IPs from Subnet and exposed outside for intergation with other services? E.g. each pod will get the IPs from subnet and you have option directly communicate from outside. In basic networking you can't it directly but AKS Kubernates Master manages it for you.
                2. Simple requirement with isolated PODs: use defaults.
                
 11. Service Principal consideration
