@@ -105,8 +105,8 @@ termination, and name-based virtual hosting.
               2. Each subnet containes one node.
               3. Traffic between subnets are managed through NSG and User defined routes.
               4. Pods in node are isolated and not exposed outside of network.
-              5. Routing is managed my AKS Master node and it uses Kubenet networking technology.
-              6. This is also called basic networking as it is completely managed by AKS Master controller.
+              5. Routing is managed my AKS Master  and it uses Kubenet networking technology.
+              6. This is also called basic networking as it is completely managed by AKS Master .
           2. Container Networking Interface: (Advanced level)
                1. one Vnet with Mutliple subnets
                2. Each subnet contains one node
