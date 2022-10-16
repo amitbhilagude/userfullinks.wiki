@@ -27,6 +27,9 @@ termination, and name-based virtual hosting.
     13. kubelet: Agent install on node to manage request coming in node.
     14. container runtime: Available in node to manage containers.
     15. kube-proxy: Available in node, Proxy to communicate pods in node.
+    16. Terraform: Used for cluster deployment. It has remote state where it manage to cluster state and compare with new changes before performing it. It maintain this state with additional storage and validate before giving instruction to kubernates master. it is good for concurrent developers performing operations and validate it with state developer had and modified by other.
+    17. Helm: Package manage system. It used deploy application using helm chart.
+    18. Waeve Scope: Application can be deployed into kubernates for better monitoring. it gives overview about application and node communication or application and pods communication or pods to pod communication real time 
 2. Benefits
     1.  Have image of any environment and restore it any new environment. e.g Developer on boarding.
     2.  Run multiple versions in same node. Solves version conflict issues.
