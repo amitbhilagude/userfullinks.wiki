@@ -1,55 +1,63 @@
 1. Concepts
     1. AKS vs AKS Engine
-        1. AKS is managed instance from Azure whereas Kubernetes master is a PaaS offering and full managed by the cloud provider.
-        2. AKS Engine is an unmanaged instance where you need to manage Kubernetes cluster. It is open source with support on issues on Github.
-    2. Cluster, Kubernates Master, Node and Pods
+        1. AKS is managed instance from Azure whereas Kubernetes master is a PaaS offering and fully managed by the Azure.
+        2. AKS Engine is an unmanaged instance where you must manage the Kubernetes Master. AKS Engine is open source now but it doesn't have much support except for raising issues in GitHub communities.
+    2. Cluster, Kubernetes Master, Node, and Pods
+        1. Cluster: Set of Nodes.
+        2. Kubernetes Master/master Node: Main node or driver node which contains Kubctl APIs, Scheduler, controller Manager etc.
     3. Containers e.g. Docker
     4. ACR
-    5. Cluster IP is private and used for internal communication.
-    6. Node Port: Port for node will be used by application in Pods for external access.
-    7. Load balancer: distribute traffic to nodes and exposes Node port and required service to external traffic
-    8. Ingress rules: Redirect request to appropriate application hosted in Pod.
-    9. Virtual node: Created whenever necessary. 
-    10. Ingress: An API object that manages external access to the services in a cluster, typically HTTP. Ingress may provide load balancing, SSL 
-termination, and name-based virtual hosting.
+        1. ACR has different plans Basic, Standard and Premium. For better performance and Geo-replication select the Premium plan.
+    5. Services
+        1. Service is an object in Kubernetes used for different purposes.
+           1. Cluster IP is private and used for internal communication within a cluster.
+           2. Node Port: Port for a node will be used by an application in Pods for external access.
+           3. Load balancer: Used for load balancing and accessing Applications with external IP. it will expose application through standard load balancer. This load balancer will redirect traffic to the specific port but you can't expose each port per application, you still need ingress controller like Nginx.
+           4. External Service
+    8. Ingress rules: Redirect the request to an appropriate application hosted in Pod. This rule is used by Ingress-controller e.g Path base routing.
+    9. Virtual node: Created whenever necessary. This is created in ACI to autoscale whenever necessary.
+    10. Ingress Controller: it is a Level 7 load balancer that manages external access to the services in a cluster, typically HTTP. Ingress may provide load balancing, SSL termination, and name-based virtual hosting. Common Ingress controllers are
+         1. Application Gateway : When you use this you don't need standard load balancer.
+         2. Nginx
+         3. Traeffik
     11. Liveness and Readiness Probe: Liveness is going to check Pod/container health status and it is not healthy and restart the Probe. Readiness is going to serve the request when the condition is met.
-    1. Node: Virtual Machine can run mutliple PODs.
+    1. Node: Virtual Machine can run multiple PODs.
     2. POD: Can host containers.
-    3. Master node: Creates automatically who is driver for other nodes.
+    3. Master node: Creates automatically who is a driver for other nodes.
     4. Cluster: Set of nodes.
-    5. Replica set: Used to deploy PODs.
-    6. Kubernates service: set of resources used to communicate to Pods.
-    7. Store : DB in master node is used to store state of nodes, pods etc.
-    8. Controller Manager: Available in master node. Manage all request coming to master node and send back to Node.
-    9. Scheduler: Available in master node to schedule nodes.
-    10. API server: Exposes API to communicate to Master node.
-    11. kubectl: command line tool to call APIs and send instruction to Master nodes using YAML\JSON.
+    5. Replica set: Used to to create replicas of Pod in multiple nodes,
+    6. Kubernetes service: a set of resources used to communicate to Pods.
+    7. Store(etctd): DB in the master node is used to store state of nodes, pods etc.
+    8. Controller Manager: Available in the master node. Manage all requests coming to master node and send back to Node.
+    9. Scheduler: Available in the master node to schedule nodes or assign IPs to Pod when new application is deployed.
+    10. API server: Exposes API to communicate to the Master node.
+    11. kubectl: command line tool to call APIs and send instructions to Master nodes using YAML\JSON.
     13. kubelet: Agent install on node to manage request coming in node.
     14. container runtime: Available in node to manage containers.
     15. kube-proxy: Available in node, Proxy to communicate pods in node.
-    16. Terraform: Used for cluster deployment. It has remote state where it manage to cluster state and compare with new changes before performing it. It maintain this state with additional storage and validate before giving instruction to kubernates master. it is good for concurrent developers performing operations and validate it with state developer had and modified by other.
-    17. Helm: Package manage system. It used deploy application using helm chart.
-    18. Waeve Scope: Application can be deployed into kubernates for better monitoring. it gives overview about application and node communication or application and pods communication or pods to pod communication real time 
+    16. Terraform: Used for cluster deployment. It has a remote state where it manages to cluster state and compare with new changes before performing it. It maintains this state with additional storage and validation before giving instructions to the Kubernetes master. it is good for concurrent developers performing operations and validating it with state developers who had and modified by others.
+    17. Helm: Package management system. It used to deploy applications using the helm chart.
+    18. Waeve Scope: The application can be deployed into Kubernetes for better monitoring. it gives an overview of application and node communication or application and pods communication or pods to pod communication in real-time 
 2. Benefits
-    1.  Have image of any environment and restore it any new environment. e.g Developer on boarding.
-    2.  Run multiple versions in same node. Solves version conflict issues.
+    1.  Have an image of any environment and restore it to any new environment. e.g Developer onboarding.
+    2.  Run multiple versions in the same node. Solves version conflict issues.
     3.  Environment consistency. Dev same as Prod.
     4.  Zero downtime deployment
     5.  Reliability and availability
-    6.  Emulate dev environment same as prod
+    6.  Emulate the dev environment the same as a prod
     7.  Create end to end testing environment
     8.  Auto scaling and option to test it locally
     9.  Performance testing locally
     10. Support A/B Testing
     11. Easy monitoring and troubleshooting
-3. Running Kubernates locally options
+3. Running Kubernetes locally options
    1.  Minikube
    2.  Docker Desktop(  easy and Recommended)
    3.  Kind (Scale out option)
    4.  kubeadm ( complex setup)
 4. Pod
    1. Building block for hosting container.
-   2. Each pod has unique ip address with port 80 to communicate with other pods.
+   2. Each pod has a unique ip address with port 80 to communicate with other pods.
    3. Ideally pod can have only container however if there is requirements to have multiple container in a single pod due to have dependancy of application which requires same schedule, we can still host multiples container however need to different ports (not 80)
     4. Liveness and readyness probes: Used to check health of Pods. Containers gets restarted if probe shows failure in Liveness. Readyess redirect request to the Pod if certain condition is met. We cofigure this in yaml file with ping URL.
     5. Ingress controller: Set of rules, SSL termantion or routing or port is manged my ingress controller. nginx is commonly used here. It will configure in yml with ingress kind.
