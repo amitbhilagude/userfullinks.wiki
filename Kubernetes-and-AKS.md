@@ -141,30 +141,6 @@
 11. Service Principal consideration
       1. Dedicated service principal per cluster or Used Managed Identity.
 12. Storage requirements.
-13. Deployment (Default network)
-     1. Script under https://github.com/jamesbannan/pluralsight/tree/master/azure-devops-kubernetes-infrastructure/module-deploy/scripts used to deploy AKS cluster.it also uses ARM template under https://github.com/jamesbannan/pluralsight/tree/master/azure-devops-kubernetes-infrastructure/module-deploy/arm/logAnalytics for long analytics. It also creates another resource group networkings and VMs. It includes:
-
-            1. Check Microsoft.container service is registered or not.
-            2. Creates resource group
-            3. Creates log analytics workspace
-            4. Provision Service principal account
-            5. Create a cluster with a single node
-            6. Get AKS credentials and configure the kubectl tool to connect to the cluster.                    
-     
-      
-   2. Verify Cluster
-
-            1.  Use kubectl command to check nodes 
-            2.  use kubectl command to open dashboard to proxy and verify dashboard.     
-   3. Scale up and down using kubectl command.
-14. Deployment (CNI)
-    1. It is done using terraform here. https://github.com/jamesbannan/pluralsight/tree/master/azure-devops-kubernetes-infrastructure/module-terraform.
-           Using ARM template: https://github.com/Azure/azure-quickstart-templates/tree/master/101-aks-advanced-networking/
-          1. Create a resource group
-          2. Create log analytics
-          3. Provision service principal account
-          4. Create Azure vnet 
-          5. Create a cluster
 15. Create a docker image
 	2. Create ACR and upload an image using CLI
 	3. Create AKS
