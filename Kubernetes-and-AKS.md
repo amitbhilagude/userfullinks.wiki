@@ -53,56 +53,56 @@
 3. Running Kubernetes locally options
    1.  Minikube
    2.  Docker Desktop(  easy and Recommended)
-   3.  Kind (Scale out option)
-   4.  kubeadm ( complex setup)
+   3.  Kind (Scale-out option)
+   4.  kubeadm (complex setup)
 4. Pod
    1. Building block for hosting container.
-   2. Each pod has a unique ip address with port 80 to communicate with other pods.
-   3. Ideally pod can have only container however if there is requirements to have multiple container in a single pod due to have dependancy of application which requires same schedule, we can still host multiples container however need to different ports (not 80)
-    4. Liveness and readyness probes: Used to check health of Pods. Containers gets restarted if probe shows failure in Liveness. Readyess redirect request to the Pod if certain condition is met. We cofigure this in yaml file with ping URL.
-    5. Ingress controller: Set of rules, SSL termantion or routing or port is manged my ingress controller. nginx is commonly used here. It will configure in yml with ingress kind.
+   2. Each pod has a unique IP address with port 80 to communicate with other pods.
+   3. Ideally pod can have only one container however if there are requirements to have multiple containers in a single pod due to having dependency of application that requires the same schedule, we can still host multiples container, however, need different ports (not 80)
+    4. Liveness and readiness probes: Used to check the health of Pods. Containers get restarted if the probe shows failure in Liveness. Readiness redirect request to the Pod if a certain condition is met. We configure this in a yaml file with ping URL.
+    5. Ingress controller: A set of rules, SSL termination or routing or port is managed my the ingress controller. nginx is commonly used here. It will configure in yml with ingress kind.
 
 5. Deployments and Replica sets
    1. Replica sets
        1. Used by deployments to create Pods.
-       2. It creates multiple pods based on request for scaling.
+       2. It creates multiple pods based on requests for scaling.
        3. It also takes care of fault tolerance if any pod goes down.
        4. Zero downtime
    2. Deployment
        1. Wrapper to Replica sets
        2. Manages rollback functionality
        3. Creates label.
-       4. kubectl support create pod directly with pod command, replica set command and Deployment command. Recommended option is use deployment commands as it also supports number of replicas, CPUs, memory specification, create labels and Selectors.
+       4. kubectl support creates a pod directly with pod command, replica set command and Deployment command. Recommended option is use deployment commands as it also supports a number of replicas, CPUs, memory specification, create labels and Selectors.
        5. Deployment Options
-           1. Rolling updates : zero downtime, create new pod for new updates and start deleting old pods and creates new.
-           2. Blue green deployment: Having mutliple environment and decide which environment need to keep live(a/b testing)
-           3. Canary deployments : Used for small amount of traffic
-           4. Roll back deployments : Roll back to previous version.
+           1. Rolling updates: zero downtime, create new pod for new updates and start deleting old pods and creates new.
+           2. Blue-green deployment: Having multiple environment and deciding which environment need to keep live(a/b testing)
+           3. Canary deployments: Used for a small amount of traffic
+           4. Rollback deployments: Roll back to the previous version.
 6. Services
-      1. Single point of entry for all pods. New IP will get creates for every new pods so service take cares of redirecting request in PODS.
+      1. Single point of entry for all pods. New IP will get creates for every new pod so service takes cares of redirecting request in PODS.
       2. Types
                1.  ClientIPAddress (default)
-               2.  NodePort: Open pod Ip with Port
-               3.  Load balancer: Open Node port for Pod and used for nodes load balancing
+               2.  NodePort: Open Node Ip with Port
+               3.  Load balancer: Open the Node port for Pod and used for nodes load balancing
                4.  ExternalName: Custom dns name for service ip.
 7. Storage
    1. Options
        1. Empty directory: used for storing transit data. Lifetime is with Pod's lifetime
-       2. Hostpath : Used node's storage.
-       3. Network file system: Store in network in some other storage
-       4.Config map/ secrets:  Storing secrets
-       6. Cloud Storage : Azure Disk or Azure File as persistent volume with the help of Persistent Volume claims.
-              1. StorageClass is template can be used to link db dynamically.
+       2. Hostpath: Used node's storage.
+       3. Network file system: Store in the network in some other storage
+       4. Config map/ secrets:  Storing secrets
+       6. Cloud Storage: Azure Disk or Azure File as a persistent volume with the help of Persistent Volume claims.
+              1. StorageClass is a template can be used to link db dynamically.
 8. ConfigMaps and Secrets
      1. Config map is key value pair and can be accessed as environment variables or read config file directly
      2. Secrets are used for sensitive data. best practices
                 1. Enable encryption.
                 2. Use SSL\TLS for communication
-                3. Pods can access secrets, only admin needs to access for pod deployment
-                4. best practices to create secrets is yaml as it is not encrypte?                
+                3. Pods can access secrets, only the admin needs to access for pod deployment
+                4. best practice to create secrets is yaml as it is not encrypte?                
 9. Deployment Prerequisites 
     1. Azure AD Permission for Service Principal and AKS Deployment
-    2. Register provider in subscription: Microsoft.containerservice and Microsoft.ContainerInstance.
+    2. Register provider in subscription: Microsoft.container service and Microsoft.ContainerInstance.
     3. Azure CLI
     4. kubectl tool
     5. SSH Key pair. SSH: Basically created for admin to execute task in server from remote command. More details about difference between SSH and HTTPS are here: https://www.rapidsslonline.com/ssl/difference-between-ssh-and-ssl/#:~:text=SSH%2C%20or%20Secure%20Shell%2C%20is,part%20of%20a%20network%20remotely.
