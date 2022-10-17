@@ -101,28 +101,30 @@
                 3. Pods can access secrets, only the admin needs to access for pod deployment
                 4. best practice to create secrets is yaml as it is not encrypte?                
 9. Deployment Prerequisites 
-    1. Azure AD Permission for Service Principal and AKS Deployment
-    2. Register provider in subscription: Microsoft.container service and Microsoft.ContainerInstance.
-    3. Azure CLI
-    4. kubectl tool
-    5. SSH Key pair. SSH: Basically created for admin to execute task in server from remote command. More details about difference between SSH and HTTPS are here: https://www.rapidsslonline.com/ssl/difference-between-ssh-and-ssl/#:~:text=SSH%2C%20or%20Secure%20Shell%2C%20is,part%20of%20a%20network%20remotely.
+    1. Azure AD Permission for Service Principal or System Identity for AKS Deployment. AKS will be used these to provision infrastructure resources. 
+    2. Register provider in subscription: Microsoft. container service and Microsoft.ContainerInstance if your subscription doesn't have resource provider.
+    3. Azure CLI: Need to install Azure CLI and Az modules to interact with module.
+    4. kubectl: It will be automatically installed when docker for desktop is installed and Kubernetes is enabled.
+    5. SSH Key pair. SSH: Basically created for admin to execute the task in server from remote command. It is passed while create cluster. More details about the difference between SSH and HTTPS are here: https://www.rapidsslonline.com/ssl/difference-between-ssh-and-ssl/#:~:text=SSH%2C%20or%20Secure%20Shell%2C%20is,part%20of%20a%20network%20remotely.
 10. Networking
      1. Consideration
-          1. Do we need isolated cluster 
-          2. Azure Services required to interact with cluster
+          1. Do we need an isolated cluster 
+          2. Azure Services are required to interact with the cluster.
+          3. Kubenets is good when you are going to 100 of nodes and you don't need to manage IP addresses for Pods.
+          4. ACI networking is good when you need interaction with other vNets, Integration on Prem, Virtual Nodes and more control of iPs of Pods. Importantly you need to plan IP capacities very well.
      2. Options
           1. Kubenets (default): Below steps are created automatically during provisioning.
-              1. One VNet with Multiple subents.
-              2. Each subnet containes one node.
-              3. Traffic between subnets are managed through NSG and User defined routes.
-              4. Pods in node are isolated and not exposed outside of network.
-              5. Routing is managed my AKS Master  and it uses Kubenet networking technology.
-              6. This is also called basic networking as it is completely managed by AKS Master .
+              1. One VNet with Multiple subnets.
+              2. Each subnet contains one node.
+              3. Traffic between subnets is managed through NSG and User defined routes.
+              4. Pods in the node are isolated and not exposed outside of the network.
+              5. Routing is managed by AKS Master and it uses Kubenet networking technology. Flow: Kubnets->NAT->Pods
+              6. This is also called basic networking as it is completely managed by AKS Master.
           2. Container Networking Interface: (Advanced level)
-               1. one Vnet with Mutliple subnets
+               1. one Vnet with Multiple subnets
                2. Each subnet contains one node
                3. Traffic Between each subnet are managed through NSF and User defined routes.
-               4. PODs are not isolated as it uses Bridge and CNI for connections.
+               4. PODs are not isolated as it uses Bridge and CNI for connections. FLow: ACI->Pods.
                5. Need to manage to POD network.
                6. Good for complex requirements.
                7. Support of Virtual node
@@ -131,24 +133,23 @@
                      2. Only one AKS cluster per subnet.
                      3. IP address is reserved for the node.
                      4. Upto 250 pods. Default is 30
-               9. Routing is managed using ACI networking technology and it gives benefits of accessing external services using a private network. it can also support VNet peering as you have control of Virtual network over here.
-                       
+               9. Routing is managed using ACI networking technology and it gives benefits of accessing external services using a private network. it can also support VNet peering as you have control of the Virtual network over here.       
           3. Choose your network
-               1. Do you need PODs IPs from Subnet and exposed outside for intergation with other services? E.g. each pod will get the IPs from subnet and you have option directly communicate from outside. In basic networking you can't it directly but AKS Kubernates Master manages it for you.
-               2. Simple requirement with isolated PODs: use defaults.
+               1. Do you need PODs IPs from Subnet and exposed outside for integration with other services? E.g. each pod will get the IPs from subnet and you have the option directly communicate from outside. In basic networking you can't it directly but AKS Kubernates Master manages it for you.
+               2. Simple requirement with isolated PODs: using defaults.
                
 11. Service Principal consideration
-      1. dedicate service principal per cluster
+      1. Dedicated service principal per cluster or Used Managed Identity.
 12. Storage requirements.
 13. Deployment (Default network)
      1. Script under https://github.com/jamesbannan/pluralsight/tree/master/azure-devops-kubernetes-infrastructure/module-deploy/scripts used to deploy AKS cluster.it also uses ARM template under https://github.com/jamesbannan/pluralsight/tree/master/azure-devops-kubernetes-infrastructure/module-deploy/arm/logAnalytics for long analytics. It also creates another resource group networkings and VMs. It includes:
 
-            1. Check Microsoft.containerservice is registered or not.
+            1. Check Microsoft.container service is registered or not.
             2. Creates resource group
             3. Creates log analytics workspace
             4. Provision Service principal account
-            5. Create a cluster with single node
-            6. Get AKS credentials and configure kubectl tool to connect to cluster.                    
+            5. Create a cluster with a single node
+            6. Get AKS credentials and configure the kubectl tool to connect to the cluster.                    
      
       
    2. Verify Cluster
@@ -159,30 +160,30 @@
 14. Deployment (CNI)
     1. It is done using terraform here. https://github.com/jamesbannan/pluralsight/tree/master/azure-devops-kubernetes-infrastructure/module-terraform.
            Using ARM template: https://github.com/Azure/azure-quickstart-templates/tree/master/101-aks-advanced-networking/
-          1. Create resource group
+          1. Create a resource group
           2. Create log analytics
           3. Provision service principal account
           4. Create Azure vnet 
-          5. Create cluster
-15. Create docker image
-	2. Create ACR and upload image using CLI
+          5. Create a cluster
+15. Create a docker image
+	2. Create ACR and upload an image using CLI
 	3. Create AKS
 		a. Create AKS cluster 
 			i. Support RBAC
 		b. Install AKS CLI
 		c. Connect AKS cluster using CLI
-		d. Create Kubernatrs menifest file and update file with image name and ACR Details
+		d. Create Kubernatrs manifest file and update file with the image name and ACR Details
 		e. Run command in AKS CLI to create Kubenative objects and deploy it
 	4. Autoscale or manual scale
-		a. AKS CLI for increase pod or node
+		a. AKS CLI for increasing pod or node
 	5. Deployment 
-Upgrade Kubernates cluster 
+Upgrade Kubernetes cluster 
 16. Prerequisites for setting up Local Dev environment
     1. Docker Desktop
     2. Azure CLI or (Terraform and helm)
     3. Docker SDk
 17. Prerequisites for Setting up dev environment in Azure. (Recommended)
-      1. Bridge to Kubernates for setting up local environment. Azure Subscription with DevOps space was recommended setup network https://docs.microsoft.com/en-us/azure/dev-spaces/configure-networking but it will be expired in 2023. Extension is available here. https://marketplace.visualstudio.com/items?itemName=ms-azuretools.mindaro
+      1. Bridge to Kubernetes for setting up the local environment. Azure Subscription with DevOps space was recommended set up network https://docs.microsoft.com/en-us/azure/dev-spaces/configure-networking but it will be expired in 2023. The extension is available here. https://marketplace.visualstudio.com/items?itemName=ms-azuretools.mindaro
       2. Azure CLI
       3. Helm 3
       4. Visual Studio 2019 with Azure development workload and container development tool.
@@ -190,14 +191,14 @@ Upgrade Kubernates cluster
              https://espressocoder.com/2019/06/11/getting-started-with-docker-in-visual-studio-2019/    
       5. https://docs.microsoft.com/en-us/azure/dev-spaces/how-dev-spaces-works       
 18. Available tools.
-    1. Azure devOps : Versioning control and build pipeline
+    1. Azure DevOps : Versioning control and build pipeline
     2. AKS Dev cluster: Development debug and run
-    3. Helm chart(Installed by terraform):  Image validation and upload into ACR
+    3. Helm chart(Installed by terraforms):  Package Management System
     4. ACR: Uploading image
     5. Terraform: Production Cluster provising
     6. Azure Policy: Policy for AKS cluster
     7. Application Insights: Application monitoring
-    8. Log Analytics: Cluster monitoring, health and real time log analytics
+    8. Log Analytics: Cluster monitoring, health and real-time log analytics
     9. Azure monitor: Dev and production cluster monitoring
 19. Docker Commands
     1. docker ps : List of container running
@@ -215,14 +216,14 @@ Upgrade Kubernates cluster
     1. Click on Docker-compose solution and build, In debug mode, it creates Empty folder under Project folder->obj->docker
       In release mode, It creates publish folder under Project folder->obj->docker
 21. Docker Container Benefits
-    1. Quicker in deployment as we delete the existing containers and create a new one. Quick roll back.
+    1. Quicker in deployment as we delete the existing containers and create a new one. Quick rollback.
     2. Scale up and down easily
     3. Environment consistency.  
     4. Easy to monitor.
 21. Run Asp.net application in .Net 5.0
     1. Install Docker for desktop
     2. Right-click on Project and select the docker support option. which will automatically create a docker file. Changing this option, Visual studio automatically setup everything for you and there will be an option to debug option in a docker container.
-    3. Dockerfile will have two base images. One with asp.net core runtime and another with asp.net SDK. There is option to use anyone for them. SDK basically has a .net core dependency and used for building solutions. That means during development it will use this image but publish will take lightweight asp.net core image.
+    3. Dockerfile will have two base images. One with asp.net core runtime and another with asp.net SDK. There is an option to use anyone for them. SDK basically has a .net core dependency and is used for building solutions. That means during development it will use this image but publish will take a lightweight asp.net core image.
 22. Managed vs Un-Managed cluster
     1. Un-managed cluster: Setting up Kubernetes on VMs and required to manage IaaS to update the VM matches etc. Need to work on High availability and lots of configurations
     2. Managed cluster is managed by the cloud provider. It is PaaS Service. E.g. AKS where all patches will be taken care of by Microsoft. the master component will not be visible as it is managed by Azure. However, the worker nodes (minions) will be visible and will be deployed to a separate resource group, so you can access the nodes if needed.
