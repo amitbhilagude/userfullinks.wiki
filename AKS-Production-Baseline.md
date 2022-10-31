@@ -12,3 +12,7 @@
    3. End-to-end traffic flow 
       1. Inbound traffic will route the App gateway with WAF->ILB->Cluster
       2. Outbound traffic will route to the Azure Firewall.
+3. Plan IP address
+   1. CNI networking over default kubenet networking will get IP addresses to the POD from subnets.
+   2. This will also give flexibility to assigned IP addresses of subnet to the private endpoint with keyvault and car.
+   3. when patches or maitanace activity taken, internally it creates temp cluster which will try to use IP addresses from cluster so make sure you have enough IP addresses reservered in vnet.
