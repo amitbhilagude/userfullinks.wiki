@@ -23,5 +23,9 @@
 5. Pbix and Pbit file
    1. Pbix file also keep data loaded from data source. It also compresses data so pbix file size becomes smaller than actual data size
    3. Pbit file only have template of data sources etc. it will never store data but loads on demand.
+6. Option for Transformation
+   1. DAX queries
+   2. Custom Functions
+   3. M Language
    
       
