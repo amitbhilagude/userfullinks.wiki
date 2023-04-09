@@ -12,6 +12,13 @@
    1. On-Prem Databases
    2. Network files
    3. APIs with OData
-   4. Cloud like Azure or O365
+   4. Clouds like Azure or O365
+3. Option to Connect to Power BI
+   1. Direct Query
+      1. Recommended for Large Data sets. Small interval of refersh
+   2. Live Connect
+      1. No data sets are created and Power BI directly connects to Source data set like Analysis service. Get data directly from Source
+   3. Existing connectors
+      1. Data sets are stored in Power BI and requires refresh
    
       
