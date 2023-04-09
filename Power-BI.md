@@ -8,4 +8,10 @@
       3. Basic Calculation
       4. Time Intelligence
       5. Evaluation Context
+2. Supported Databases
+   1. On-Prem Databases
+   2. Network files
+   3. APIs with OData
+   4. Cloud like Azure or O365
+   
       
