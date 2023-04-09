@@ -20,5 +20,8 @@
       1. No data sets are created and Power BI directly connects to Source data set like Analysis service. Get data directly from Source
    3. Existing connectors
       1. Data sets are stored in Power BI and requires refresh
+5. Pbix and Pbit file
+   1. Pbix file also keep data loaded from data source. It also compresses data so pbix file size becomes smaller than actual data size
+   3. Pbit file only have template of data sources etc. it will never store data but loads on demand.
    
       
