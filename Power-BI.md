@@ -27,5 +27,8 @@
    1. DAX queries
    2. Custom Functions
    3. M Language
+   4. Measure
+      1. Name of Measure = Choose function(use ' for table list')
+      2. Click the checkbox so that Power BI will automatically create visualisation
    
       
