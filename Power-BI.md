@@ -8,6 +8,8 @@
       3. Basic Calculation
       4. Time Intelligence
       5. Evaluation Context
+      6. Referencing and Duplicating
+      7. unpivot
 2. Supported Databases
    1. On-Prem Databases
    2. Network files
