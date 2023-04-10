@@ -32,5 +32,10 @@
    4. Measure
       1. Name of Measure = Choose function(use ' for table list')
       2. Click the checkbox so that Power BI will automatically create visualisation
+7. Steps to build report
+   1. Finalise reports.
+   2. Design model and relationship to show these reports. Includes one to many and cross filter.
+   3. Finalise global filters.
+   4. Look into data and start transforming to reach out to that model.
    
       
