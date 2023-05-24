@@ -13,5 +13,9 @@
       7. Culture fit
          1. Hire Diversity to the workspace to become productive
          2. Hire Geo-location but should not be time zone issue
+     2. Build vs Buy vs SaaS
+         1. Depends on complexity, time to market and cost.
+         2. This will be either give to Vendor or in house.
+
 
 
