@@ -55,6 +55,11 @@ CI/CD Pipelines description
          5. Unit Testing Automation
       5. Maintainability
          1. Sonarqube report
+      6. Organisational Standards
+         1. Tooling to choose
+         2. Third-party license to use
+         3. Recommended nuget packages
+         4. any other standards for naming convention, tagging etc.
     
 3. Security Review Framework
 4. DevSecOps Framework
