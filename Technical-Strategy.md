@@ -69,5 +69,8 @@ CI/CD Pipelines description
 
           
 5. Coding Best Practices
+      1. c# coding conventions : https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions
+      2. Secure Coding: https://learn.microsoft.com/en-us/dotnet/standard/security/secure-coding-guidelines
+      3. SOLID Principals https://learn.microsoft.com/en-us/archive/msdn-magazine/2014/may/csharp-best-practices-dangers-of-violating-solid-principles-in-csharp
 6. Architecture Best Practices
 9. ARB
