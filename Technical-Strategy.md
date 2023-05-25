@@ -10,6 +10,17 @@
       4. Code Refactoring
       5. Improvement in any area
       6. Test coverage like missing unit test cases, Automation etc.
+    3. Measuring Tech debt 
+      1. Best way to measure tech debt is to use each pillar and set a grade for application. e.g. A is the highest grade and it can lower down to E.
+      2. There should be an automated way to measure these grades for you application using tools like Sonarqube, Checkmarx, Blackduck, etc.
+      3. Reliability Measuring
+         1. can be measured using Operations feedback, Customer incident frequency, Error rate, SonarQube Reliability grade
+      4. Security Measuring
+         1. Can be measured using Sonarqube, Blackduck, and Checkmarx
+      5. Operational Excellence and Testablitly
+         1. can be measured using unit testing coverage is done using Sonarqube
+      6. Performance\Scalablity
+         1. can be measured based on load testing reports, Production monitoring, customer feedback
 2. Architecture Review Framework
 3. Security Review Framework
 4. DevSecOps Framework
