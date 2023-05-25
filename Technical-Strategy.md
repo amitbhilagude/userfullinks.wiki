@@ -43,9 +43,31 @@ CI/CD Pipelines description
           4. Pen Testing Report
           5. Azure Security Posture Score Report [Link](https://learn.microsoft.com/en-us/azure/defender-for-cloud/secure-score-access-and-track)  e.g. [Sample report](https://learn.microsoft.com/en-us/azure/defender-for-cloud/media/secure-score-security-controls/score-on-main-dashboard.png) and [Recommendation Report](https://learn.microsoft.com/en-us/azure/defender-for-cloud/media/secure-score-security-controls/score-on-recommendations-page.png)
           6. WAF Rules and Policies Report 
+      3. Performance
+         1. Application map report to find out performance bottleneck [Link](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-map?tabs=net) e.g. [Sample Report](https://learn.microsoft.com/en-us/azure/azure-monitor/app/media/app-map/application-map-002.png)
+         2. APM tool report e.g. Azure Application Insights Dashboard report [Link ](https://learn.microsoft.com/en-us/azure/azure-monitor/app/overview-dashboard) [Sample Report](https://learn.microsoft.com/en-us/azure/azure-monitor/app/media/overview-dashboard/0001-dashboard.png)
+         3. Profiling tool e.g. Visual studio profiling tool [Link](https://learn.microsoft.com/en-us/visualstudio/profiling/profiling-feature-tour?view=vs-2022) like CPU, Memory, DB and Async performance
+      4. Testing      
+         1. coverage expectations
+         2. load\Performance testing Report
+         3. Regression Testing Automation
+         4. Functional Testing Automation
+         5. Unit Testing Automation
+      5. Maintainability
+         1. Sonarqube report
     
 3. Security Review Framework
 4. DevSecOps Framework
+     1.  Branching Strategy: GitFlow and Code review
+     2.  Build Strategy with Quality gates
+          1. Build Quality: Unit Testing automation, Static code analysis, Scanning with security tool like Checkmarx and black duck
+     3.  Release strategy
+          1. Stages per Environment
+          2. Smoke Testing automating
+          3. API Testing Automation
+          4. Functional Automation 
+
+          
 5. Coding Best Practices
 6. Architecture Best Practices
 9. ARB
