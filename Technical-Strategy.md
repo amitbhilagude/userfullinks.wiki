@@ -78,4 +78,7 @@ CI/CD Pipelines description
       2. Secure Coding: https://learn.microsoft.com/en-us/dotnet/standard/security/secure-coding-guidelines
       3. SOLID Principals https://learn.microsoft.com/en-us/archive/msdn-magazine/2014/may/csharp-best-practices-dangers-of-violating-solid-principles-in-csharp
 6. Architecture Best Practices
+      1. Well-architected Framework 
+      2. Cloud adaption framework
+      
 9. ARB
