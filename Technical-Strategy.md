@@ -22,7 +22,12 @@
        6. Performance\Scalablity
           1. can be measured based on load testing reports, Production monitoring, customer feedback
 2. Architecture Review Framework
-   1. 
+   1. Overview
+      1. Review the architecture of existing products or new Products.
+      2. New Product architecture to be reviewed which is compliance with Microsoft recommendations, Organisational Best Practices
+      3. Existing product which is releasing new feature or issue in existing architecture that is creating problems in Production/load testing.
+   2. Framework Template
+       1. Set of artifacts to be products in the first review based on Well-Architected Framework, Cloud Adaption Framework etc.
 3. Security Review Framework
 4. DevSecOps Framework
 5. Coding Best Practices
