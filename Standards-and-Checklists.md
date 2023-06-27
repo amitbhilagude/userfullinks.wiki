@@ -3,7 +3,7 @@
       1. Simple solutions avoid lot much complexity for better maintainable solutions e.g. Polling mechanism over Signal R
    2. Build for Flexibility
       1. Build solutions that can extend easily with future requirements
-   3. Lo0se Coupling
+   3. Loose Coupling
       1. Decouple architecture which will help to reduce dependency.
    4. Focus on Core IP over generic functionality
       1. Focus on building business uses cases instead of building a generic framework e.g. Logging as it will be readily available as open source.
@@ -132,7 +132,12 @@
        8. Performance \ Load Testing
           1. Another team performs it. Load Runner tool
        9. Security / Pen Testing
-          1. OWASP ZAP (Zed Attack Proxy) 
+          1. OWASP ZAP (Zed Attack Proxy)
+10. API 
+    1. Async API
+       1. if there is Async then await must be there
+       2. All methods should suffix with Async
+       3. Best practice is the Use of IAsyncResultFilter middleware to convert Entity Model into Outer Model. Automapper is used in this middleware to map this property. 
   
           
       
