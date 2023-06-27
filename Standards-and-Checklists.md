@@ -134,7 +134,7 @@
        9. Security / Pen Testing
           1. OWASP ZAP (Zed Attack Proxy)
 10. API 
-    1. Async API
+    1. Async API. Pluralsight sample [Link](https://github.com/KevinDockx/DevelopingAsyncWebAPIAspNetCore6)
        1. if there is Async then await must be there
        2. All methods should suffix with Async
        3. Best practice is the Use of IAsyncResultFilter middleware to convert Entity Model into Outer Model. Automapper is used in this middleware to map this property. 
