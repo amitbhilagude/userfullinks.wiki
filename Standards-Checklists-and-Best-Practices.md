@@ -142,6 +142,7 @@
        1. Is the correct Lifetime of dependency Injection registered e.g. Singleton, Scoped, and Transit
        2. nested dependency injection is correct e.g. Scoped referred the Singletone then any impact? 
        3. Did you organise dependency correctly? e.g. You may separate out all registration in separate file and dependency injection abstract package
+       4. Any advanced DI requirement which is not possible with .net nuget package then use autofac nuget package
   
           
       
