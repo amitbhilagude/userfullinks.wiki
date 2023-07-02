@@ -137,7 +137,11 @@
     1. Async API. Pluralsight sample [Link](https://github.com/KevinDockx/DevelopingAsyncWebAPIAspNetCore6)
        1. if there is Async then await must be there
        2. All methods should suffix with Async
-       3. Best practice is the Use of IAsyncResultFilter middleware to convert Entity Model into Outer Model. Automapper is used in this middleware to map this property. 
+       3. Best practice is the Use of IAsyncResultFilter middleware to convert Entity Model into Outer Model. Automapper is used in this middleware to map this property.
+    2. Dependency Injection
+       1. Is the correct Lifetime of dependency Injection registered e.g. Singleton, Scoped, and Transit
+       2. nested dependency injection is correct e.g. Scoped referred the Singletone then any impact? 
+       3. Did you organise dependency correctly? e.g. You may separate out all registration in separate file and dependency injection abstract package
   
           
       
