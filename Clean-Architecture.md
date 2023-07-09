@@ -5,8 +5,11 @@
         2. Infrastructure Project
            1. DB connectivity and implementation is here
         3. API or Web Project
-           1. Front-end application that contains endpoint and interacts with the core project. Controllers in this project are very small as all business logic is reside in the Core project.
+           1. Front-end application that contains endpoint and interacts with the core project. Controllers in this project are very small as all 
+business logic is reside in the Core project.
         4. Nuget package download for clean Architecture template https://github.com/ardalis/CleanArchitecture 
+           1. Another example with additional layer https://github.com/proheng/clean-architecture-patterns-practices-principles
+     2. Earlier it was DB centric architecture not it is moved to the Domain centric architecture.
 2. Principals
      1. Separation of Concerns.
           1. Separate code which has different responsibilities by creating folder or namespace etc.
