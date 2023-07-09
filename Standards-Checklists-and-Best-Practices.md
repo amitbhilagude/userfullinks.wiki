@@ -143,6 +143,9 @@
        2. nested dependency injection is correct e.g. Scoped referred the Singletone then any impact? 
        3. Did you organise dependency correctly? e.g. You may separate out all registration in separate file and dependency injection abstract package
        4. Any advanced DI requirement which is not possible with .net nuget package then use autofac nuget package
+11. Domain Driven Design.
+    1. Did we have modelling create to highlight the relationship
+       1. https://learn.microsoft.com/en-us/visualstudio/modeling/modeling-sdk-for-visual-studio-domain-specific-languages?view=vs-2022
   
           
       
