@@ -16,6 +16,19 @@
      2. Build vs Buy vs SaaS
          1. Depends on complexity, time to market and cost.
          2. This will be either give to Vendor or in house.
+2. Leadership Skills
+    1. Learning Attitude 
+    2. Humble
+    3. Learn From Failure
+    4. Transparency
+    5. Honesty
+    6. Trustworthiness
+    7. Listening
+    8. Positivity
+   
+
+
+
 
 
 
