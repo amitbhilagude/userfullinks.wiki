@@ -30,6 +30,30 @@
     2. JD needs to have clear expectations and responsibilities e.g. Role overview, Day to day include, Minimal Tech qualifications, Preferred and Soft skills 
     3. Leverage network
     4. Interview Process: Coding test, case study, Project experience, and culture fit
+4. Onboarding checklist
+     1. Day 1
+        1. Warm welcome
+        2. Meeting with relevant People
+        3. Assign a buddy
+        4. Any important documents signing, training, etc.
+        5. Laptop Handover
+        6. Assign Buddy
+     2. Day 2
+        1. Share document for Onboarding
+        2. Access to the Portal
+        3. Access to Dev tools and Documents
+        4. Any other HR portal access
+        5. Regular check-in with the new hire
+     3. Day 3
+        1. Dev environment setup
+        2. Document walkthrough
+        3. Product onboarding plan
+     4. Week 2
+        1. Team goals setup
+        2. Individual goals setup
+        3. Checkin on progress
+
+        
 
    
 
