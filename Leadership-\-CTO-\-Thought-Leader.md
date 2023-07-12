@@ -25,6 +25,12 @@
     6. Trustworthiness
     7. Listening
     8. Positivity
+3. Team building
+    1. Works with HR to get the standard JOB description which can be modified based on your requirement
+    2. JD needs to have clear expectations and responsibilities e.g. Role overview, Day to day include, Minimal Tech qualifications, Preferred and Soft skills 
+    3. Leverage network
+    4. Interview Process: Coding test, case study, Project experience, and culture fit
+
    
 
 
