@@ -52,6 +52,10 @@
         1. Team goals setup
         2. Individual goals setup
         3. Checkin on progress
+     5. Frequent follow up of the Feedback
+     6. Creates Teams channel
+     7. Record the sessions
+     8. 1:1 meetings
 
         
 
