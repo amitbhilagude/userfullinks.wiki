@@ -56,6 +56,10 @@
      6. Creates Teams channel
      7. Record the sessions
      8. 1:1 meetings
+5. Setup Goals
+     1. Organisational Goals
+     2. Teams goals
+     3. Individual Goal
 
         
 
