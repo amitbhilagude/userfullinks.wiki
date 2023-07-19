@@ -60,6 +60,7 @@
      1. Organisational Goals
      2. Teams goals
      3. Individual Goal
+     4. Measure the success in % or 0-1
 
         
 
