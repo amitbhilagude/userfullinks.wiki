@@ -44,6 +44,8 @@
         3. Access to Dev tools and Documents
         4. Any other HR portal access
         5. Regular check-in with the new hire
+        6. Complete the mandatory training
+        7. Know your team, stakeholders, Team structure and point of contacts
      3. Day 3
         1. Dev environment setup
         2. Document walkthrough
