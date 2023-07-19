@@ -11,7 +11,7 @@
         4. ContextMapping: Flow in domain
         5. Entity(Domain class in DDD but it is data model in EF core). Context(Boundexcontext in DDD but it is DBContext in EF core)
         6. ValueObject
-   7. Software projects have the below area. DDD is used for solving complex business logic
+   7. Software projects have the below area. DDD is used for solving complex business logic. Good for enterprise applications
        1. Complex business logic
        2. Performance is key
        3. Technical complexity
