@@ -9,7 +9,7 @@
         2. SubDomians: Seperate domain
         3. BoundedContext: Boundries between context
         4. ContextMapping: Flow in domain
-        5. Entity(Domain class in DDD but it is data model in EF core). Context(Boundexcontext in DDD but it is DBContext in EF core)
+        5. Entity(Domain class in DDD but it is data model in EF core). Context(Boundexcontext in DDD but it is DBContext in EF core). It is good practice to create EntityBase class e.g. Id will be the mandatory for each entity then we can move this under Entity base class
         6. ValueObject: ValueObjects are also classed but they are immutable. These classes don't have persistence in DB. E.g. You have a class that will do some calculation and get the result back. It is ValueObject. They are short-span objects. Create more value OBjects than entities as they light weights and you can use Entity to perform Wrapper on top of ValueObject. Create most of the domain logic inside ValueObjecs.
    7. Software projects have the below area. DDD is used for solving complex business logic. Good for enterprise applications
        1. Complex business logic
