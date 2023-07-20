@@ -26,5 +26,8 @@
 6. Unit Testing for Static methods for NUnit where every test cases works in Isolation.
    1. Challenge with Static method if there is class A is calling Static class B then we can't test. If static class B is referring app setting for DB connections
    2. Better option is to use Dependency injection and use class B through DI only.
+7. Best practices
+   1. Use NCrunch as a test runner. A good option is to run tests in the background and highlight the issue run time.
+      https://www.ncrunch.net/
 
  
