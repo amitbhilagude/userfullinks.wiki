@@ -35,6 +35,8 @@
 6. Aggregates and Aggreateroot
     1. Aggregates are used to create relationships between Entities. It is recommended to use the one-directional relationship to avoid complexity.
     2. Each aggregate can have aggregateroot.
+    3. Common entities always used together for final outcome or DB updated can be consolidated into Aggreates.
+    4. We can have one aggregate per repository pattern
 7. Repository Pattern
     1. needs to identify which object needs to be persistent storage in DB or Non-persistenet storage
     2. Repository pattern will have abstract layer and it can be interacted with Interfaces
