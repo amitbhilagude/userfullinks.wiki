@@ -49,5 +49,7 @@
 10. Should we use DDD in Microservices Architecture
      1. Microservice needs to be isolated without being dependent on others however DDD will have bounded context may have shared kernel and Entities.
      2. It is recommended to use DDD within a single Microservice and each Microservice can have BoundedContext.
+11. Github samples
+     1. https://github.com/mehdihadeli/ecommerce-microservices
  
   
