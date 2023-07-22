@@ -42,7 +42,7 @@
     2. Repository pattern will have abstract layer and it can be interacted with Interfaces
     3. Need to have clear details do we need to have in-memory collection or caching etc.
 8. Domain Events
-    1. Good for notifying events and don't need to understand what will happen after. Decoupling.
+    1. Good for notifying events between bounded context
 9. Anti-corruption Layer
     1. There could be scenarios that you already have DDD and there is another legacy application and don't want to break your DDD.
     2. Create Anti-corruption layer using Adapter pattern. 
