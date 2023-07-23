@@ -161,6 +161,8 @@
             6. If you have retry based on Status codes then use the Fidler Core library to change the status runtime.
             7. Log and track transient and nontransient faults.
             8. Manage operations that continually fail using DR strategy.
+      12. Best practices book
+            1. https://dotnet.microsoft.com/en-us/learn/dotnet/architecture-guides
       
 
            
