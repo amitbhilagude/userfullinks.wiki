@@ -8,6 +8,8 @@
        1. This layer is kept thin. It does not contain business rules or knowledge, but only coordinates tasks and delegates work to collaborations of domain objects in the next layer down.
     1. API Project contains an Application layer that divides the System into Two Categories Commands and Queries. Microservice has split the queries and ViewModels i.e. Model and Query Folder (data models especially created for the client applications) from the commands, domain model, and transactions following the CQRS pattern. i.e. Commands Folder This approach keeps the queries independent from restrictions and constraints coming from DDD patterns that only make sense for transactions and update operations.
     2. Microservice implements the straight queries using a micro ORM light framework called [Dapper](https://github.com/DapperLib/Dapper) which allows you to implement any query based on SQL statements to get the best performance e.g. Query\OrderQueries.cs. All view Models should be DTO classes which will map to the query result and will be returned in the API response. All View Models should be defined as Record Type which are immutable. e.g. Queries\OrderViewModel.cs
+    3. Solution Structure 
+       1. Validations Folder: Contains all command-level validations implemented using Fluent Validation library. it is registered as a SingleTone and each file has abstractvalidator with command name
 4.  Domain Layer
     1. Rules
        1. The domain model classes should be Plain Old Class Objects, or POCO, classes.
@@ -20,7 +22,8 @@
        8. Entity properties should not have public setters. they will have a private set; to avoid setting them outside the aggregation root.
        9. All child entities' properties and methods should be not exposed outside the Aggregation root to set them directly.
        10. Interface for All repositories will be declared under the domain layer in the relevant aggregate roots
-       11. Use enumeration classes instead of enum types and inherit from IEnumaration Base class
+       11. Use enumeration classes instead of enum types and inherit from the IEnumaration Base class
+       12. Domain-level validation should Throw exceptions during validation so that all previous properties getting set will become invalid. It should have two-level validations. Use field-level validation at the command and domain-level validation inside your entities using [FlueValidation Library](https://docs.fluentvalidation.net/en/latest/). You can do this by returning a result object instead of exceptions in order to make it easier to deal with the validation errors. These are server-side validation however client should validate to avoid a round trip to the server.
 
     2. Solution Structure
        1. AggreagateModel Folder contains All Aggregates which has a folder per Aggregates
