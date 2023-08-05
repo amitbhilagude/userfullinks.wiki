@@ -19,6 +19,7 @@
        7. Aggregates are groups of entities that work together during the domain flow. Each aggregate will have Aggregate Root which should be the only entry point for updates to the aggregate through methods or operations in the aggregate root class. Aggregate can have a single Aggrarate Root or Aggregate Root and child entities, Value objects, etc.
        8. Entity properties should not have public setters. they will have a private set; to avoid setting them outside the aggregation root.
        9. All child entities' properties and methods should be not exposed outside the Aggregation root to set them directly.
+       10. Interface for All repositories will be declared under the domain layer in the relevant aggregate roots
 
     2. Solution Structure
        1. AggreagateModel Folder contains All Aggregates which has a folder per Aggregates
