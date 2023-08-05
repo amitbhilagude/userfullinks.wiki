@@ -23,7 +23,8 @@
     2. Solution Structure
        1. AggreagateModel Folder contains All Aggregates which has a folder per Aggregates
        2. SeedWork folder contains custom base classes that you can use as a base for your domain entities and value objects, so you do not have redundant code in each domain’s object class.
-       3.  In Each Aggregate folder contains AggreagateRoot, Child Entity, Value Object, Repository Contract, and Enumeration Class. Entity Class is inherited from Entity base class and IAggregateRoot. That interface is an empty interface, sometimes called a marker interface, that is used just to indicate that this entity class is also an aggregate root.This class will have all possible methods requires as it is entry point class.
+           1. Entity Base class is an abstract class that contains Id, equality operator, and support of domain events.
+       3.  In Each Aggregate folder contains AggreagateRoot, Child Entity, Value Object, Repository Contract, and Enumeration Class. Entity Class is inherited from Entity base class and IAggregateRoot. That interface is an empty interface, sometimes called a marker interface, that is used just to indicate that this entity class is also an aggregate root. This class will have all possible methods required as it is an entry point class.
 5.  Infrastructure
      1. Persistent  the Domain Entities in Database
   
