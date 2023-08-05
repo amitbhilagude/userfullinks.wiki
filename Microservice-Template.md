@@ -22,7 +22,7 @@
        5. Entity that can be uniquely identified as with Identity, will have attributes and Methods for operations and logic. e.g. Order. cs in OrderAggreagate. There could be a possibility that entities don't have any methods which are called the anemic domain model.
        6. Value Object will not have any identity and Entity will be used to perform short-term business logic. They are immutable which means all properties are read-only.
        7. Aggregates are groups of entities that work together during the domain flow. Each aggregate will have Aggregate Root which should be the only entry point for updates to the aggregate through methods or operations in the aggregate root class. Aggregate can have a single Aggrarate Root or Aggregate Root and child entities, Value objects, etc.
-       8. Entity properties should not have public setters. they will have a private set; to avoid setting them outside the aggregation root.
+       8. Entity properties should not have public setters. they will have a private set; to avoid setting them outside the aggregation root. If some properties required to be accessible outside but need to read only then can be possible to use IReadOnlyCollection
        9. All child entities' properties and methods should be not exposed outside the Aggregation root to set them directly.
        10. Interface for All repositories will be declared under the domain layer in the relevant aggregate roots
        11. Use enumeration classes instead of enum types and inherit from the IEnumaration Base class
@@ -39,7 +39,11 @@
        3.  In Each Aggregate folder contains AggreagateRoot, Child Entity, Value Object, Repository Contract, and Enumeration Class. Entity Class is inherited from Entity base class and IAggregateRoot. That interface is an empty interface, sometimes called a marker interface, that is used just to indicate that this entity class is also an aggregate root. This class will have all possible methods required as it is an entry point class. Repository contract keeping it here to make sure that there is only Repository per aggregate.Base class for IRepository is also aggregated form IAggregateRoot. If EF core is used and it is single DB context per DB, Both aggregated repository pattern can be combined with Unit of Work pattern
        4. Events Folder : Contains all domain events raised. Inherited from Inotification from MeadiatR and all properties are read-only
 5.  Infrastructure
-     1. Persistent  the Domain Entities in Database
+     1. Persistent the Domain Entities in Database
+     2. Solution Architecture
+        1. EntityConfigurations Folder: Standard EF Core Entities configuration. COnversation of Domain model into EF Data Model.
+        2. Repositories Folder: Repositories per Aggregates which interact with Context class.
+        3. OrderingContext: Class Inherited from DBContext referred in Repositories folder. It has Entity Classes of type DBSet. it uses configuration from EntityConfigurations Folder applies under OnModelCreating method.
   
 
 
