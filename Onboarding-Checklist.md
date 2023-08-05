@@ -12,7 +12,7 @@
    2. Product Technical Documentation and recordings
    3. Standards and Best Practices documentation
    4. Existing Architecture and Infrastructure Documentation
-   5. Document to know your team
+   5. Team Structure
    6. Access to Any HR Portal access. E.g. Salary slips, Medical, Policies
 5. Dev Environment Setup
    1. Access to Visual Studio \ Enterprise license
