@@ -3,6 +3,9 @@
 2.  API Layer
     1. It exposes Swagger-UI using Swashbuckle to provide a rich discovery and documentation experience for testing. 
     2. Without proper documentation in the Swagger UI, the consumer lacks knowledge of what types are being returned or what HTTP codes can be returned. That problem is fixed by adding Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute, so Swashbuckle can generate richer information about the API return model and values e.g.  [ProducesResponseType(typeof(IEnumerable<OrderSummary>), StatusCodes.Status200OK)] in Controllers\OrderController. It also allows you with all possible error code. e.g. [ProducesResponseType(StatusCodes.Status404NotFound)]
+    3. Rules
+       1. Command should be idempotent.A command is a special kind of Data Transfer Object (DTO), one that is specifically used to request changes or transactions.
+       2. 
 3.  Application Layer
     1. Rules
        1. This layer is kept thin. It does not contain business rules or knowledge, but only coordinates tasks and delegates work to collaborations of domain objects in the next layer down.
@@ -38,12 +41,13 @@
            3. Enumaration base class
        3.  In Each Aggregate folder contains AggreagateRoot, Child Entity, Value Object, Repository Contract, and Enumeration Class. Entity Class is inherited from Entity base class and IAggregateRoot. That interface is an empty interface, sometimes called a marker interface, that is used just to indicate that this entity class is also an aggregate root. This class will have all possible methods required as it is an entry point class. Repository contract keeping it here to make sure that there is only Repository per aggregate.Base class for IRepository is also aggregated form IAggregateRoot. If EF core is used and it is single DB context per DB, Both aggregated repository pattern can be combined with Unit of Work pattern
        4. Events Folder : Contains all domain events raised. Inherited from Inotification from MeadiatR and all properties are read-only
+       5. Commands Folder: All Commands inherited from IRequest and have a Contract to serialize\deserealize from request. It also contains all Commands Handlers. All properties of commands are read-only. It uses IdentifiedCommandHandler and IdentifiedCommand to find the idempotentency. Mediat R scanned RequestHandler<T> to register the command handlers. 
 5.  Infrastructure
      1. Rules
         1. DBContext in EF Core should be scoped which is by default if not explicitly mentioned. It will make sure unit of work pattern, will allow the share the objects between multiple Repositories. Also, Repositories scope should be Scoped. Both scoped should be same.
         2. Use a Query Specification pattern where you can put the definition of a query with optional sorting and paging logic.e.g.https://github.com/dotnet-architecture/eShopOnWeb/blob/main/src/ApplicationCore/Specifications/BasketWithItemsSpecification.cs
      2. Solution Architecture
-        1. EntityConfigurations Folder: Standard EF Core Entities configuration. Conversation of Domain model into EF Data Model.
+        1. EntityConfigurations Folder: Standard EF Core Entities configuration. Conversation of Domain Model into EF Data Model.
         2. Repositories Folder: Repositories per Aggregates which interact with Context class.
         3. OrderingContext: Class Inherited from DBContext referred in Repositories folder. It has Entity Classes of type DBSet. it uses configuration from EntityConfigurations Folder applies under the OnModelCreating method.
   
