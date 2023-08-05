@@ -16,8 +16,11 @@
        4. Domain entities should not have any direct dependency (like deriving from a base class) on any data access infrastructure framework like Entity Framework
        5. Entity that can be uniquely identified as with Identity, will have attributes and Methods for operations and logic. e.g. Order. cs in OrderAggreagate. There could be a possibility that entities don't have any methods which are called the anemic domain model.
        6. Value Object will not have any identity and Entity will be used to perform short-term business logic.
-       7. Aggregates are groups of entities that work together during the domain flow. Each aggregate will have Aggregate Root which should be the only entry point for updates to the aggregate through methods or operations in the aggregate root class.Aggreate can have single Aggrarate Root or Aggrarate Root and child entities, Value objects etc.
- 
+       7. Aggregates are groups of entities that work together during the domain flow. Each aggregate will have Aggregate Root which should be the only entry point for updates to the aggregate through methods or operations in the aggregate root class. Aggregate can have a single Aggrarate Root or Aggregate Root and child entities, Value objects, etc.
+    2. Solution Structure
+       1. AggreagateModel Folder contains All Aggregates which has a folder per Aggregates
+       2. SeedWork folder contains custom base classes that you can use as a base for your domain entities and value objects, so you do not have redundant code in each domain’s object class.
+       3.  In Each Aggregate folder contains AggreagateRoot, Child Entity, Value Object, Repository Contract, and Enumeration Class
 5.  Infrastructure
      1. Persistent  the Domain Entities in Database
   
