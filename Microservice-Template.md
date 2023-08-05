@@ -1,0 +1,27 @@
+1. Overview
+   1. This microservice template is built to tackle complex subsystems, or microservices derived from the knowledge of domain experts with ever-changing business rules. The architecture patterns used in this template are based on domain-driven design (DDD) and Command and Query Responsibility Segregation (CQRS).
+2.  API Layer
+    1. It exposes Swagger-UI using Swashbuckle to provide a rich discovery and documentation experience for testing. 
+    2. Without proper documentation in the Swagger UI, the consumer lacks knowledge of what types are being returned or what HTTP codes can be returned. That problem is fixed by adding Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute, so Swashbuckle can generate richer information about the API return model and values e.g.  [ProducesResponseType(typeof(IEnumerable<OrderSummary>), StatusCodes.Status200OK)] in Controllers\OrderController. It also allows you with all possible error code. e.g. [ProducesResponseType(StatusCodes.Status404NotFound)]
+3.  Application Layer
+    1. Rules
+       1. This layer is kept thin. It does not contain business rules or knowledge, but only coordinates tasks and delegates work to collaborations of domain objects in the next layer down.
+    1. API Project contains an Application layer that divides the System into Two Categories Commands and Queries. Microservice has split the queries and ViewModels i.e. Model and Query Folder (data models especially created for the client applications) from the commands, domain model, and transactions following the CQRS pattern. i.e. Commands Folder This approach keeps the queries independent from restrictions and constraints coming from DDD patterns that only make sense for transactions and update operations.
+    2. Microservice implements the straight queries using a micro ORM light framework called [Dapper](https://github.com/DapperLib/Dapper) which allows you to implement any query based on SQL statements to get the best performance e.g. Query\OrderQueries.cs. All view Models should be DTO classes which will map to the query result and will be returned in the API response. All View Models should be defined as Record Type which are immutable. e.g. Queries\OrderViewModel.cs
+4.  Domain Layer
+    1. Rules
+       1. The domain model classes should be Plain Old Class Objects, or POCO, classes.
+       2. This layer will not have any dependency on Other layers
+       3. This layer must completely ignore data persistence details however domain entities should be aligned with the possible entity object model that will be used for the Persistent by Infrastructure layer.
+       4. Domain entities should not have any direct dependency (like deriving from a base class) on any data access infrastructure framework like Entity Framework
+       5. Entity that can be uniquely identified as with Identity, will have attributes and Methods for operations and logic. e.g. Order. cs in OrderAggreagate. There could be a possibility that entities don't have any methods which are called the anemic domain model.
+       6. Value Object will not have any identity and Entity will be used to perform short-term business logic.
+       7. Aggregates are groups of entities that work together during the domain flow. Each aggregate will have Aggregate Root which should be the only entry point for updates to the aggregate through methods or operations in the aggregate root class.Aggreate can have single Aggrarate Root or Aggrarate Root and child entities, Value objects etc.
+ 
+5.  Infrastructure
+     1. Persistent  the Domain Entities in Database
+  
+
+
+
+     
