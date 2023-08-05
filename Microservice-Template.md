@@ -41,10 +41,11 @@
 5.  Infrastructure
      1. Rules
         1. DBContext in EF Core should be scoped which is by default if not explicitly mentioned. It will make sure unit of work pattern, will allow the share the objects between multiple Repositories. Also, Repositories scope should be Scoped. Both scoped should be same.
+        2. Use a Query Specification pattern where you can put the definition of a query with optional sorting and paging logic.e.g.https://github.com/dotnet-architecture/eShopOnWeb/blob/main/src/ApplicationCore/Specifications/BasketWithItemsSpecification.cs
      2. Solution Architecture
         1. EntityConfigurations Folder: Standard EF Core Entities configuration. Conversation of Domain model into EF Data Model.
         2. Repositories Folder: Repositories per Aggregates which interact with Context class.
-        3. OrderingContext: Class Inherited from DBContext referred in Repositories folder. It has Entity Classes of type DBSet. it uses configuration from EntityConfigurations Folder applies under OnModelCreating method.
+        3. OrderingContext: Class Inherited from DBContext referred in Repositories folder. It has Entity Classes of type DBSet. it uses configuration from EntityConfigurations Folder applies under the OnModelCreating method.
   
 
 
