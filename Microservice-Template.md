@@ -17,10 +17,13 @@
        5. Entity that can be uniquely identified as with Identity, will have attributes and Methods for operations and logic. e.g. Order. cs in OrderAggreagate. There could be a possibility that entities don't have any methods which are called the anemic domain model.
        6. Value Object will not have any identity and Entity will be used to perform short-term business logic.
        7. Aggregates are groups of entities that work together during the domain flow. Each aggregate will have Aggregate Root which should be the only entry point for updates to the aggregate through methods or operations in the aggregate root class. Aggregate can have a single Aggrarate Root or Aggregate Root and child entities, Value objects, etc.
+       8. Entity properties should not have public setters. they will have a private set; to avoid setting them outside the aggregation root.
+       9. All child entities' properties and methods should be not exposed outside the Aggregation root to set them directly.
+
     2. Solution Structure
        1. AggreagateModel Folder contains All Aggregates which has a folder per Aggregates
        2. SeedWork folder contains custom base classes that you can use as a base for your domain entities and value objects, so you do not have redundant code in each domain’s object class.
-       3.  In Each Aggregate folder contains AggreagateRoot, Child Entity, Value Object, Repository Contract, and Enumeration Class
+       3.  In Each Aggregate folder contains AggreagateRoot, Child Entity, Value Object, Repository Contract, and Enumeration Class. Entity Class is inherited from Entity base class and IAggregateRoot. That interface is an empty interface, sometimes called a marker interface, that is used just to indicate that this entity class is also an aggregate root.This class will have all possible methods requires as it is entry point class.
 5.  Infrastructure
      1. Persistent  the Domain Entities in Database
   
