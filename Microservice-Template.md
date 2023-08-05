@@ -39,9 +39,10 @@
        3.  In Each Aggregate folder contains AggreagateRoot, Child Entity, Value Object, Repository Contract, and Enumeration Class. Entity Class is inherited from Entity base class and IAggregateRoot. That interface is an empty interface, sometimes called a marker interface, that is used just to indicate that this entity class is also an aggregate root. This class will have all possible methods required as it is an entry point class. Repository contract keeping it here to make sure that there is only Repository per aggregate.Base class for IRepository is also aggregated form IAggregateRoot. If EF core is used and it is single DB context per DB, Both aggregated repository pattern can be combined with Unit of Work pattern
        4. Events Folder : Contains all domain events raised. Inherited from Inotification from MeadiatR and all properties are read-only
 5.  Infrastructure
-     1. Persistent the Domain Entities in Database
+     1. Rules
+        1. DBContext in EF Core should be scoped which is by default if not explicitly mentioned. It will make sure unit of work pattern, will allow the share the objects between multiple Repositories. Also, Repositories scope should be Scoped. Both scoped should be same.
      2. Solution Architecture
-        1. EntityConfigurations Folder: Standard EF Core Entities configuration. COnversation of Domain model into EF Data Model.
+        1. EntityConfigurations Folder: Standard EF Core Entities configuration. Conversation of Domain model into EF Data Model.
         2. Repositories Folder: Repositories per Aggregates which interact with Context class.
         3. OrderingContext: Class Inherited from DBContext referred in Repositories folder. It has Entity Classes of type DBSet. it uses configuration from EntityConfigurations Folder applies under OnModelCreating method.
   
