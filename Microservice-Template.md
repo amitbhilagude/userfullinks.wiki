@@ -11,6 +11,8 @@
     3. Solution Structure 
        1. Validations Folder: Contains all command-level validations implemented using Fluent Validation library. it is registered as a SingleTone and each file has abstract validator with command name
        2. DomainEventHandlers Folder: Handles events raised by Domain Layer and takes a decision of calling other aggregate roots or infrastructure layer or Raising Integration events for Other Microservices. Event is inherited from INotification from [MediatR Library](https://www.nuget.org/packages/MediatR/) and handler is inherited from IAsyncNotificationHandler 
+       3. Queries Folder: Get queries and view model
+       4. Model Folder: Update queries model
 4.  Domain Layer
     1. Rules
        1. The domain model classes should be Plain Old Class Objects, or POCO, classes.
