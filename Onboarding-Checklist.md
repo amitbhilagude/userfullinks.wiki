@@ -3,7 +3,9 @@
    1. UX Lead
    2. Product Lead
    3. QA Lead
-   4. Any other important Stakeholder
+   4. PO Lead
+   5. Scrum Master
+   4. Any other important Stakeholders
 3. 1-1 meetings
 4. Onboarding documents
    1. Product Functional Documentation and recordings
