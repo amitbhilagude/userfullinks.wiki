@@ -5,7 +5,9 @@
     2. Without proper documentation in the Swagger UI, the consumer lacks knowledge of what types are being returned or what HTTP codes can be returned. That problem is fixed by adding Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute, so Swashbuckle can generate richer information about the API return model and values e.g.  [ProducesResponseType(typeof(IEnumerable<OrderSummary>), StatusCodes.Status200OK)] in Controllers\OrderController. It also allows you with all possible error codes. e.g. [ProducesResponseType(StatusCodes.Status404NotFound)]
     3. Rules
        1. Command should be idempotent. A command is a special kind of Data Transfer Object (DTO), one that is specifically used to request changes or transactions.
-       2. 
+       2. Use Asynchronous Communication between Microservices
+       3. Use IHttpClientFactory to implement resilient HTTP requests
+     
 3.  Application Layer
     1. Rules
        1. This layer is kept thin. It does not contain business rules or knowledge, but only coordinates tasks and delegates work to collaborations of domain objects in the next layer down.
@@ -50,6 +52,8 @@
      1. Rules
         1. DBContext in EF Core should be scoped which is by default if not explicitly mentioned. It will make sure the unit of work pattern, will allow the share the objects between multiple Repositories. Also, Repositories scope should be Scoped. Both scopes should be the same.
         2. Use a Query Specification pattern where you can put the definition of a query with optional sorting and paging logic.e.g.https://github.com/dotnet-architecture/eShopOnWeb/blob/main/src/ApplicationCore/Specifications/BasketWithItemsSpecification.cs
+        3. Use of resilient EF core connection by adding maxretrycount and maxretrydelay in AddDBContext
+        4. For Automicity and consistency between multiple transactions use EF Core ResilientTransaction custom class e.g. CatalogIntegrationEventService contains SaveEventAndCatalogContextChangesAsync method
      2. Solution Architecture
         1. EntityConfigurations Folder: Standard EF Core Entities configuration. Conversation of Domain Model into EF Data Model.
         2. Repositories Folder: Repositories per Aggregates which interact with Context class.
