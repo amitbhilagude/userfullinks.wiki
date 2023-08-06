@@ -6,7 +6,7 @@
     3. Rules
        1. Command should be idempotent. A command is a special kind of Data Transfer Object (DTO), one that is specifically used to request changes or transactions.
        2. Use Asynchronous Communication between Microservices
-       3. Use IHttpClientFactory to implement resilient HTTP requests
+       3. Use IHttpClientFactory to implement resilient HTTP requests and use of polly for retry.
      
 3.  Application Layer
     1. Rules
