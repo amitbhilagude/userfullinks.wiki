@@ -22,6 +22,14 @@
 6. Communication Channels
    1. Add in existing DLs, Teams Group, etc.
 7. Set the Weekly goals
+8. New Document space setup
+   1. Applications with Azure Arch diagram and C4
+   2. Decisions
+   3. Proposed Solutions
+   4. Releases with Table
+   5. Roadmap
+   6. Standards
+   7. Meeting notes
  
    
    
