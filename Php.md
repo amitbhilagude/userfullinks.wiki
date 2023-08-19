@@ -7,4 +7,20 @@
    7. Session management in PHP is done using a session object which will be stored in the Browser Cookies.
    8. There is build methods e.g HTML special chars to avoid cross scripting 
    9. Latest Php version is 8
- 
+2. Oops
+   1. Class keyword and properties are prefixed with $
+   2. Properties and Methods are accessed through => and support private, protected and public
+   3. Methods are written using Functions
+   4. Type is not explicitly defined in Properties and return type in methods
+   5. Inheritance implemented using extends
+   6. Interface implemented using implements
+   7. Properties within the class accessed using this keyword
+   8. Class with the same properties for parent and child are accessed using self or parent
+   9. Static methods are accessed using classname::methodname
+   10. Constructors and destructors are defined using construct or destruct
+   11. Including other files which has class defined using include, include once, require or require once. require will throw an exception and stop the executions
+   12. Abstract: same as abstrct 
+   13. Final: prevents child classes from overriding a method or constant by prefixing the definition with final 
+   
+   
+  
