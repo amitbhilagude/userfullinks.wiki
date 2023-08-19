@@ -1,5 +1,5 @@
 1. Introduction
-   1. Installing Php using XAMPP https://www.apachefriends.org/ or online tool called https://onlinephp.io/implode
+   1. Installing Php using XAMPP https://www.apachefriends.org/ or online tool called https://onlinephp.io/
    2. Configuring PHP using php.ini. This file keeps a central configuration. comments in this file represented in ;
    3. Php included in HTML with block syntax <? PHP    ?>
    5. Phpmyadmin is a tool for Database administrations like MySQL
