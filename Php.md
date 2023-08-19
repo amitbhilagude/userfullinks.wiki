@@ -20,7 +20,9 @@
    10. Constructors and destructors are defined using construct or destruct
    11. Including other files which has class defined using include, include once, require or require once. require will throw an exception and stop the executions
    12. Abstract: same as abstrct 
-   13. Final: prevents child classes from overriding a method or constant by prefixing the definition with final 
+   13. Final: prevents child classes from overriding a method or constant by prefixing the definition with final
+3. Symphony Framework
+   1. The PHP framework for creating websites and web applications. Built on top of the Symfony Components. 
    
    
   
