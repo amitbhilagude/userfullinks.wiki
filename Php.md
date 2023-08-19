@@ -23,6 +23,11 @@
    13. Final: prevents child classes from overriding a method or constant by prefixing the definition with final
 3. Symphony Framework
    1. The PHP framework for creating websites and web applications. Built on top of the Symfony Components. 
+   2. It contains Doctrine ORM to query against DB
+   3. It contains namespace and can be referred using use keyword
+   4. It contains the Controllers for REST API and similar routing as .net
+   5. [Twig Templating Language](https://symfony.com/doc/current/templates.html#twig-templating-language)
+   6. Getting started is here https://symfony.com/doc/current/index.html
    
    
   
