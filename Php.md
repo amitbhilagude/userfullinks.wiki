@@ -6,4 +6,5 @@
    6. It uses MySQli extensions to perform CRUD operations with MySQL
    7. Session management in PHP is done using a session object which will be stored in the Browser Cookies.
    8. There is build methods e.g HTML special chars to avoid cross scripting 
+   9. Latest Php version is 8
  
