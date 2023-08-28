@@ -4,4 +4,5 @@
    3. Create baseline metrics. The best way to start the Baseline metrics is to go though Azure Monitor Insights, E.g. Application that has an App insights dashboard, Go through individual resources, etc. 
    4. Use the above baseline Metric for performance testing to see the difference.
    5. Azure Monitor and App insights allow you to set a different alert. Those alerts can be static and dynamic. Static alert has a fixed value e.g. CPU goes higher with % trigger the alert however dynamic uses Machine learning and detects automatically when to set the alert. 
-   6. Azure Monitor also have smart detection feature to give recommendation based on the machine learning
+   6. Azure Monitor also has smart detection feature to give a recommendation based on the machine learning
+   7. Azure Application insights support dependency map can help to find out all calls from different system and failure rate 
