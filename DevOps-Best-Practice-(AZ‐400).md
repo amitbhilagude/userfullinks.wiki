@@ -6,3 +6,9 @@
    5. Azure Monitor and App insights allow you to set a different alert. Those alerts can be static and dynamic. Static alert has a fixed value e.g. CPU goes higher with % trigger the alert however dynamic uses Machine learning and detects automatically when to set the alert. 
    6. Azure Monitor also has smart detection feature to give a recommendation based on the machine learning
    7. Azure Application insights support dependency map can help to find out all calls from different system and failure rate 
+2. Source Control Strategy
+   1. Two Options Github and TFVC. Recommended is Github
+   2. Repository sharing with Submodules: Submodules is best option in case you need to reused another repo e.g. Build script is one repo and every repo needs it then you create submodule
+3. Branching strategy
+   1. Policies must be set in terms reviewer, restrictions etc.
+   2. Three options for Branching strategy: Trunk based, Feature(Task) based and release based. First one is used for small team, second one is good for CI\CD and medium size, third one is good for large team which different code per customer.
