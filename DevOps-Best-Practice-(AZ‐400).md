@@ -18,3 +18,6 @@
    3. Branch lock and restrictions
    4. Rollback or reset is reset particular commit which will overwrite all above commits and you will never see them again in history
    5. If the branch is deleted, you can restore it but the only way to restore it to search with the exact name.
+6. Versioning Strategy
+   1. Use of semantic versioning Major.Minor.patch-tag
+   
