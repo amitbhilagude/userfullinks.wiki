@@ -20,4 +20,8 @@
    5. If the branch is deleted, you can restore it but the only way to restore it to search with the exact name.
 6. Versioning Strategy
    1. Use of semantic versioning Major.Minor.patch-tag
+7. Build Pipeline Automation
+   1. Recommended tools for security scanning checkmark or Snyk or WhiteSource Bolt or Black duck
+   2. Test automation Unit testing, functional testing e.g. Individual microservice, Integration testing and UI testing using salenium
+
    
