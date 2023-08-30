@@ -12,3 +12,7 @@
 3. Branching strategy
    1. Policies must be set in terms reviewer, restrictions etc.
    2. Three options for Branching strategy: Trunk based, Feature(Task) based and release based. First one is used for small team, second one is good for CI\CD and medium size, third one is good for large team which different code per customer.
+5. Repository Strategy
+   1. Handling Large repository
+   2. Branch policies and Security
+   3. Branch lock and restrictions
