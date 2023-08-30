@@ -23,5 +23,6 @@
 7. Build Pipeline Automation
    1. Recommended tools for security scanning checkmark or Snyk or WhiteSource Bolt or Black duck
    2. Test automation Unit testing, functional testing e.g. Individual microservice, Integration testing and UI testing using salenium
+   3. Code coverage. Available in Visual studio as well as task in Build pipeline in C#
 
    
