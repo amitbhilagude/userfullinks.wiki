@@ -30,6 +30,7 @@
    7. The best practice to have YAML template created and store in same or other repository which can be used by multiple pipelines
    8. Create a variable group that can be used in multiple pipelines. It will have keyvault secret integration feature.
    9. Build and package deployment can be included into Same pipeline with different stages.
+   10. Use of Azure Policy to enforce compliance in Azure e.g. naming convention, tags, etc.
 
 
    
