@@ -29,6 +29,7 @@
    6. Cost vs Efficiency: A cost optimization solution could be having minimal agents however that will make the developer idle as pipelines will stay in a queue. so the preferred option is to have multiple agents which will reduce the time and improve the efficiency.
    7. The best practice to have YAML template created and store in same or other repository which can be used by multiple pipelines
    8. Create a variable group that can be used in multiple pipelines. It will have keyvault secret integration feature.
+   9. Build and package deployment can be included into Same pipeline with different stages.
 
 
    
