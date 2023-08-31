@@ -41,6 +41,7 @@
       1. Human readable markup of ARM template
       2. Internally it converts this mark up into ARM template only before converting to ARM.
    3. Include common checks e.g. ARM template JSON validation using linting added into build pipeline
+   4. Multiple options for creating SQL DB through Azure Pipeline e.g. SQL scripts or DACPAC (File can be exported from SQL)
       
 
 
