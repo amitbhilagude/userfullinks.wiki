@@ -37,6 +37,10 @@
       2. Provisioning the latest resource is always available in ARM but Terraform may not have immediately.
       3. Terraform maintains state but ARM template is not.
       4. Terraform has clean up commands. ARM template doesn't have clean up commands
+   2. Bicep
+      1. Human readable markup of ARM template
+      2. Internally it converts this mark up into ARM template only before converting to ARM.
+      
 
 
    
