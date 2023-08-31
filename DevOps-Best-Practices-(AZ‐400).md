@@ -31,6 +31,12 @@
    8. Create a variable group that can be used in multiple pipelines. It will have keyvault secret integration feature.
    9. Build and package deployment can be included into Same pipeline with different stages.
    10. Use of Azure Policy to enforce compliance in Azure e.g. naming convention, tags, etc.
+8. Deployment Scripts and Template
+   1. ARM template vs Terraform : 
+      1. The ARM template is Azure Specific. Terraform is for multiple cloud provider
+      2. Provisioning the latest resource is always available in ARM but Terraform may not have immediately.
+      3. Terraform maintains state but ARM template is not.
+      4. Terraform has clean up commands. ARM template doesn't have clean up commands
 
 
    
