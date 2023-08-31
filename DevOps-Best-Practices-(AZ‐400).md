@@ -40,6 +40,7 @@
    2. Bicep
       1. Human readable markup of ARM template
       2. Internally it converts this mark up into ARM template only before converting to ARM.
+   3. Include common checks e.g. ARM template JSON validation using linting added into build pipeline
       
 
 
