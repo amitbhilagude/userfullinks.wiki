@@ -42,6 +42,9 @@
       2. Internally it converts this mark up into ARM template only before converting to ARM.
    3. Include common checks e.g. ARM template JSON validation using linting added into build pipeline
    4. Multiple options for creating SQL DB through Azure Pipeline e.g. SQL scripts or DACPAC (File can be exported from SQL)
+9. Release Pipeline
+   1. Release pipeline supported Gated deployment and Approval
+   2. It is a good option instead of adding into YAML. The version and history of release pipeline is manged through Azure DevOps. 
       
 
 
