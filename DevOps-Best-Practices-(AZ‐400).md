@@ -45,6 +45,7 @@
 9. Release Pipeline
    1. Release pipeline supported Gated deployment and Approval
    2. It is a good option instead of adding into YAML. The version and history of release pipeline is manged through Azure DevOps. 
+   3. Azure App configuration: Recommended option for Centralised settings(Key-Value pair) and Feature toggle.
       
 
 
