@@ -62,6 +62,7 @@
     2. Security Scanning
        1. Two options: As part of CI, use of different tools mentioned above which is active test and nightly build which will become passive test
     3. Compliance Scanning
+       1. Sonarqube
 12. Monitoring DevOps Environment
     1. Azure Monitor: One place to see all Logs
     2. Log Analytics: Use of Workspace to see logs. The workspace will be centralized per region or in the resource context which means you can only see data if you have access to the Resource
