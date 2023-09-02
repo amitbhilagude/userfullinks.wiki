@@ -55,6 +55,13 @@
        2. Read secrets directly from Key vault in Pipeline
     4. Create plain text secret and lock it in Azure DevOps
     5. Creating service connection and manage the permission for that service connection
+11. Security and Compliance Scanning
+    1. Container Dependency scanning. Two Options
+       1. Integrate into the Build Pipeline https://marketplace.visualstudio.com/items?itemName=Qualys-Inc.build-release-task
+       2. ACR takes care automatically using Qualys https://azure.microsoft.com/en-in/updates/scan-container-images-for-vulnerabilities-in-azure-security-center/
+    2. Security Scanning
+       1. Two options: As part of CI, use of different tools mentioned above which is active test and nightly build which will become passive test
+      
 
       
 
