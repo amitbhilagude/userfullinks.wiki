@@ -62,6 +62,28 @@
     2. Security Scanning
        1. Two options: As part of CI, use of different tools mentioned above which is active test and nightly build which will become passive test
     3. Compliance Scanning
+12. Monitoring DevOps Environment
+    1. Azure Monitor: One place to see all Logs
+    2. Log Analytics: Use of Workspace to see logs. The workspace will be centralized per region or in the resource context which means you can only see data if you have access to the Resource
+    3. Azure Application Insights: APM tool to get more insight into application level like exception, request, AJAX call, etc. Distribution\End to end tracing will be done with the Correlation Id
+    4. Expected one instance per region for log analytics.
+    5. Infrastructure performance monitoring key indicators
+       1. High-level performance indicator
+         1. Request rate
+         2. Traffic rate
+         3. Transaction rate
+         4. Latency Rate
+      2. Low-level performance indicator
+          1. Memory
+          2. Number of Thread
+          3. CPU utilization
+          4. Disk IO
+          5. Network IO
+          
+     
+      
+    
+   
       
 
       
