@@ -79,6 +79,7 @@
           3. CPU utilization
           4. Disk IO
           5. Network IO
+     6. Setup alerts, Notification and Action Group. Additionally, alert can be notified in Teams channel using Action and Logic app.
           
      
       
