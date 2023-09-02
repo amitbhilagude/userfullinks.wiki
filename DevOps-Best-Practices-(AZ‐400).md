@@ -1,4 +1,4 @@
-1. Analysing Metrics
+1. Analysing Metrics in Azure
    1. Create a Dashboard and Check Metrics in Azure Monitor
    2. Set Application Health Endpoints into Azure Application Insights Availability test. Further, Create alerts or Actions on those tests
    3. Create baseline metrics. The best way to start the Baseline metrics is to go though Azure Monitor Insights, E.g. Application that has an App insights dashboard, Go through individual resources, etc. 
@@ -80,6 +80,17 @@
           4. Disk IO
           5. Network IO
      6. Setup alerts, Notification and Action Group. Additionally, alert can be notified in Teams channel using Action and Logic app.
+13. Configuring communication and collaboration
+     1. Dashboard and widgets with set of charts
+     2. Set of team analytics charts 
+     3. Cost Management: User of Alerts, budget, Cost center and azure advisor on the cost. There is also template in Cloud Adaption Framework https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/govern/cost-management/template
+     4. Link Work items in every PR 
+     5. Microsoft Team Integration with Azure DevOps to manager all communication at the central place. https://azuredevopslabs.com/labs/vstsextend/teams/
+14. Documentation
+     1. Onboarding
+     2. Dependency Tracking
+     3. Release Notes
+     4. Semantic versioning standards
           
      
       
