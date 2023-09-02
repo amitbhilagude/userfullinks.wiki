@@ -70,11 +70,11 @@
     4. Expected one instance per region for log analytics.
     5. Infrastructure performance monitoring key indicators
        1. High-level performance indicator
-         1. Request rate
-         2. Traffic rate
-         3. Transaction rate
-         4. Latency Rate
-      2. Low-level performance indicator
+          1. Request rate
+          2. Traffic rate
+          3. Transaction rate
+          4. Latency Rate
+       2. Low-level performance indicator
           1. Memory
           2. Number of Thread
           3. CPU utilization
