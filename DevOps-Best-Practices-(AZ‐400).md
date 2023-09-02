@@ -48,6 +48,13 @@
    3. Azure App configuration: Recommended option for Centralised settings(Key-Value pair) and Feature toggle.Feature toggle support different target like group of people, % etc. Integration of feature flag will take care it automatically.
    4. Release gates and Approval: Couple of pre and post condition can be applied and allow to approve the stage
 10. Managing sensitive information in Automation
+    1. Service Principal
+    2. System Identity and Managed Identity
+    3. Store secrets in Key vaults and integrate Key vault in Build pipeline with below option
+       1. Use of Variable Group
+       2. Read secrets directly from Key vault in Pipeline
+    4. Create plain text secret and lock it in Azure DevOps
+    5. Creating service connection and manage the permission for that service connection
 
       
 
