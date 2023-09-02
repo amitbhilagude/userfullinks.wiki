@@ -61,6 +61,7 @@
        2. ACR takes care automatically using Qualys https://azure.microsoft.com/en-in/updates/scan-container-images-for-vulnerabilities-in-azure-security-center/
     2. Security Scanning
        1. Two options: As part of CI, use of different tools mentioned above which is active test and nightly build which will become passive test
+    3. Compliance Scanning
       
 
       
