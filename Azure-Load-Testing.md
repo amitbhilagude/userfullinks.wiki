@@ -1,0 +1,7 @@
+1. Terminology
+   1. JMeter: Script to write the load testing. The maximum user count to be added to script is no more than 250
+   2. Test Parameter and Criteria: Inputs to the Script and certain criteria to be added
+   3. Test Engine: Microsoft Paas Offering which will run this script. You can pass the number of Test Engines to be provisined e.g. If you provision 4 Test engines that means the total user load will be 250*4 = 100, user
+   4. Client Metrics: Test engine outcomes like Response time etc. will be reported as Client Metrics by the Test Engine to the Dashboard
+   5. Server Metrics: Azure Services performance which will be reported to the Azure Monitor will also incorporated into Dashboard
+   6. Azure DevOps and Github actions: It also supports integration with CI\CD and allows you to pass Test parameters and criteria which help to decide to fail build e.g. If criteria to expected response within 1 ms, it can report back to the build pipeline.
