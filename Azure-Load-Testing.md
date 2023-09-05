@@ -7,5 +7,8 @@
    6. Azure DevOps and Github actions: It also supports integration with CI\CD and allows you to pass Test parameters and criteria which help to decide to fail build e.g. If criteria to expected response within 1 ms, it can report back to the build pipeline.
 2. Pricing
    1. It has fixed charge per month for provisioning load testing resource with giving default Virtual User Hours
-   2. There is pay as a go for Number additional Virtual User Hours.
+   2. There is pay-as-a-go for the Number of additional Virtual User Hours.
    3. Virtual user hours is (number users * time of simulations)/60 e.g. 100 Users run for 30 mins then it is (100*30/60) = 5 VUH
+2. Azure Load testing Resource provisioning
+   1. Make sure you select the region where your application expects users. It will only allow to have one region per resource
+   2. It supports 3 roles. Role test owner, contributor, and reader
