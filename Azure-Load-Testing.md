@@ -5,3 +5,7 @@
    4. Client Metrics: Test engine outcomes like Response time etc. will be reported as Client Metrics by the Test Engine to the Dashboard
    5. Server Metrics: Azure Services performance which will be reported to the Azure Monitor will also incorporated into Dashboard
    6. Azure DevOps and Github actions: It also supports integration with CI\CD and allows you to pass Test parameters and criteria which help to decide to fail build e.g. If criteria to expected response within 1 ms, it can report back to the build pipeline.
+2. Pricing
+   1. It has fixed charge per month for provisioning load testing resource with giving default Virtual User Hours
+   2. There is pay as a go for Number additional Virtual User Hours.
+   3. Virtual user hours is (number users * time of simulations)/60 e.g. 100 Users run for 30 mins then it is (100*30/60) = 5 VUH
