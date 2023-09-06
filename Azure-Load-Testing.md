@@ -13,5 +13,8 @@
    1. Make sure you select the region where your application expects users. It will only allow to have one region per resource
    2. It supports 3 roles. Role test owner, contributor, and reader
    3. Upload Apache JMeter script or It creates sample which can be used to modify it. Most common changes you do in that is Url to hit the load test, Number of User, User ramping time and how long would you like to add the users
+   4. Environment variable can be used for URL etc and jmeter script can read it. JMeter script has special formats and node to read it.
+   5. Secret variable can be used to read secrets from Key vault. Need to enable Managed identity and user the secret URL in this variable. JMeter script has special format to read those secrets variable.
 3. Dashboard
    1. Shows are test run previously and option to compare the both test metrics.
+   2. Shows serverside where list of Azure services you have used, need to select to those resources in configuration.
