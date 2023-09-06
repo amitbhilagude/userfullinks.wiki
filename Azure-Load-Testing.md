@@ -25,3 +25,4 @@
    1. Sample example which can provision Azure Load testing resource and sample application is [Here](https://github.com/Azure-Samples/nodejs-appsvc-cosmosdb-bottleneck)
    2. Config File added into CI-CD is Yaml file which can have jmx file included e.g. [Sample App Yaml](https://github.com/Azure-Samples/nodejs-appsvc-cosmosdb-bottleneck/blob/main/SampleApp.yaml). JMX file is [Here](https://github.com/Azure-Samples/nodejs-appsvc-cosmosdb-bottleneck/blob/main/SampleApp.jmx)
    3. Deploy though Azure DevOps pipeline is mentioned [Here](https://github.com/Azure-Samples/nodejs-appsvc-cosmosdb-bottleneck/blob/main/azure-pipelines.yml)
+   4. CI will will publish result and all the metric are also shown in the console. You can also fail pipeline based on the criteria. Detailed are added here [Here](https://learn.microsoft.com/en-us/azure/load-testing/reference-test-config-yaml)
