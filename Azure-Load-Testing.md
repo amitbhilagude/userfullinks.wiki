@@ -13,3 +13,5 @@
    1. Make sure you select the region where your application expects users. It will only allow to have one region per resource
    2. It supports 3 roles. Role test owner, contributor, and reader
    3. Upload Apache JMeter script or It creates sample which can be used to modify it. Most common changes you do in that is Url to hit the load test, Number of User, User ramping time and how long would you like to add the users
+3. Dashboard
+   1. Shows are test run previously and option to compare the both test metrics.
