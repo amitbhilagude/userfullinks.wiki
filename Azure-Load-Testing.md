@@ -21,3 +21,7 @@
 4. JMeter
    1. Script required to upload in Azure Load testing is possible create JMeter UI application. Download from here which also requires JAVA setup. https://jmeter.apache.org/download_jmeter.cgi
    2. Export the configuration which will create JMeter script file.
+5. CI\CD Integration with Azure Load testing
+   1. Sample example which can provision Azure Load testing resource and sample application is [Here](https://github.com/Azure-Samples/nodejs-appsvc-cosmosdb-bottleneck)
+   2. Config File added into CI-CD is Yaml file which can have jmx file included e.g. [Sample App Yaml](https://github.com/Azure-Samples/nodejs-appsvc-cosmosdb-bottleneck/blob/main/SampleApp.yaml). JMX file is [Here](https://github.com/Azure-Samples/nodejs-appsvc-cosmosdb-bottleneck/blob/main/SampleApp.jmx)
+   3. Deploy though Azure DevOps pipeline is mentioned [Here](https://github.com/Azure-Samples/nodejs-appsvc-cosmosdb-bottleneck/blob/main/azure-pipelines.yml)
