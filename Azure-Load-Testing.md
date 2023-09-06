@@ -18,3 +18,6 @@
 3. Dashboard
    1. Shows are test run previously and option to compare the both test metrics.
    2. Shows serverside where list of Azure services you have used, need to select to those resources in configuration.
+4. JMeter
+   1. Script required to upload in Azure Load testing is possible create JMeter UI application. Download from here which also requires JAVA setup. https://jmeter.apache.org/download_jmeter.cgi
+   2. Export the configuration which will create JMeter script file.
