@@ -13,4 +13,4 @@
       4. ML Flow is natively available in Azure Databricks as well as Azure ML Services.
       5. Serving of Models has two options.
           1. Serve from Databricks
-          2. Serve from AKS
+          2. Serve from AKS. THis is good option in case databrick doesn't need to expose to the customers
