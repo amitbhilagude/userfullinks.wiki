@@ -23,3 +23,4 @@
        2. Name of the Workspace
        3. Storage account for Data
        4. Either user existing vnet or newly created vnet
+       5. Managed resource Group created by Azure Databricks with Vnet Injections has Managed identity and Storage account. It is managed by Databricks so you will not able to see any resources or container in Databricks
