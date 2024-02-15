@@ -2,8 +2,15 @@
    1. Control Plane
       1. Managed in Azure Databricks Cloud
       2. It contains Web App, Notebooks, Jobs, Metastore and Cluster manager
-   
    2. Data Plane
       1. Data sources
       2. Cluster
       3. Secure Integrations
+   3. Recommended Architecture
+      1. Azure Data Lake Storage Gen V2 as it support hierarchical namespace and Delta format
+      2. Power BI to connection Databricks for Adhoc analysis. Alternate option is Data Lake to Azure Synapse Data Warehouse to Power BI. Which is not recommended as you already have dabricks to Power BI
+      3. Azure Databricks to SQL DB\Cosmos DB which will be consumed by Web app
+      4. ML Flow is natively available in Azure Databricks as well as Azure ML Services.
+      5. Serving of Models has two options.
+          1. Serve from Databricks
+          2. Serve from AKS
