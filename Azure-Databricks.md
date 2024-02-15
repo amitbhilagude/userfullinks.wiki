@@ -14,3 +14,6 @@
       5. Serving of Models has two options.
           1. Serve from Databricks
           2. Serve from AKS. THis is good option in case databrick doesn't need to expose to the customers
+    4. Azure Data Lake Storage
+      1. Data Lake Storage will have Raw Format data ingested from ADF\Fivetran
+      2. Data Lake storage will convert 
