@@ -18,3 +18,8 @@
        1. Data Lake Storage will have Raw Format data ingested from ADF\Fivetran
        2. Databricks will convert it into Delta Fromat in Bronze table. It is good idea to have seprate Bronze table than raw where other sources e.g. Real time data can be also stored into Bronze table by Databricks where it will have separation of concern of ADF raw data.
        3. Databricks will convert to table from Bronze to silver, Silver to Gold and ML, or other Reports will directly use the Gold Data or unity catalog
+    5. Workspace Setup
+       1. Subscription, Resource Group and Region should be same
+       2. Name of the Workspace
+       3. Storage account for Data
+       4. Either user existing vnet or newly created vnet
