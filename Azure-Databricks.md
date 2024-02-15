@@ -15,6 +15,6 @@
           1. Serve from Databricks
           2. Serve from AKS. THis is good option in case databrick doesn't need to expose to the customers
     4. Azure Data Lake Storage
-      1. Data Lake Storage will have Raw Format data ingested from ADF\Fivetran
-      2. Databricks will convert it into Delta Fromat in Bronze table. It is good idea to have seprate Bronze table where other sources e.g. Real time data can be also stored into Bronze table by Databricks where it will have seperation of concern 
-      3. Databricks will convert to table from Bronze to silver, Silver to Gold and ML, or other Reports will directly use the Gold Data or unity catalog
+       1. Data Lake Storage will have Raw Format data ingested from ADF\Fivetran
+       2. Databricks will convert it into Delta Fromat in Bronze table. It is good idea to have seprate Bronze table than raw where other sources e.g. Real time data can be also stored into Bronze table by Databricks where it will have separation of concern of ADF raw data.
+       3. Databricks will convert to table from Bronze to silver, Silver to Gold and ML, or other Reports will directly use the Gold Data or unity catalog
