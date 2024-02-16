@@ -27,3 +27,4 @@
 2. Lakehouse
       1. Stores in Delta format which has lot benefits like ACID transactions, Time travel, Audit log etc.
       2. Photon : Photon is query engine and it doesn't lot of cost saving about 80% cost. It increases speed in data lake.
+      3. Databricks Serverless SQL is new offering where data plane is managed by Databricks. It is cost optmisation solutions similar to consumption plan
