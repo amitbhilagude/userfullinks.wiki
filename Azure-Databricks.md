@@ -45,3 +45,7 @@
      2. Data warehouse
          1. DBT: Data build tool is able transform data by enabling select statements
      3. Data streaming
+     4. Data Science and Machine Learning
+         1. ML Flow
+         2. Auto ML : No code 
+         3. ML Ops
