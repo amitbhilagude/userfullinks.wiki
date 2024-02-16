@@ -36,3 +36,10 @@
         3. Credential storage: To manage credentials to access the cloud storage
         4. Delta Sharing: Feature to allow share data outside the organisation
         5. Permission management
+4. Databricks Features
+     1. Data Engineering
+        1. Delta live tables
+        2. Workflows
+     2. Data warehouse
+         1. DBT: Data build tool is able transform data by enabling select statements
+     3. Data streaming
