@@ -40,6 +40,8 @@
      1. Data Engineering
         1. Delta live tables
         2. Workflows
+        3. Auto Loader
+        4. Copy to
      2. Data warehouse
          1. DBT: Data build tool is able transform data by enabling select statements
      3. Data streaming
