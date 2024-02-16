@@ -24,3 +24,6 @@
        3. Storage account for Data
        4. Either user existing vnet or newly created vnet
        5. Managed resource Group created by Azure Databricks with Vnet Injections has Managed identity and Storage account. It is managed by Databricks so you will not able to see any resources or container in Databricks
+2. Lakehouse
+      1. Stores in Delta format which has lot benefits like ACID transactions, Time travel, Audit log etc.
+      2. Photon : Photon is query engine and it doesn't lot of cost saving about 80% cost. It increases speed in data lake.
