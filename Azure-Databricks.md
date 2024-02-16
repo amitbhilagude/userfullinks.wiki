@@ -28,3 +28,11 @@
       1. Stores in Delta format which has lot benefits like ACID transactions, Time travel, Audit log etc.
       2. Photon : Photon is query engine and it doesn't lot of cost saving about 80% cost. It increases speed in data lake.
       3. Databricks Serverless SQL is new offering where data plane is managed by Databricks. It is cost optmisation solutions similar to consumption plan
+3. Unity catalog
+     1. Metastore which will allow to control data store into Cloud Storage.
+     2. It consists of 
+        1. Catalog -> Schema -> Table/View/Functions
+        2. External Location: To store data into external locations
+        3. Credential storage: To manage credentials to access the cloud storage
+        4. Delta Sharing: Feature to allow share data outside the organisation
+        5. Permission management
