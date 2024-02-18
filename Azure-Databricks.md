@@ -53,3 +53,8 @@
     1. DBUtil: available in the notebook of python, sql
     2. Databricks CLI: Command line interface
     3. Databricks APIs
+6. Databricks notebook
+    1. Similar to Jupiter notebook with extension as dc.
+    2. Databricks commands start with %. It allows to change the language in a cell and run another notebook command
+ 
+
