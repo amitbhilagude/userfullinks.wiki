@@ -12,3 +12,4 @@
    2. DataFrame : Good option for Python.
    3. DataSet : Latest which is best of RDD and DataFrame but only support Scala and Java
 4. Narrow transformation and Wide transformation: Narrow transformation has less impact however wide tranformation, requires data to shuffle it has performance impact.e.g. Group by and then find count where those properties are in multiple partition. we may have to group in single partition then count.
+5. Transformation vs Actions. where all stages of transformation will be completed before performing action.
