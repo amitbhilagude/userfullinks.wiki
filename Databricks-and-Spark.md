@@ -11,3 +11,4 @@
    1. RDD
    2. DataFrame : Good option for Python.
    3. DataSet : Latest which is best of RDD and DataFrame but only support Scala and Java
+4. Narrow transformation and Wide transformation: Narrow transformation has less impact however wide tranformation, requires data to shuffle it has performance impact.
