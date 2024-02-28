@@ -1,0 +1,9 @@
+1. Overview
+   1. Faster due to in-memory parallel processing
+   2. It follows that master-slave concept i.e. Driver nodes and Worker nodes. Worker nodes can scaled out to improve parallel processing.
+2. Languages supported by Spark
+   1. Scala
+   2. Java
+   3. Python
+   4. SQL
+   5. R
