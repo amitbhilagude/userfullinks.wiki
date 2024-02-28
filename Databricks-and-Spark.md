@@ -9,5 +9,5 @@
    5. R
 3. APIs of Spark
    1. RDD
-   2. DataFrame
-   3. DataSet : Latest which is best of RDD and DataFrame
+   2. DataFrame : Good option for Python.
+   3. DataSet : Latest which is best of RDD and DataFrame but only support Scala and Java
