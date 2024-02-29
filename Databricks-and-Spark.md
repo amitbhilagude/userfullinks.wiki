@@ -22,4 +22,12 @@
        1. Standard Mode: Only for single user
        2. High concurrency : Team collaboration
        3. Single node: only driver nod
+    3. Spot instances
+       1. Cost optimised option as available instances used which are shared.
+    4. Advanced options
+       1. Enable credential to pass through to data lake
+       2. Spark config and environment variable: set the scope here
+       3. Tags
+       4. Logging: Log cluster data into other location
+       5. Initscripts
  
