@@ -30,4 +30,13 @@
        3. Tags
        4. Logging: Log cluster data into other location
        5. Initscripts
+7. APIs
+    1. Spark.Read : able to read files with different format like csv, parquet
+       1. Options
+          1. Inferschema: automatically identify schema. It scans all tables and rows first then load it again. Not a recommended option.
+          2. Sep: Declare seperation delimeter
+       2. Schema: explicitly define schema 
+       3. Load: Allow to load mutliple files
+       
+
  
