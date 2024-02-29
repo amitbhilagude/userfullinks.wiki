@@ -38,7 +38,9 @@
        2. Schema: explicitly define schema 
        3. Load: Allow to load mutliple files
     2. Filter Function
-    3. Add, Drop or Rename column
+    3. Add, Drop or Rename column in dataframe
+        1. Add new column with constant value in all rows using lit function.
+    4. Diplay or Show dataframe
        
 
  
