@@ -13,3 +13,13 @@
    3. DataSet : Latest which is best of RDD and DataFrame but only support Scala and Java
 4. Narrow transformation and Wide transformation: Narrow transformation has less impact however wide tranformation, requires data to shuffle it has performance impact.e.g. Group by and then find count where those properties are in multiple partition. we may have to group in single partition then count.
 5. Transformation vs Actions. where all stages of transformation will be completed before performing action.
+6. Clusters
+    1. Cluster types
+       1. All purpose Cluster/ Interactive cluster: Good for development
+       2. Job clusters: Scheduling pipelines
+       3. Pool: Pool of nodes will be shared with multiple clusters. Nodes are available.
+    2. Cluster Mode
+       1. Standard Mode: Only for single user
+       2. High concurrency : Team collaboration
+       3. Single node: only driver nod
+ 
