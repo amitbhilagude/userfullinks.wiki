@@ -38,6 +38,7 @@
        2. Schema: explicitly define schema 
        3. Load: Allow to load mutliple files
     2. Filter Function
+    3. Add, Drop or Rename column
        
 
  
