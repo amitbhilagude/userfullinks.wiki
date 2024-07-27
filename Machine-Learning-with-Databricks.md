@@ -10,4 +10,10 @@
    3. Common steps
       1. Dropping column or row when there is missing or irreverent data
       2. Reduce data set size for faster training times
+   4. Splitting data
+      1. Used for training and testing data
+      2. Avoiding overfitting
+      3. Hyperparameter tunning
+      4. Prventing data leakage
+  
  
