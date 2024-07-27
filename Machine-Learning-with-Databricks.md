@@ -15,5 +15,11 @@
       2. Avoiding overfitting
       3. Hyperparameter tunning
       4. Prventing data leakage
+   5. Sampling methods
+      1. Used for selecting subset of data for training, validation, testing and influencing the performanance
+      2. Types are
+         1. Random Sampling: Pick random dataset with differnt combinations
+         2. Startified Sampling: Pick dataset with well balanced in % of combination
+         3. Cluster sampling: Multiple group where each group has similar data
   
  
