@@ -21,5 +21,7 @@
          1. Random Sampling: Pick random dataset with differnt combinations
          2. Startified Sampling: Pick dataset with well balanced in % of combination
          3. Cluster sampling: Multiple group where each group has similar data
+   5. Data imputation
+      1. Having missing data will not diverse dataset in predication. If perticular column or row missing 60-70% values you drop the columns for rest scnerios will have fill that value. There are multiple algorithm take decision what could be value for those data.
   
  
