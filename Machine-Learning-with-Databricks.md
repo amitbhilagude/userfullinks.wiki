@@ -5,4 +5,9 @@
       3. use of dbutil.data.summerize. which give visual
       4. display method allow to show visualtion and data profile
 3. Data Preparation and Feature Engineering
-      1.
+   1. Feature extraction: Transforming Raw Data for Enhanced modelling
+   2. Reduce dimensions for improve performance
+   3. Common steps
+      1. Dropping column or row when there is missing or irreverent data
+      2. Reduce data set size for faster training times
+ 
