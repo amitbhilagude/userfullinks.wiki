@@ -27,6 +27,9 @@
        1. model requies nuerical input and categorical variable need to be encoded.
    7. Data Standardization
        1. Creation of consistent format of data
+   8. Possible for pipelines
+       1. Data Imputation and encoding pipeline
+       2. Feature engineering pipelines
   
   
  
