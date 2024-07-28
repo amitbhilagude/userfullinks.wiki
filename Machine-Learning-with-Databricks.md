@@ -40,6 +40,7 @@
       2. There are many metrics used as Evaluator 
          1. R-Squared
          2. Root Mean Squared Error (RMSE)
+         3. Mean Absolute Percentage Error (MAPE)
   
   
  
