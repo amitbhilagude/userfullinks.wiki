@@ -42,6 +42,14 @@
          2. Root Mean Squared Error (RMSE)
          3. Mean Absolute Percentage Error (MAPE)
          4. F1 Score
+   3. Machine learning types
+       1. Supervising
+           1. Regression : Predicting continuous output. Predict sales, predicate number of viewers, advisor increase
+           2. Classification: Predict categories output like yes, no image classification e.g. dog or cat
+           3. Forcasting: Predict future value based on historical data e.g. Azure budget 
+       2. Supervising
+   4. Machine Learning Lifecycle
+       1. Business Problem -> Success Criteria -> Data Collection -> Feature Engineering -> Model training -> Model Evaluations -> Model deployment -> Model Monitoring  -> It may circle back to feature engineering to start the retraining
   
   
  
