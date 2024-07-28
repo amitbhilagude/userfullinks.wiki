@@ -34,6 +34,9 @@
        1. Delta table in unity catalog with primary key.
        2. It allows to reuse the feature for multiple models
 4. Machine Learning Model
+   1. Model Development and ML Flow
+   2. Evaluation Metric process
+      1. Split models into 80-20% split to start with. Give training set input to model and predict from model outcome and compare it with test set
   
   
  
