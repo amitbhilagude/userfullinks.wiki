@@ -37,7 +37,7 @@
    1. Model Development and ML Flow
    2. Evaluation Metric process
       1. Split models into 80-20% split to start with. Give training set input to model and predict from model outcome and compare it with test set
-      2. There are many metrics used as Evaluator 
+      2. There are many metrics used as Evaluator. Below categorized into Precision, Recall or F1
          1. R-Squared
          2. Root Mean Squared Error (RMSE)
          3. Mean Absolute Percentage Error (MAPE)
