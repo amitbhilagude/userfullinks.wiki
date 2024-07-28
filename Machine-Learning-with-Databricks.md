@@ -50,6 +50,13 @@
        2. Supervising
    4. Machine Learning Lifecycle
        1. Business Problem -> Success Criteria -> Data Collection -> Feature Engineering -> Model training -> Model Evaluations -> Model deployment -> Model Monitoring  -> It may circle back to feature engineering to start the retraining
+   5. ML Flow
+      1. Built by databricks. 
+      2. Components
+         1. Tracking
+         2. Projects
+         3. Models
+         4. Model Registry
   
   
  
