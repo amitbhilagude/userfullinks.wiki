@@ -33,6 +33,7 @@
    9. Feature store
        1. Delta table in unity catalog with primary key.
        2. It allows to reuse the feature for multiple models
+4. Machine Learning Model
   
   
  
