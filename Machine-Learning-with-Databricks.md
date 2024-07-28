@@ -53,7 +53,11 @@
    5. ML Flow
       1. Built by databricks. 
       2. Components
-         1. Tracking
+         1. Tracking server
+            1. Record experiment parameters
+            2. Log Metrics
+            3. Arifacts
+            4. Models
          2. Projects
          3. Models
          4. Model Registry
