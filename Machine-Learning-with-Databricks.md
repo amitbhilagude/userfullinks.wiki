@@ -30,6 +30,9 @@
    8. Possible for pipelines
        1. Data Imputation and encoding pipeline
        2. Feature engineering pipelines
+   9. Feature store
+       1. Delta table in unity catalog with primary key.
+       2. It allows to reuse the feature for multiple models
   
   
  
