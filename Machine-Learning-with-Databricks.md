@@ -61,6 +61,10 @@
          2. Projects
          3. Models
          4. Model Registry
+      3. ML Concepts
+         1. Experiment : organization Unit to run multiple experiments
+         2. Run : Execution data scientist code
+         3. Metadata / Artifacts : Parame,metrics, tags
   
   
  
