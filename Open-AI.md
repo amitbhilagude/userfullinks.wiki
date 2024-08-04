@@ -11,6 +11,9 @@
    4. Setup open AI API key as environment variable
    5. There will multiple language model available so make sure find our right language model
    6. Define prompt using OpenAI object. Prompt take input as string, model name, allowed max token, temp etc.
+3. Conversation AI
+   1. Conversation AI is build project like chatgpt
+
 
    
 
