@@ -3,14 +3,14 @@
    2. Free 5$ credit for POC
    3. Use of Open AI, Install Open AI Python library
    4. Prompt: Input provided to LLM
-   5. Token: Prompt converted into small segement called token. e.g Every word will be token and cost is based on number of token you pass.
+   5. Token: Answer retrieved from Open AI converted into small segement called token. e.g Every word will be token and cost is based on number of token you pass.
 2. Python env setup
    1. Create virtual environment
    2. Install all packages from requirements.txt
    3. Create API Key.
    4. Setup open AI API key as environment variable
    5. There will multiple language model available so make sure find our right language model
-   6. Define prompt using OpenAI object. Prompt take input as string, model name etc.
+   6. Define prompt using OpenAI object. Prompt take input as string, model name, allowed max token, temp etc.
 
    
 
