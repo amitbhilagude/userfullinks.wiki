@@ -10,7 +10,7 @@
    3. Create API Key.
    4. Setup open AI API key as environment variable
    5. There will multiple language model available so make sure find our right language model
-   6. Define prompt using OpenAI object 
+   6. Define prompt using OpenAI object. Prompt take input as string, model name etc.
 
    
 
