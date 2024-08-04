@@ -27,6 +27,7 @@
    1. Models are trained but it doesn't have your domain specific data for product, company.
    2. Some time times same model will not give all information and you may end up with calling multiple models with LangChain
    3. One model output will pass to another model.
+   4. Custom knowledge will be stored into Vector DB like chroma or vector db or elastic search
 
 
    
