@@ -13,6 +13,7 @@
    6. Define prompt using OpenAI object. Prompt take input as string, model name, allowed max token, temp etc.
 3. Conversation AI
    1. Conversation AI is build project like chatgpt
+   2. Open AI has chat completion API it takes prompt as a role and message. Role is give the context to give better accuracy
 
 
    
