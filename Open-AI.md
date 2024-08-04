@@ -15,6 +15,17 @@
    1. Conversation AI is build project like chatgpt
    2. Open AI has chat completion API it takes prompt as a role and message. Role is give the context to give better accuracy
    3. Chat gpt LLM doesn't have realt time data. it is provides data to trainned but there is option to give input of trained data which is called prompt engineering
+4.Real time data calling
+   1. Models are training for particular schedule and it will not have real time
+   2. Want to build real time data need to extend LLM capabilities with Function calling
+   3. Function calling
+      1. Define function and parameter
+      2. Pass that function parameter as dev tool.
+      3. LLM understands it doesn't have this data, it can respond you back
+      5. call that function and generate extended response
+5. Building custom knowledge
+   1. Models are trained but it doesn't have your domain specific data for product, company.
+   2. Some time times same model will not give all information and you may end up with calling multiple models with LangChain
 
 
    
