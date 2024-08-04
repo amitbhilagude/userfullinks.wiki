@@ -32,6 +32,7 @@
       1. Custom knowledge will be spitted in chunks
       2. Convert into Embedding with Open AI method
       3. Store into Vector DB
+   6. Create a prompt template which will have context. When search is performed, query to vector db, pass that template with context has value from vector DB to model.
 
 
    
