@@ -14,7 +14,7 @@
 3. Conversation AI
    1. Conversation AI is build project like chatgpt
    2. Open AI has chat completion API it takes prompt as a role and message. Role is give the context to give better accuracy
-   3. Chat gpt LLM doesn't have realt time data. it is provides data to trainned but there is option to give input of trained data.
+   3. Chat gpt LLM doesn't have realt time data. it is provides data to trainned but there is option to give input of trained data which is called prompt engineering
 
 
    
